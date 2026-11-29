@@ -8,9 +8,9 @@
     },
     "audit": {
       "DROPPED": 270,
-      "DONE": 90,
+      "DONE": 95,
       "BLOCKED": 1,
-      "PENDING": 31
+      "PENDING": 26
     },
     "total_candidates": 392
   },
@@ -19,6 +19,6 @@
     "step": null,
     "open_session_ids": []
   },
-  "next_action": "Audit Batch 18 (choppaddi, yolat, blink-labs, jumpa, useazza)",
-  "last_updated": "2026-11-29T10:42:15.066Z"
+  "next_action": "Batch 18 done; start Batch 19 (paycashless, codar-tech-africa, mathesis-analytics, regxta, timon).",
+  "last_updated": "2026-11-29T10:47:56.660Z"
 }

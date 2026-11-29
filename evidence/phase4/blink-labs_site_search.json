@@ -1,0 +1,40 @@
+{
+  "httpStatus": 200,
+  "success": true,
+  "data": {
+    "web": [
+      {
+        "url": "https://partners.circle.com/partner/blink-labs",
+        "title": "Blink Labs - Circle Alliance Directory",
+        "description": "About the program Become a member Get USDC · Directory/Blink Labs. Blink Labs. Contact · Visit website. Category. Fintechs. Payments. Use Cases.",
+        "position": 1
+      },
+      {
+        "url": "https://www.startuplist.africa/startups/blink-labs",
+        "title": "Blink Labs: Company Profile, Funding & Investors",
+        "description": "Blink Labs is a FinTech and Blockchain company based in Kaduna, Nigeria, founded in 2026 by Ebube Ebuka Onuora. It has raised $75K across 1 round.",
+        "position": 2
+      },
+      {
+        "url": "https://f4.fund/firms/blockwall/portfolio",
+        "title": "Blockwall portfolio",
+        "description": "This is the portfolio currently shown on the public firm page. ... Blink Labs is building critical infrastructure powering the future of finance ...",
+        "position": 3
+      },
+      {
+        "url": "https://useblinkapp.com/privacy",
+        "title": "Privacy Policy, Privacy Notice & Cookie Policy - Blink",
+        "description": "Blink Labs Ltd is the data controller. Registered office in Kaduna, Nigeria. B2. At a Glance: What We Collect and Why. • Identity & KYC ...",
+        "position": 4
+      },
+      {
+        "url": "https://www.startuplist.africa/funding/blink-labs-grant-75k-usd-528abd3",
+        "title": "Blink Labs Grant Funding Round",
+        "description": "How much did Blink Labs raise in its Grant? $75K, announced on 24 July 2026. Who led Blink Labs's Grant? Stellar Community Fund led the round.",
+        "position": 5
+      }
+    ]
+  },
+  "id": "01a226e7-e04c-715b-94be-b78a1ad0d0aa",
+  "creditsUsed": 2
+}

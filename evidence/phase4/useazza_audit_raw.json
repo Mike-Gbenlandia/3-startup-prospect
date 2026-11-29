@@ -1,0 +1,73 @@
+{
+  "retrievalDate": "2026-11-27",
+  "slug": "useazza",
+  "poolEntry": {
+    "name": "useazza",
+    "website": "https://useazza.com/",
+    "tier": "C",
+    "status": "VERIFIED",
+    "round_type_exact": "Grant (Stellar Community Fund #44 Build Award)",
+    "amount": "$89K",
+    "announced_date": "2026-07-24",
+    "investors": "Stellar Community Fund",
+    "hq_location": "Nigeria",
+    "funding_confidence": "CONFIRMED_2_SOURCES",
+    "source_urls": [
+      "https://www.startuplist.africa/funding/useazza-grant-89k-usd-b17cb26",
+      "https://dealroom.co/news/145916-six-nigerian-startups-win-521-700-in-stellar-grants-led-by-yolats-110k"
+    ],
+    "evidence_paths": [
+      "evidence/phase2/useazza_d6a81effaf.md",
+      "evidence/phase2/scf44_dealroom_8584237347.md",
+      "evidence/phase2/web_b7_scf.json"
+    ],
+    "batch_number": 13
+  },
+  "resolvedWebsite": "https://useazza.com/",
+  "searchCandidates": [],
+  "scrapedPages": {
+    "home": {
+      "url": "https://useazza.com/",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/useazza_home.md",
+      "jsonPath": "evidence/phase4/useazza_home.json"
+    },
+    "blog": {
+      "url": "https://useazza.com/blog",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/useazza_blog.md",
+      "jsonPath": "evidence/phase4/useazza_blog.json"
+    }
+  },
+  "socialLinksFoundOnSite": {
+    "instagram": [
+      "https://www.instagram.com/azza.hq/"
+    ],
+    "linkedin": [],
+    "twitter": [
+      "https://x.com/useazza"
+    ]
+  },
+  "instagramAudit": {
+    "status": "IG scrape failed HTTP 404: The requested Exchange record was not found.",
+    "url": "https://www.instagram.com/azza.hq/",
+    "screenshotPath": null,
+    "mdText": "",
+    "interactParsed": null,
+    "allIgLinksFound": [
+      "https://www.instagram.com/azza.hq/"
+    ]
+  },
+  "evidencePaths": [
+    "evidence/phase2/useazza_d6a81effaf.md",
+    "evidence/phase2/scf44_dealroom_8584237347.md",
+    "evidence/phase2/web_b7_scf.json",
+    "evidence/phase4/useazza_home.json",
+    "evidence/phase4/useazza_home.md",
+    "evidence/phase4/useazza_blog.json",
+    "evidence/phase4/useazza_blog.md",
+    "evidence/phase4/useazza_ig_scrape.json"
+  ]
+}

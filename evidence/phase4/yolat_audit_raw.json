@@ -1,0 +1,218 @@
+{
+  "retrievalDate": "2026-11-27",
+  "slug": "yolat",
+  "poolEntry": {
+    "name": "Yolat",
+    "website": "https://www.yolat.com/",
+    "tier": "C",
+    "status": "VERIFIED",
+    "round_type_exact": "Grant (Stellar Community Fund #44 Build Award)",
+    "amount": "$110K",
+    "announced_date": "2026-07-24",
+    "investors": "Stellar Community Fund",
+    "hq_location": "Nigeria",
+    "funding_confidence": "CONFIRMED_2_SOURCES",
+    "source_urls": [
+      "https://www.startuplist.africa/funding/yolat-grant-110k-usd-29f71fb",
+      "https://dealroom.co/news/145916-six-nigerian-startups-win-521-700-in-stellar-grants-led-by-yolats-110k"
+    ],
+    "evidence_paths": [
+      "evidence/phase2/yolat_a7160b14c3.md",
+      "evidence/phase2/scf44_dealroom_8584237347.md"
+    ],
+    "batch_number": 13
+  },
+  "resolvedWebsite": "https://www.yolat.com/",
+  "searchCandidates": [],
+  "scrapedPages": {
+    "home": {
+      "url": "https://www.yolat.com/",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/yolat_home.md",
+      "jsonPath": "evidence/phase4/yolat_home.json"
+    },
+    "about": {
+      "url": "https://yolat.com/about",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/yolat_about.md",
+      "jsonPath": "evidence/phase4/yolat_about.json"
+    },
+    "blog": {
+      "url": "https://yolat.com/blog",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/yolat_blog.md",
+      "jsonPath": "evidence/phase4/yolat_blog.json"
+    },
+    "careers": {
+      "url": "https://yolat.com/careers",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/yolat_careers.md",
+      "jsonPath": "evidence/phase4/yolat_careers.json"
+    }
+  },
+  "socialLinksFoundOnSite": {
+    "instagram": [
+      "https://www.instagram.com/callyolat/"
+    ],
+    "linkedin": [],
+    "twitter": [
+      "https://x.com/callyolat"
+    ]
+  },
+  "instagramAudit": {
+    "status": "OK",
+    "url": "https://www.instagram.com/callyolat/",
+    "screenshotPath": "screenshots/yolat_instagram.png",
+    "mdText": "# Yolat | Send & Receive Money (@callyolat)\n\nSend & receive money worldwide, fast ⚡\n🇳🇬 🇬🇧 🇨🇦 🇺🇸 🇪🇺 🇿🇦  🇬🇭🇰🇪and growing\nFor family, business & life across borders\nStart here 👇\n\n2,872 followers · 19 following\n\nLinks: https://www.linktr.ee/YolatSpace\n\n## Recent posts\n\n- [One thing is certain this December! Wishes will be granted!🙂‍↔️ If you’re a transacting Yolat user, you stand a chance…](https://instagram.com/p/DgQGg_5oIOb) · 2026-11-27 · 40 likes · 4 comments · 587 views\n- [If you’re sending money home with Yolat this season, your transactions just got a little more exciting! 🥳 This Christm…](https://instagram.com/p/DgPid5XImLf) · 2026-11-27 · 21 likes · 1 comments · 228 views\n- [November is full of tough financial decisions and spendings! You can now hold and spend in multiple currencies🤩 Whatev…](https://instagram.com/p/DgLErtMoO3T) · 2026-11-25 · 11 likes · 0 comments\n- [At the @beautywestafrica we spent time connecting with business owners and exhibitors, sharing how reliable cross-borde…](https://instagram.com/p/DgK3R9hocvv) · 2026-11-25 · 40 likes · 0 comments · 1,855 views\n- [We’ve made it our mission to toast you this Christmas🤭 N/B: To be eligible, you have to be a transacting Yolat user. S…](https://instagram.com/p/DgIYHa4iIJT) · 2026-11-24 · 20 likes · 2 comments\n- [Some wishes are written in notebooks, some are whispered before bedtime, and some are dreams we’ve carried around all y…](https://instagram.com/p/DgIEbMxoGnf) · 2026-11-24 · 45 likes · 1 comments · 6,096 views\n- [Christmas is getting closer, so naturally, we have to ask the important question: “What’s one wish for Christmas?”🤩 An…](https://instagram.com/p/DgGBrmno_SZ) · 2026-11-23 · 45 likes · 8 comments · 748 views\n- [We brought the Yolat energy to the @hstennischampionship 🔥 Day 1 was great and day 2 was even better💜 #explore](https://instagram.com/p/DgDdR0lIWwq) · 2026-11-22 · 65 likes · 4 comments · 2,605 views\n- [Got a wish for Christmas? Get them ready because it’s Purple Christmas and Yolat is granting wishes🎉💜 #purplechristma…](https://instagram.com/p/DgAZMlnoABd) · 2026-11-21 · 19 likes · 3 comments\n- [On Monday, we go live!🤩 Got a wish for Christmas? Because Yolat Santa is geared to make those wishes come true this Ch…](https://instagram.com/p/DgAFl2JIYYA) · 2026-11-21 · 45 likes · 4 comments · 2,334 views\n- [Mark your calendars because it’s about to be a Purple Christmas!!!💜💜💜 We’re excited about this one. You should be to…](https://instagram.com/p/Df7eI95I2D2) · 2026-11-19 · 91 likes · 16 comments · 3,200 views\n- [Here’s to the men who make life better in their own little and big ways. Happy International Men’s Day!🎉🎉 #mensday #i…](https://instagram.com/p/Df7XOxDCIGQ) · 2026-11-19 · 10 likes · 1 comments\n",
+    "interactParsed": {
+      "title": "Yolat | Send & Receive Money (@callyolat) • Instagram photos and videos",
+      "url": "https://www.instagram.com/callyolat/",
+      "bodyText": "Log In\nSign Up\ncallyolat\n2,872 followers\n19 following\nYolat | Send & Receive Money\nSend & receive money worldwide, fast ⚡\n🇳🇬 🇬🇧 🇨🇦 🇺🇸 🇪🇺 🇿🇦 🇬🇭🇰🇪and growing\nFor family, business & life across borders... \nmore\nlinktr.ee/YolatSpace\nTESTIMONIALS\nCOMMUNITY\nABOUT US\nHOW TOs\nShow more posts from callyolat\nMeta\nAbout\nBlog\nJobs\nHelp\nAPI\nPrivacy\nConsumer Health Privacy\nTerms\nLocations\nPopular\nInstagram Lite\nMeta AI\nMuse\nThreads\nContact Uploading & Non-Users\nMeta Verified\nEnglish\nAfrikaans\nالعربية\nČeština\nDansk\nDeutsch\nΕλληνικά\nEnglish\nEnglish (UK)\nEspañol (España)\nEspañol\nفارسی\nSuomi\nFrançais\nעברית\nBahasa Indonesia\nItaliano\n日本語\n한국어\nBahasa Melayu\nNorsk\nNederlands\nPolski\nPortuguês (Brasil)\nPortuguês (Portugal)\nРусский\nSvenska\nภาษาไทย\nFilipino\nTürkçe\n中文(简体)\n中文(台灣)\nবাংলা\nગુજરાતી\nहिन्दी\nHrvatski\nMagyar\nಕನ್ನಡ\nമലയാളം\nमराठी\nनेपाली\nਪੰਜਾਬੀ\nසිංහල\nSlovenčina\nதமிழ்\nతెలుగు\nاردو\nTiếng Việt\n中文(香港)\nБългарски\nFrançais (Canada)\nRomână\nСрпски\nУкраїнська\n© 2026 Instagram from Meta\nSee photos, videos and more from callyolat\nSign up and never miss a post from callyolat.\nSign up\nLog in",
+      "domData": {
+        "posts": [
+          {
+            "href": "/callyolat/reel/DgQGg_5oIOb/",
+            "imgAlt": "Video by Yolat | Send & Receive Money on November 27, 2026. May be an image of one or more people, hair, people smiling and text.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/callyolat/reel/DgPid5XImLf/",
+            "imgAlt": "Video by Yolat | Send & Receive Money on November 27, 2026. May be an image of christmas tree, tinsel and text.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/callyolat/p/DgLErtMoO3T/",
+            "imgAlt": "Photo by Yolat | Send & Receive Money on November 25, 2026. May be an image of phone, card, tablet, rack and text.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          },
+          {
+            "href": "/callyolat/reel/DgK3R9hocvv/",
+            "imgAlt": "Video by Yolat | Send & Receive Money on November 25, 2026. May be an image of one or more people, people standing and text.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/callyolat/p/DgIYHa4iIJT/",
+            "imgAlt": "Photo by Yolat | Send & Receive Money on November 24, 2026.",
+            "svgs": [
+              "Carousel"
+            ],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": true
+          },
+          {
+            "href": "/callyolat/reel/DgIEbMxoGnf/",
+            "imgAlt": "Video by Yolat | Send & Receive Money on November 24, 2026. May be a selfie of one or more people, people smiling, people studying, phone, sleepwear, eyeglasses, bath robe, tablet, office and text.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/callyolat/reel/DgGBrmno_SZ/",
+            "imgAlt": "Video by Yolat | Send & Receive Money on November 23, 2026. May be an image of one or more people, people smiling, people playing basketball, sports equipment, stadium, outdoors and text.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/callyolat/reel/DgDdR0lIWwq/",
+            "imgAlt": "Video by Yolat | Send & Receive Money on November 22, 2026. May be an image of scoreboard, stadium and text.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/callyolat/p/DgAZMlnoABd/",
+            "imgAlt": "Photo by Yolat | Send & Receive Money on November 21, 2026. May be a doodle of card, poster, magazine, tinsel and text.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          },
+          {
+            "href": "/callyolat/reel/DgAFl2JIYYA/",
+            "imgAlt": "Video by Yolat | Send & Receive Money on November 21, 2026. May be an image of standing, phone, thermostat and text.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/callyolat/reel/Df7eI95I2D2/",
+            "imgAlt": "Video by Yolat | Send & Receive Money on November 19, 2026. May be a selfie of one or more people, braids, people smiling, jacket, turtleneck, parka and text.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/callyolat/p/Df7XOxDCIGQ/",
+            "imgAlt": "Photo by Yolat | Send & Receive Money on November 19, 2026.",
+            "svgs": [
+              "Carousel"
+            ],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": true
+          }
+        ],
+        "extLinks": [],
+        "loginWall": false
+      }
+    },
+    "allIgLinksFound": [
+      "https://www.instagram.com/callyolat/"
+    ]
+  },
+  "evidencePaths": [
+    "evidence/phase2/yolat_a7160b14c3.md",
+    "evidence/phase2/scf44_dealroom_8584237347.md",
+    "evidence/phase4/yolat_home.json",
+    "evidence/phase4/yolat_home.md",
+    "evidence/phase4/yolat_about.json",
+    "evidence/phase4/yolat_about.md",
+    "evidence/phase4/yolat_blog.json",
+    "evidence/phase4/yolat_blog.md",
+    "evidence/phase4/yolat_careers.json",
+    "evidence/phase4/yolat_careers.md",
+    "evidence/phase4/yolat_ig_scrape.json",
+    "evidence/phase4/yolat_ig_scrape.md",
+    "evidence/phase4/yolat_ig_interact.json",
+    "evidence/phase4/yolat_ig_stop.json"
+  ]
+}

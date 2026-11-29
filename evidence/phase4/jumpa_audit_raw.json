@@ -1,0 +1,216 @@
+{
+  "retrievalDate": "2026-11-27",
+  "slug": "jumpa",
+  "poolEntry": {
+    "name": "Jumpa",
+    "website": "NOT_FOUND",
+    "tier": "C",
+    "status": "VERIFIED",
+    "round_type_exact": "Grant (Stellar Community Fund #44 Build Award)",
+    "amount": "$89.7K",
+    "announced_date": "2026-07-24",
+    "investors": "Stellar Community Fund",
+    "hq_location": "Nigeria",
+    "funding_confidence": "CONFIRMED_2_SOURCES",
+    "source_urls": [
+      "https://www.startuplist.africa/funding/jumpa-grant-89-7k-usd-015f1a4",
+      "https://dealroom.co/news/145916-six-nigerian-startups-win-521-700-in-stellar-grants-led-by-yolats-110k"
+    ],
+    "evidence_paths": [
+      "evidence/phase2/jumpa_6abe705c87.md",
+      "evidence/phase2/scf44_dealroom_8584237347.md"
+    ],
+    "batch_number": 13
+  },
+  "resolvedWebsite": "https://usejumpa.com/",
+  "searchCandidates": [
+    {
+      "url": "https://www.startuplist.africa/startups/jumpa",
+      "title": "Jumpa: Company Profile, Funding & Investors",
+      "description": "Jumpa is a FinTech, Blockchain and Artificial Intelligence company based in Nigeria, Nigeria. It has raised $89.7K across 1 round."
+    },
+    {
+      "url": "https://usejumpa.com/",
+      "title": "Jumpa - Move Money the way you Chat",
+      "description": "Send money to bank accounts, wallet addresses, Jumpa users and other supported destinations without jumping through complicated transaction flows. Receive. Get ..."
+    },
+    {
+      "url": "https://www.instagram.com/p/DekNYE1Rsmj/",
+      "title": "Getting paid in naira just got easier. 💜 You can now get your own dedicated ...",
+      "description": "Your next naira transfer can come straight to Jumpa. Set up your account in minutes and start receiving payments today. Get started: usejumpa."
+    },
+    {
+      "url": "https://www.kln.gov.my/web/nga_abuja/post/roszaini-akan-berhijrah-ke-washington-boleh-jumpa-husin",
+      "title": "ROSZAINI AKAN BERHIJRAH KE WASHINGTON..... boleh jumpa Husin",
+      "description": "ROSZAINI AKAN BERHIJRAH KE WASHINGTON..... boleh jumpa Husin. 11 December 2015 81 views. Share: Link copied to clipboard."
+    },
+    {
+      "url": "https://app.dealroom.co/news/note/six-nigerian-startups-win-521-700-in-stellar-grants-led-by-yolat-s-110k",
+      "title": "Six Nigerian startups win $521700 in Stellar grants, led by Yolat's $110K",
+      "description": "Yolat led the awards at $110,000, followed by Jumpa at $89,700, Azza at $89,000, Choppaddi at $80,000, Paycashless at $78,000, and Blink at $75,000. What are ..."
+    }
+  ],
+  "scrapedPages": {
+    "home": {
+      "url": "https://usejumpa.com/",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/jumpa_home.md",
+      "jsonPath": "evidence/phase4/jumpa_home.json"
+    }
+  },
+  "socialLinksFoundOnSite": {
+    "instagram": [
+      "https://www.instagram.com/usejumpa/"
+    ],
+    "linkedin": [
+      "https://linkedin.com/"
+    ],
+    "twitter": [
+      "https://x.com/jumpahq"
+    ]
+  },
+  "instagramAudit": {
+    "status": "OK",
+    "url": "https://www.instagram.com/usejumpa/",
+    "screenshotPath": "screenshots/jumpa_instagram.png",
+    "mdText": "# Jumpa (@usejumpa)\n\nOne app for how your money moves.\nSend, receive, save, and move between cash and crypto; all through chat.\n\n64 followers · 3 following\n\n## Recent posts\n\n- [We could tell you the Jumpa experience is smooth and seamless, but we’d rather let our users do the talking. Experience…](https://instagram.com/p/DeMG-j_jCco) · 2026-10-07 · 44 likes · 0 comments\n- [A step by step guide on how to buy crypto on Jumpa](https://instagram.com/p/DeY7t40RJBf) · 2026-10-12 · 16 likes · 0 comments · 438 views\n- [Step-by-step guide: How to sell your crypto on Jumpa using the chat feature.](https://instagram.com/p/DegeFZAxNvj) · 2026-10-15 · 7 likes · 0 comments · 77 views\n- [Getting your friends on Jumpa now comes with rewards! 🎉 Earn ₦500 for every successful referral, while each friend you…](https://instagram.com/p/DgMx50axdY_) · 2026-11-26 · 6 likes · 0 comments · 178 views\n- [We’re excited to announce that Referrals on Jumpa are now live! 🎉 You can now earn rewards for introducing your friend…](https://instagram.com/p/DgLTr2bkTzy) · 2026-11-25 · 39 likes · 0 comments\n- [We’re excited to announce that TRON is now live on Jumpa! 🔴 You can now buy and sell TRX & USDT on TRON. We’re expandi…](https://instagram.com/p/Df-MBDgxPjl) · 2026-11-20 · 5 likes · 0 comments\n- [From GTA V to GTA VI, a lot has changed. The way you buy and sell crypto should too. It’s time to level up your crypto…](https://instagram.com/p/Df9XxP5xSM1) · 2026-11-20 · 7 likes · 0 comments\n- [Ideas don’t come out fully formed, they only become clear as you work on term. This new week just get started, you’ll f…](https://instagram.com/p/Dfg21ads_7f) · 2026-11-09 · 11 likes · 0 comments · 156 views\n- [Whichever you’re holding you can sell it at great rates on Jumpa all through chat.](https://instagram.com/p/DfRTuZ_EWZu) · 2026-11-03 · 8 likes · 0 comments\n- [Avoid vendor wahala, trade crypto on Jumpa. Enjoy great rates and instant payouts](https://instagram.com/p/DfNntGUkY4i) · 2026-11-01 · 7 likes · 0 comments\n- [When was the last time you actually did something really nice for yourself? 👀 That trip you’ve been postponing, the ga…](https://instagram.com/p/DfDDhhAx-_6) · 2026-10-28 · 8 likes · 1 comments\n- [You know what would make this Christmas even better? Actually making those plans with your friends happen! The concerts…](https://instagram.com/p/DfAdIUdxRd5) · 2026-10-27 · 61 likes · 2 comments\n",
+    "interactParsed": {
+      "title": "Jumpa (@usejumpa) • Instagram photos and videos",
+      "url": "https://www.instagram.com/usejumpa/",
+      "bodyText": "Log In\nSign Up\nusejumpa\n64 followers\n3 following\nJumpa\nOne app for how your money moves.\nSend, receive, save, and move between cash and crypto; all through chat.\nusejumpa.com/onboarding and 1 more\nShow more posts from usejumpa\nMeta\nAbout\nBlog\nJobs\nHelp\nAPI\nPrivacy\nConsumer Health Privacy\nTerms\nLocations\nPopular\nInstagram Lite\nMeta AI\nMuse\nThreads\nContact Uploading & Non-Users\nMeta Verified\nEnglish\nAfrikaans\nالعربية\nČeština\nDansk\nDeutsch\nΕλληνικά\nEnglish\nEnglish (UK)\nEspañol (España)\nEspañol\nفارسی\nSuomi\nFrançais\nעברית\nBahasa Indonesia\nItaliano\n日本語\n한국어\nBahasa Melayu\nNorsk\nNederlands\nPolski\nPortuguês (Brasil)\nPortuguês (Portugal)\nРусский\nSvenska\nภาษาไทย\nFilipino\nTürkçe\n中文(简体)\n中文(台灣)\nবাংলা\nગુજરાતી\nहिन्दी\nHrvatski\nMagyar\nಕನ್ನಡ\nമലയാളം\nमराठी\nनेपाली\nਪੰਜਾਬੀ\nසිංහල\nSlovenčina\nதமிழ்\nతెలుగు\nاردو\nTiếng Việt\n中文(香港)\nБългарски\nFrançais (Canada)\nRomână\nСрпски\nУкраїнська\n© 2026 Instagram from Meta\nSee photos, videos and more from usejumpa\nSign up and never miss a post from usejumpa.\nSign up\nLog in",
+      "domData": {
+        "posts": [
+          {
+            "href": "/usejumpa/p/DeMG-j_jCco/",
+            "imgAlt": "Photo by Jumpa on October 07, 2026.",
+            "svgs": [
+              "Carousel"
+            ],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": true
+          },
+          {
+            "href": "/usejumpa/reel/DeY7t40RJBf/",
+            "imgAlt": "Video by Jumpa on October 12, 2026. May be an image of text.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/usejumpa/reel/DegeFZAxNvj/",
+            "imgAlt": "Video by Jumpa on October 15, 2026. May be an image of money and text.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/usejumpa/reel/DgMx50axdY_/",
+            "imgAlt": "Video by Jumpa on November 26, 2026. May be an image of text.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/usejumpa/p/DgLTr2bkTzy/",
+            "imgAlt": "Photo by Jumpa on November 25, 2026.",
+            "svgs": [
+              "Carousel"
+            ],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": true
+          },
+          {
+            "href": "/usejumpa/p/Df-MBDgxPjl/",
+            "imgAlt": "Photo by Jumpa on November 20, 2026. May be an image of text.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          },
+          {
+            "href": "/usejumpa/p/Df9XxP5xSM1/",
+            "imgAlt": "Photo by Jumpa on November 20, 2026. May be a graphic of card, poster, magazine and text.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          },
+          {
+            "href": "/usejumpa/reel/Dfg21ads_7f/",
+            "imgAlt": "Video by Jumpa on November 09, 2026. May be an image of text.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/usejumpa/p/DfRTuZ_EWZu/",
+            "imgAlt": "Photo by Jumpa on November 02, 2026. May be an image of text.",
+            "svgs": [
+              "Carousel"
+            ],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": true
+          },
+          {
+            "href": "/usejumpa/p/DfNntGUkY4i/",
+            "imgAlt": "Photo by Jumpa on November 01, 2026. May be an image of text.",
+            "svgs": [
+              "Carousel"
+            ],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": true
+          },
+          {
+            "href": "/usejumpa/p/DfDDhhAx-_6/",
+            "imgAlt": "Photo by Jumpa on October 28, 2026. May be a graphic of money, poster, crossword puzzle, card, magazine, calendar and text.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          },
+          {
+            "href": "/usejumpa/p/DfAdIUdxRd5/",
+            "imgAlt": "Photo by Jumpa on October 27, 2026. May be a doodle of money, poster, card, magazine and text.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          }
+        ],
+        "extLinks": [],
+        "loginWall": false
+      }
+    },
+    "allIgLinksFound": [
+      "https://www.instagram.com/usejumpa/"
+    ]
+  },
+  "evidencePaths": [
+    "evidence/phase2/jumpa_6abe705c87.md",
+    "evidence/phase2/scf44_dealroom_8584237347.md",
+    "evidence/phase4/jumpa_site_search.json",
+    "evidence/phase4/jumpa_home.json",
+    "evidence/phase4/jumpa_home.md",
+    "evidence/phase4/jumpa_ig_scrape.json",
+    "evidence/phase4/jumpa_ig_scrape.md",
+    "evidence/phase4/jumpa_ig_interact.json",
+    "evidence/phase4/jumpa_ig_stop.json"
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "slug": "yolat",
+  "name": "Yolat",
+  "website": "https://www.yolat.com/",
+  "industry": "FinTech / Cross-Border Payments & Multi-Currency Wallet",
+  "city": "Lagos, Nigeria / Hamilton, Canada",
+  "what_they_do": "Operates a cross-border remittance and multi-currency wallet platform (USD, EUR, GBP, CAD, USDT/USDC) supporting local-currency payouts across 120+ countries, virtual cards, and Yolat Business payments on Stellar.",
+  "recent_activity": "2026-07-24: Awarded $110K Stellar Community Fund #44 Build award (largest of 6 Nigerian winners, publicised 2026-08-19) | Reports 34,000+ completed transfers across 120+ countries and 96.4% delivery success | Active blog (15 Sept 2026 posts) and daily Instagram (@callyolat, 2,872 followers)",
+  "tier": "C",
+  "round_type": "Grant (Stellar Community Fund #44 Build Award)",
+  "amount": "$110K",
+  "funding_date": "2026-07-24",
+  "investors": "Stellar Community Fund",
+  "funding_sources": "https://www.startuplist.africa/funding/yolat-grant-110k-usd-29f71fb | https://dealroom.co/news/145916-six-nigerian-startups-win-521-700-in-stellar-grants-led-by-yolats-110k",
+  "funding_confidence": "CONFIRMED_2_SOURCES",
+  "founder_or_marketing_contact": "Toyosi Abolarin (Founder & CEO); support@yolat.com",
+  "instagram_url": "https://www.instagram.com/callyolat/",
+  "ig_status": "OK",
+  "ig_followers": "2,872",
+  "ig_post_1": {
+    "raw_timestamp_text": "2026-11-27",
+    "absolute_date": "2026-11-27",
+    "type": "Reel",
+    "url": "https://instagram.com/p/DgQGg_5oIOb"
+  },
+  "ig_post_2": {
+    "raw_timestamp_text": "2026-11-27",
+    "absolute_date": "2026-11-27",
+    "type": "Reel",
+    "url": "https://instagram.com/p/DgPid5XImLf"
+  },
+  "ig_post_3": {
+    "raw_timestamp_text": "2026-11-25",
+    "absolute_date": "2026-11-25",
+    "type": "Photo",
+    "url": "https://instagram.com/p/DgLErtMoO3T"
+  },
+  "ig_post_4": {
+    "raw_timestamp_text": "2026-11-25",
+    "absolute_date": "2026-11-25",
+    "type": "Reel",
+    "url": "https://instagram.com/p/DgK3R9hocvv"
+  },
+  "ig_post_5": {
+    "raw_timestamp_text": "2026-11-24",
+    "absolute_date": "2026-11-24",
+    "type": "Carousel",
+    "url": "https://instagram.com/p/DgIYHa4iIJT"
+  },
+  "ig_days_since_latest": 2,
+  "ig_median_gap_days": 0.5,
+  "ig_screenshot_path": "screenshots/yolat_instagram.png",
+  "blog_url": "https://yolat.com/blog",
+  "blog_last_post_date": "2026-09-23",
+  "blog_posts_last_90_days": 15,
+  "marketing_titles_found": "NONE_FOUND (https://yolat.com/about names Toyosi Abolarin Founder & CEO only; no public team roster or marketing/growth title)",
+  "hiring_marketing_role": "NO (https://yolat.com/careers states 'No open roles right now')",
+  "need_score": 2,
+  "score_flags": "NO_MARKETING_TITLE_ON_TEAM (+2)",
+  "qualified": false,
+  "signal_categories": [
+    "team"
+  ],
+  "unique_offer": "CBN-IMTO & FINTRAC-licensed multi-currency wallet and Stellar-backed cross-border transfer app across 120+ corridors.",
+  "closest_overlap": "TBD_PHASE_5",
+  "pitch_hook": "Yolat won $110K from the Stellar Community Fund in July 2026 and runs daily IG Reels (@callyolat, 2,872 followers) plus an active blog, with only Founder/CEO Toyosi Abolarin listed publicly and no open marketing roles.",
+  "evidence_paths": "evidence/phase2/yolat_a7160b14c3.md | evidence/phase2/scf44_dealroom_8584237347.md | evidence/phase4/yolat_home.json | evidence/phase4/yolat_home.md | evidence/phase4/yolat_about.json | evidence/phase4/yolat_about.md | evidence/phase4/yolat_blog.json | evidence/phase4/yolat_blog.md | evidence/phase4/yolat_careers.json | evidence/phase4/yolat_careers.md | evidence/phase4/yolat_ig_scrape.json | evidence/phase4/yolat_ig_scrape.md | evidence/phase4/yolat_ig_interact.json | screenshots/yolat_instagram.png"
+}

@@ -1,0 +1,40 @@
+{
+  "httpStatus": 200,
+  "success": true,
+  "data": {
+    "web": [
+      {
+        "url": "https://www.startuplist.africa/startups/jumpa",
+        "title": "Jumpa: Company Profile, Funding & Investors",
+        "description": "Jumpa is a FinTech, Blockchain and Artificial Intelligence company based in Nigeria, Nigeria. It has raised $89.7K across 1 round.",
+        "position": 1
+      },
+      {
+        "url": "https://usejumpa.com/",
+        "title": "Jumpa - Move Money the way you Chat",
+        "description": "Send money to bank accounts, wallet addresses, Jumpa users and other supported destinations without jumping through complicated transaction flows. Receive. Get ...",
+        "position": 2
+      },
+      {
+        "url": "https://www.instagram.com/p/DekNYE1Rsmj/",
+        "title": "Getting paid in naira just got easier. 💜 You can now get your own dedicated ...",
+        "description": "Your next naira transfer can come straight to Jumpa. Set up your account in minutes and start receiving payments today. Get started: usejumpa.",
+        "position": 3
+      },
+      {
+        "url": "https://www.kln.gov.my/web/nga_abuja/post/roszaini-akan-berhijrah-ke-washington-boleh-jumpa-husin",
+        "title": "ROSZAINI AKAN BERHIJRAH KE WASHINGTON..... boleh jumpa Husin",
+        "description": "ROSZAINI AKAN BERHIJRAH KE WASHINGTON..... boleh jumpa Husin. 11 December 2015 81 views. Share: Link copied to clipboard.",
+        "position": 4
+      },
+      {
+        "url": "https://app.dealroom.co/news/note/six-nigerian-startups-win-521-700-in-stellar-grants-led-by-yolat-s-110k",
+        "title": "Six Nigerian startups win $521700 in Stellar grants, led by Yolat's $110K",
+        "description": "Yolat led the awards at $110,000, followed by Jumpa at $89,700, Azza at $89,000, Choppaddi at $80,000, Paycashless at $78,000, and Blink at $75,000. What are ...",
+        "position": 5
+      }
+    ]
+  },
+  "id": "01a226e8-13dc-75b8-80f5-2e6c31076c33",
+  "creditsUsed": 2
+}
