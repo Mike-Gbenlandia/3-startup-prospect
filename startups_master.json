@@ -3714,5 +3714,351 @@
     "closest_overlap": "TBD_PHASE_5",
     "pitch_hook": "NOT_QUALIFIED (need_score=2; active Instagram with 16.9K followers and 2026-11-26 blog post despite plans to expand marketing)",
     "evidence_paths": "evidence/phase2/pewbeam_f11970c794.md | evidence/phase2/pewbeam_r17_b11.md | evidence/phase2/q_pewbeam_b11.json | evidence/phase4/pewbeam_home.md | evidence/phase4/pewbeam_blog.md | evidence/phase4/pewbeam_blog_post1.md | evidence/phase4/pewbeam_ig_scrape.md | evidence/phase4/pewbeam_ig_interact.json | screenshots/pewbeam_instagram.png"
+  },
+  {
+    "slug": "pricepally",
+    "name": "PricePally",
+    "website": "https://www.pricepally.com/",
+    "industry": "Agritech / Online Grocery & Bulk Food E-Commerce",
+    "city": "Lagos",
+    "what_they_do": "Nigerian online farm-fresh food and grocery platform enabling individuals and businesses in Lagos, Abuja, Ibadan, and Port Harcourt to buy bulk and household groceries directly from farmers and wholesalers.",
+    "recent_activity": "2026-08-19: Secured follow-on equity investment led by Five35 Ventures (https://launchbaseafrica.com/2026/08/19/five35-ventures) | 2026-08-25: Posted Monitoring, Evaluation and Inclusion Manager role on Zoho Recruit (https://pricepally.zohorecruit.com/jobs/Careers) | 2026-11-28: Active daily promos on Instagram (@pricepally, 55,624 followers)",
+    "tier": "C",
+    "round_type": "Follow-on Equity Investment (round stage unspecified)",
+    "amount": "Not disclosed",
+    "funding_date": "2026-08-19",
+    "investors": "Five35 Ventures (lead)",
+    "funding_sources": "https://www.startuplist.africa/funding/pricepally-funding-round-undisclosed-4d74597 | https://launchbaseafrica.com/2026/08/19/five35-ventures | https://www.pricepally.com/",
+    "funding_confidence": "CONFIRMED_2_SOURCES",
+    "founder_or_marketing_contact": "NOT_FOUND (pricepally.com SSR returns client hydration error; no public leadership contact exposed)",
+    "instagram_url": "https://www.instagram.com/pricepally/",
+    "ig_status": "OK",
+    "ig_followers": "55,624",
+    "ig_post_1": {
+      "raw_timestamp_text": "2026-11-28 (November 28, 2026 in DOM; skipped 3 pinned 2026-07-20 posts at top)",
+      "absolute_date": "2026-11-28",
+      "type": "Photo",
+      "url": "https://www.instagram.com/pricepally/p/DgSWjO5DR8e/"
+    },
+    "ig_post_2": {
+      "raw_timestamp_text": "2026-11-27 (November 27, 2026 in DOM)",
+      "absolute_date": "2026-11-27",
+      "type": "Reel",
+      "url": "https://www.instagram.com/pricepally/reel/DgPhl2ktfWA/"
+    },
+    "ig_post_3": {
+      "raw_timestamp_text": "2026-11-27 (November 27, 2026 in DOM)",
+      "absolute_date": "2026-11-27",
+      "type": "Reel",
+      "url": "https://www.instagram.com/pricepally/reel/DgPObhktnO8/"
+    },
+    "ig_post_4": {
+      "raw_timestamp_text": "2026-11-26 (November 26, 2026 in DOM)",
+      "absolute_date": "2026-11-26",
+      "type": "Reel",
+      "url": "https://www.instagram.com/pricepally/reel/DgNZjo6twi1/"
+    },
+    "ig_post_5": {
+      "raw_timestamp_text": "2026-11-24 (November 24, 2026 in DOM)",
+      "absolute_date": "2026-11-24",
+      "type": "Photo",
+      "url": "https://www.instagram.com/pricepally/p/DgH4dhQDfbO/"
+    },
+    "ig_days_since_latest": 1,
+    "ig_median_gap_days": 0.5,
+    "ig_screenshot_path": "screenshots/pricepally_instagram.png",
+    "blog_url": "https://blog.pricepally.com/",
+    "blog_last_post_date": "2026-02-20 (PricePally Launches HER Program to Empower Women Delivery Partners in Lagos)",
+    "blog_posts_last_90_days": 0,
+    "marketing_titles_found": "NONE_FOUND (no public team roster on pricepally.com SSR; careers portal lists only Monitoring, Evaluation and Inclusion Manager)",
+    "hiring_marketing_role": "NO (only Monitoring, Evaluation and Inclusion Manager open on pricepally.zohorecruit.com)",
+    "need_score": 4,
+    "score_flags": "NO_OR_STALE_BLOG_90D (+2) | NO_MARKETING_TITLE_ON_TEAM (+2)",
+    "qualified": true,
+    "signal_categories": [
+      "blog",
+      "team"
+    ],
+    "unique_offer": "Community-powered farm-fresh and bulk grocery delivery across 4 major Nigerian cities with B2B loyalty rewards and 55.6K+ IG reach.",
+    "closest_overlap": "TBD_PHASE_5",
+    "pitch_hook": "PricePally raised follow-on equity from Five35 Ventures in August 2026 and posts daily on Instagram (55.6K followers), yet its corporate blog (blog.pricepally.com) has been dormant since February 2026 and no marketing leadership is publicly visible.",
+    "evidence_paths": "evidence/phase2/pricepally_83d969846f.md | evidence/phase2/q_pricepally_b11.json | evidence/phase2/q_pricepally_stage_b11.json | evidence/phase4/pricepally_home.md | evidence/phase4/pricepally_about.md | evidence/phase4/pricepally_blog.md | evidence/phase4/pricepally_careers.md | evidence/phase4/pricepally_search.json | evidence/phase4/pricepally_team_search.json | evidence/phase4/pricepally_ig_scrape.md | evidence/phase4/pricepally_ig_interact.json | evidence/phase4/pricepally_ig_stop.json | screenshots/pricepally_instagram.png"
+  },
+  {
+    "slug": "zummey-technologies",
+    "name": "Zummey Technologies",
+    "website": "https://www.zummey.com/",
+    "industry": "Logistics / On-Demand Delivery & E-Mobility",
+    "city": "Benin City",
+    "what_they_do": "On-demand last-mile delivery platform in Benin City (trading as Zummey Logistics) using electric bicycles and dispatch riders to connect SMEs, food vendors, and farmers with fast, low-cost parcel delivery.",
+    "recent_activity": "2026-08-18: Won Edo Youth Impact Forum 2.0 Grant from Edo State Government (https://msmeafricaonline.com/edo-state-awards-%E2%82%A640m-grants-to-10-youth-led-ventures-to-support-business-growth) | 2026-11-25: Actively advertising 500-naira Benin City deliveries via @officialzummey Instagram Reels",
+    "tier": "C",
+    "round_type": "Grant (Edo Youth Impact Forum 2.0)",
+    "amount": "Not disclosed",
+    "funding_date": "2026-08-18",
+    "investors": "Edo State Government",
+    "funding_sources": "https://www.startuplist.africa/funding/zummey-technologies-grant-undisclosed-1513653 | https://msmeafricaonline.com/edo-state-awards-%E2%82%A640m-grants-to-10-youth-led-ventures-to-support-business-growth | https://www.zummey.com/",
+    "funding_confidence": "CONFIRMED_2_SOURCES",
+    "founder_or_marketing_contact": "Aghedo Precious Osama (Director per Nigerian corporate filing RC-7512237); 09068499532",
+    "instagram_url": "https://www.instagram.com/officialzummey/",
+    "ig_status": "OK",
+    "ig_followers": "257",
+    "ig_post_1": {
+      "raw_timestamp_text": "2026-11-25 (November 25, 2026 in DOM; skipped 3 pinned posts at top: 2026-02-23, 2025-10-10, 2025-06-17)",
+      "absolute_date": "2026-11-25",
+      "type": "Reel",
+      "url": "https://www.instagram.com/officialzummey/reel/DgKRkxEIQCs/"
+    },
+    "ig_post_2": {
+      "raw_timestamp_text": "2026-11-20 (November 20, 2026 in DOM)",
+      "absolute_date": "2026-11-20",
+      "type": "Reel",
+      "url": "https://www.instagram.com/officialzummey/reel/Df9Lgv4I308/"
+    },
+    "ig_post_3": {
+      "raw_timestamp_text": "2026-11-19 (November 19, 2026 in DOM)",
+      "absolute_date": "2026-11-19",
+      "type": "Photo",
+      "url": "https://www.instagram.com/officialzummey/p/Df7HR8voTR-/"
+    },
+    "ig_post_4": {
+      "raw_timestamp_text": "2026-11-16 (November 16, 2026 in DOM)",
+      "absolute_date": "2026-11-16",
+      "type": "Photo",
+      "url": "https://www.instagram.com/officialzummey/p/DfzA3AYoKdq/"
+    },
+    "ig_post_5": {
+      "raw_timestamp_text": "2026-11-13 (November 13, 2026 in DOM)",
+      "absolute_date": "2026-11-13",
+      "type": "Reel",
+      "url": "https://www.instagram.com/officialzummey/reel/DfrWAgnoIcr/"
+    },
+    "ig_days_since_latest": 4,
+    "ig_median_gap_days": 3,
+    "ig_screenshot_path": "screenshots/zummey-technologies_instagram.png",
+    "blog_url": "NOT_FOUND",
+    "blog_last_post_date": "NOT_FOUND",
+    "blog_posts_last_90_days": 0,
+    "marketing_titles_found": "NONE_FOUND (no team roster or marketing title on zummey.com or /about)",
+    "hiring_marketing_role": "NO (no careers page on zummey.com)",
+    "need_score": 4,
+    "score_flags": "NO_OR_STALE_BLOG_90D (+2) | NO_MARKETING_TITLE_ON_TEAM (+2)",
+    "qualified": true,
+    "signal_categories": [
+      "blog",
+      "team"
+    ],
+    "unique_offer": "Electric-bicycle and rider-dispatched last-mile logistics in Benin City starting from N400-N500 per delivery with live Android app tracking.",
+    "closest_overlap": "TBD_PHASE_5",
+    "pitch_hook": "Zummey won an Edo State grant in August 2026 and produces frequent Instagram Reels for its 257-follower page, yet lacks any blog/SEO engine and has no dedicated marketing leadership on its site.",
+    "evidence_paths": "evidence/phase2/zummey_sl_b11.md | evidence/phase2/q_zummey_b11.json | evidence/phase4/zummey-technologies_home.md | evidence/phase4/zummey-technologies_about.md | evidence/phase4/zummey-technologies_search2.json | evidence/phase4/zummey-technologies_ig_reel.md | evidence/phase4/zummey-technologies_ig_scrape.md | evidence/phase4/zummey-technologies_ig_interact.json | evidence/phase4/zummey-technologies_ig_stop.json | screenshots/zummey-technologies_instagram.png"
+  },
+  {
+    "slug": "safebox-energy",
+    "name": "Safebox Energy",
+    "website": "https://www.safeboxenergy.com/",
+    "industry": "Renewable Energy / Solar & Energy-as-a-Service",
+    "city": "Benin City",
+    "what_they_do": "Nigerian clean-energy startup providing GreenBand Energy-as-a-Service subscriptions, standalone solar systems, portable PowerBoxes, inverters, solar water pumps, and remote energy monitoring across homes, hospitals, and businesses.",
+    "recent_activity": "2026-08-18: Won Edo Youth Impact Forum 2.0 Grant from Edo State Government (https://msmeafricaonline.com/edo-state-awards-%E2%82%A640m-grants-to-10-youth-led-ventures-to-support-business-growth) | 2026-11-27: Running active festive 20% discount solar campaign on Instagram (@safeboxenergy)",
+    "tier": "C",
+    "round_type": "Grant (Edo Youth Impact Forum 2.0)",
+    "amount": "Not disclosed",
+    "funding_date": "2026-08-18",
+    "investors": "Edo State Government",
+    "funding_sources": "https://www.startuplist.africa/funding/safebox-energy-grant-undisclosed-4ad7402 | https://msmeafricaonline.com/edo-state-awards-%E2%82%A640m-grants-to-10-youth-led-ventures-to-support-business-growth | https://www.safeboxenergy.com/",
+    "funding_confidence": "CONFIRMED_2_SOURCES",
+    "founder_or_marketing_contact": "Founder & CEO (unnamed on /about-us); WhatsApp wa.link/li1jgu",
+    "instagram_url": "https://www.instagram.com/safeboxenergy/",
+    "ig_status": "OK",
+    "ig_followers": "410",
+    "ig_post_1": {
+      "raw_timestamp_text": "2026-11-27 (November 27, 2026 in DOM; skipped 3 pinned posts at top: 2026-08-05, 2026-11-04, 2026-08-31)",
+      "absolute_date": "2026-11-27",
+      "type": "Reel",
+      "url": "https://www.instagram.com/safeboxenergy/reel/DgPM3cHBLzp/"
+    },
+    "ig_post_2": {
+      "raw_timestamp_text": "2026-11-24 (November 24, 2026 in DOM)",
+      "absolute_date": "2026-11-24",
+      "type": "Reel",
+      "url": "https://www.instagram.com/safeboxenergy/reel/DgHpsVeA4Jm/"
+    },
+    "ig_post_3": {
+      "raw_timestamp_text": "2026-11-18 (November 18, 2026 in DOM)",
+      "absolute_date": "2026-11-18",
+      "type": "Carousel",
+      "url": "https://www.instagram.com/safeboxenergy/p/Df4bvR4AOsP/"
+    },
+    "ig_post_4": {
+      "raw_timestamp_text": "2026-11-16 (November 16, 2026 in DOM)",
+      "absolute_date": "2026-11-16",
+      "type": "Reel",
+      "url": "https://www.instagram.com/safeboxenergy/reel/Dfy-SKXP9oO/"
+    },
+    "ig_post_5": {
+      "raw_timestamp_text": "2026-11-13 (November 13, 2026 in DOM)",
+      "absolute_date": "2026-11-13",
+      "type": "Reel",
+      "url": "https://www.instagram.com/safeboxenergy/reel/DfrWwj-AT5S/"
+    },
+    "ig_days_since_latest": 2,
+    "ig_median_gap_days": 3,
+    "ig_screenshot_path": "screenshots/safebox-energy_instagram.png",
+    "blog_url": "NOT_FOUND",
+    "blog_last_post_date": "NOT_FOUND",
+    "blog_posts_last_90_days": 0,
+    "marketing_titles_found": "NONE_FOUND (/about-us cites unnamed 'Founder & CEO' and mentions project managers/engineers/support agents with no named team roster or marketing title)",
+    "hiring_marketing_role": "NO (no careers page on safeboxenergy.com)",
+    "need_score": 4,
+    "score_flags": "NO_OR_STALE_BLOG_90D (+2) | NO_MARKETING_TITLE_ON_TEAM (+2)",
+    "qualified": true,
+    "signal_categories": [
+      "blog",
+      "team"
+    ],
+    "unique_offer": "GreenBand Energy-as-a-Service solar subscriptions plus smart hardware (PowerBoxes, inverters, solar water pumps) with 300+ completed Nigerian projects.",
+    "closest_overlap": "TBD_PHASE_5",
+    "pitch_hook": "Safebox Energy won an Edo State grant in August 2026 and promotes GreenBand EaaS actively on Instagram, yet has zero blog/editorial content to capture B2B healthcare/SME search intent and no visible marketing leadership.",
+    "evidence_paths": "evidence/phase2/q_safebox_b11.json | evidence/phase1/hy_sl_ng_renew_2026.md | evidence/phase4/safebox-energy_home.md | evidence/phase4/safebox-energy_about.md | evidence/phase4/safebox-energy_ig_scrape.md | evidence/phase4/safebox-energy_ig_interact.json | evidence/phase4/safebox-energy_ig_stop.json | screenshots/safebox-energy_instagram.png"
+  },
+  {
+    "slug": "dawn-ai-study",
+    "name": "DAWN AI Study",
+    "website": "https://dawnaistudy.com/",
+    "industry": "EdTech / Neurotechnology & Inclusive AI Learning",
+    "city": "Lagos",
+    "what_they_do": "Inclusive NeuroEdTech platform (AIDA by DAWN) offering AI-guided screening, NeuroProfile assessments, speech/visual playbooks, and classroom differentiation tools for neurodivergent learners (ADHD, autism, dyslexia), parents, teachers, and clinicians.",
+    "recent_activity": "2026-08-04: Selected for Mastercard Foundation EdTech Fellowship Cohort 4 via CcHUB with up to $100K equity-free grant (https://cchub.africa/the-mastercard-foundation-edtech-fellowship-backs-12-early-stage-nigerian-startups-advancing-inclusive-education-through-innovation-and-evidence/) | 2026-10-12: Incorporated DAWN AI, Inc. (Delaware) | 2026-11-11: Promoting #GetIncluded Lagos 500-school rollout on Instagram",
+    "tier": "C",
+    "round_type": "Equity-free Grant (Mastercard Foundation EdTech Fellowship Cohort 4)",
+    "amount": "Up to $100K",
+    "funding_date": "2026-08-04",
+    "investors": "CcHUB, Mastercard Foundation",
+    "funding_sources": "https://www.startuplist.africa/funding/dawn-ai-study-grant-100k-usd-326a51e | https://cchub.africa/the-mastercard-foundation-edtech-fellowship-backs-12-early-stage-nigerian-startups-advancing-inclusive-education-through-innovation-and-evidence/ | https://dawnaistudy.com/",
+    "funding_confidence": "CONFIRMED_2_SOURCES",
+    "founder_or_marketing_contact": "Victor (Founder, per IG video); info@dawnaistudy.com; partnerships@dawnaistudy.com",
+    "instagram_url": "https://www.instagram.com/dawnaistudy/",
+    "ig_status": "OK",
+    "ig_followers": "213",
+    "ig_post_1": {
+      "raw_timestamp_text": "2026-11-11 (November 11, 2026 in DOM)",
+      "absolute_date": "2026-11-11",
+      "type": "Photo",
+      "url": "https://www.instagram.com/dawnaistudy/p/DfmrWnOo-0B/"
+    },
+    "ig_post_2": {
+      "raw_timestamp_text": "2026-11-10 in markdown (November 09, 2026 UTC in DOM)",
+      "absolute_date": "2026-11-10",
+      "type": "Carousel",
+      "url": "https://www.instagram.com/dawnaistudy/p/DfjV6EriE4F/"
+    },
+    "ig_post_3": {
+      "raw_timestamp_text": "2026-11-08 (November 08, 2026 in DOM)",
+      "absolute_date": "2026-11-08",
+      "type": "Photo",
+      "url": "https://www.instagram.com/sabinannyofficial/p/Dfebf1Zu49O/"
+    },
+    "ig_post_4": {
+      "raw_timestamp_text": "2026-10-20 (October 20, 2026 in DOM)",
+      "absolute_date": "2026-10-20",
+      "type": "Reel",
+      "url": "https://www.instagram.com/cchubafrica/reel/DeuUhyoKDJs/"
+    },
+    "ig_post_5": {
+      "raw_timestamp_text": "2026-10-15 (October 15, 2026 in DOM)",
+      "absolute_date": "2026-10-15",
+      "type": "Carousel",
+      "url": "https://www.instagram.com/dawnaistudy/p/DegfWDeiPqP/"
+    },
+    "ig_days_since_latest": 18,
+    "ig_median_gap_days": 3.5,
+    "ig_screenshot_path": "screenshots/dawn-ai-study_instagram.png",
+    "blog_url": "https://dawnaistudy.com/resources (8 static PDF guides/toolkits, featured guide labeled 2024; no blog posts)",
+    "blog_last_post_date": "NOT_FOUND",
+    "blog_posts_last_90_days": 0,
+    "marketing_titles_found": "NONE_FOUND (no public team roster or marketing/growth titles on dawnaistudy.com)",
+    "hiring_marketing_role": "NO (no careers page on dawnaistudy.com)",
+    "need_score": 6,
+    "score_flags": "IG_STALE_14D (+1) | IG_IRREGULAR_GAP (+1) | NO_OR_STALE_BLOG_90D (+2) | NO_MARKETING_TITLE_ON_TEAM (+2)",
+    "qualified": true,
+    "signal_categories": [
+      "Instagram",
+      "blog",
+      "team"
+    ],
+    "unique_offer": "Multimodal AI neurodiversity screening and tailored K-12/clinician support platform (AIDA) supporting 46+ learning traits across 200K+ users.",
+    "closest_overlap": "TBD_PHASE_5",
+    "pitch_hook": "DAWN AI Study secured up to $100K from CcHUB/Mastercard Foundation in August 2026 for its 500-school Lagos rollout, yet posts irregularly on a 213-follower Instagram (18 days stale), lacks an active editorial blog, and shows no dedicated marketing hire.",
+    "evidence_paths": "evidence/phase2/dawn_ai_study_665af4b7c4.md | evidence/phase1/hy_cchub_edtech_12.md | evidence/phase4/dawn-ai-study_home.md | evidence/phase4/dawn-ai-study_team.md | evidence/phase4/dawn-ai-study_blog.md | evidence/phase4/dawn-ai-study_search.json | evidence/phase4/dawn-ai-study_ig_scrape.md | evidence/phase4/dawn-ai-study_ig_interact.json | evidence/phase4/dawn-ai-study_ig_stop.json | screenshots/dawn-ai-study_instagram.png"
+  },
+  {
+    "slug": "lena",
+    "name": "Lena",
+    "website": "https://lena.africa/",
+    "industry": "EdTech / K-12 & Higher-Ed Learning Management System",
+    "city": "Nigeria",
+    "what_they_do": "Offline-capable AI learning management system (Lena for Schools, Teachers, Students, and Lena Agent) for K-12 and higher-education institutions in underserved Nigerian communities.",
+    "recent_activity": "2026-08-04: Selected for Mastercard Foundation EdTech Fellowship Cohort 4 via CcHUB with up to $100K equity-free grant (https://cchub.africa/the-mastercard-foundation-edtech-fellowship-backs-12-early-stage-nigerian-startups-advancing-inclusive-education-through-innovation-and-evidence/) | 2026-10-28: Published Lena Agent course-reading post on /now | 2026-11-16: Shipped offline-mode and join-by-link release on /changelog",
+    "tier": "C",
+    "round_type": "Equity-free Grant (Mastercard Foundation EdTech Fellowship Cohort 4)",
+    "amount": "Up to $100K",
+    "funding_date": "2026-08-04",
+    "investors": "CcHUB, Mastercard Foundation",
+    "funding_sources": "https://www.startuplist.africa/funding/lena-grant-100k-usd-58bf4a5 | https://cchub.africa/the-mastercard-foundation-edtech-fellowship-backs-12-early-stage-nigerian-startups-advancing-inclusive-education-through-innovation-and-evidence/ | https://lena.africa/",
+    "funding_confidence": "CONFIRMED_2_SOURCES",
+    "founder_or_marketing_contact": "Fortune Emmanuel-King, Mubarak Idoko, Osaro Adade, Precious Ukaegbu (Co-founders per /about); sales@lena.africa",
+    "instagram_url": "https://www.instagram.com/lena.africahq/",
+    "ig_status": "OK",
+    "ig_followers": "162",
+    "ig_post_1": {
+      "raw_timestamp_text": "2025-10-25 (October 25, 2025 in DOM)",
+      "absolute_date": "2025-10-25",
+      "type": "Reel",
+      "url": "https://www.instagram.com/lena.africahq/reel/DQPP6rHjJsZ/"
+    },
+    "ig_post_2": {
+      "raw_timestamp_text": "2025-07-05 (July 05, 2025 in DOM)",
+      "absolute_date": "2025-07-05",
+      "type": "Carousel",
+      "url": "https://www.instagram.com/cradlerintl/p/DLt4mVmtPIv/"
+    },
+    "ig_post_3": {
+      "raw_timestamp_text": "2025-06-21 (June 21, 2025 in DOM)",
+      "absolute_date": "2025-06-21",
+      "type": "Photo",
+      "url": "https://www.instagram.com/cradlerintl/p/DLKNYGSI6tD/"
+    },
+    "ig_post_4": {
+      "raw_timestamp_text": "2025-06-11 in markdown (June 10, 2025 UTC in DOM)",
+      "absolute_date": "2025-06-11",
+      "type": "Reel",
+      "url": "https://www.instagram.com/cradlerintl/reel/DKvWnlyM_mT/"
+    },
+    "ig_post_5": {
+      "raw_timestamp_text": "2025-06-02 (June 02, 2025 in DOM)",
+      "absolute_date": "2025-06-02",
+      "type": "Photo",
+      "url": "https://www.instagram.com/cradlerintl/p/DKZqGius6Mc/"
+    },
+    "ig_days_since_latest": 400,
+    "ig_median_gap_days": 12,
+    "ig_screenshot_path": "screenshots/lena_instagram.png",
+    "blog_url": "https://lena.africa/now",
+    "blog_last_post_date": "2026-10-28 (Lena Agent can now read a whole course; /changelog updated 2026-11-16)",
+    "blog_posts_last_90_days": 1,
+    "marketing_titles_found": "NONE_FOUND (4 Co-founders listed on /about with no marketing/growth titles)",
+    "hiring_marketing_role": "NO (/about explicitly states 'We are not hiring at the moment. Check back later.')",
+    "need_score": 6,
+    "score_flags": "IG_STALE_30D (+2) | IG_MEDIAN_GAP_7D (+1) | IG_IRREGULAR_GAP (+1) | NO_MARKETING_TITLE_ON_TEAM (+2)",
+    "qualified": true,
+    "signal_categories": [
+      "Instagram",
+      "team"
+    ],
+    "unique_offer": "Offline-first school, teacher, and student LMS paired with course-grounded Lena Agent AI tutoring for low-resource Nigerian classrooms.",
+    "closest_overlap": "TBD_PHASE_5",
+    "pitch_hook": "Lena won up to $100K from CcHUB/Mastercard Foundation in August 2026 and actively ships product updates on /now, yet its Instagram (@lena.africahq) has been dormant since October 2025 (400 days) and its 4-founder team has no dedicated marketing lead.",
+    "evidence_paths": "evidence/phase2/lena_241b7217ae.md | evidence/phase1/hy_cchub_edtech_12.md | evidence/phase4/lena_home.md | evidence/phase4/lena_about.md | evidence/phase4/lena_now.md | evidence/phase4/lena_search.json | evidence/phase4/lena_ig_scrape.md | evidence/phase4/lena_ig_interact.json | evidence/phase4/lena_ig_stop.json | screenshots/lena_instagram.png"
   }
 ]

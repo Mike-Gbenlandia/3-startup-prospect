@@ -1,0 +1,69 @@
+{
+  "slug": "safebox-energy",
+  "name": "Safebox Energy",
+  "website": "https://www.safeboxenergy.com/",
+  "industry": "Renewable Energy / Solar & Energy-as-a-Service",
+  "city": "Benin City",
+  "what_they_do": "Nigerian clean-energy startup providing GreenBand Energy-as-a-Service subscriptions, standalone solar systems, portable PowerBoxes, inverters, solar water pumps, and remote energy monitoring across homes, hospitals, and businesses.",
+  "recent_activity": "2026-08-18: Won Edo Youth Impact Forum 2.0 Grant from Edo State Government (https://msmeafricaonline.com/edo-state-awards-%E2%82%A640m-grants-to-10-youth-led-ventures-to-support-business-growth) | 2026-11-27: Running active festive 20% discount solar campaign on Instagram (@safeboxenergy)",
+  "tier": "C",
+  "round_type": "Grant (Edo Youth Impact Forum 2.0)",
+  "amount": "Not disclosed",
+  "funding_date": "2026-08-18",
+  "investors": "Edo State Government",
+  "funding_sources": "https://www.startuplist.africa/funding/safebox-energy-grant-undisclosed-4ad7402 | https://msmeafricaonline.com/edo-state-awards-%E2%82%A640m-grants-to-10-youth-led-ventures-to-support-business-growth | https://www.safeboxenergy.com/",
+  "funding_confidence": "CONFIRMED_2_SOURCES",
+  "founder_or_marketing_contact": "Founder & CEO (unnamed on /about-us); WhatsApp wa.link/li1jgu",
+  "instagram_url": "https://www.instagram.com/safeboxenergy/",
+  "ig_status": "OK",
+  "ig_followers": "410",
+  "ig_post_1": {
+    "raw_timestamp_text": "2026-11-27 (November 27, 2026 in DOM; skipped 3 pinned posts at top: 2026-08-05, 2026-11-04, 2026-08-31)",
+    "absolute_date": "2026-11-27",
+    "type": "Reel",
+    "url": "https://www.instagram.com/safeboxenergy/reel/DgPM3cHBLzp/"
+  },
+  "ig_post_2": {
+    "raw_timestamp_text": "2026-11-24 (November 24, 2026 in DOM)",
+    "absolute_date": "2026-11-24",
+    "type": "Reel",
+    "url": "https://www.instagram.com/safeboxenergy/reel/DgHpsVeA4Jm/"
+  },
+  "ig_post_3": {
+    "raw_timestamp_text": "2026-11-18 (November 18, 2026 in DOM)",
+    "absolute_date": "2026-11-18",
+    "type": "Carousel",
+    "url": "https://www.instagram.com/safeboxenergy/p/Df4bvR4AOsP/"
+  },
+  "ig_post_4": {
+    "raw_timestamp_text": "2026-11-16 (November 16, 2026 in DOM)",
+    "absolute_date": "2026-11-16",
+    "type": "Reel",
+    "url": "https://www.instagram.com/safeboxenergy/reel/Dfy-SKXP9oO/"
+  },
+  "ig_post_5": {
+    "raw_timestamp_text": "2026-11-13 (November 13, 2026 in DOM)",
+    "absolute_date": "2026-11-13",
+    "type": "Reel",
+    "url": "https://www.instagram.com/safeboxenergy/reel/DfrWwj-AT5S/"
+  },
+  "ig_days_since_latest": 2,
+  "ig_median_gap_days": 3,
+  "ig_screenshot_path": "screenshots/safebox-energy_instagram.png",
+  "blog_url": "NOT_FOUND",
+  "blog_last_post_date": "NOT_FOUND",
+  "blog_posts_last_90_days": 0,
+  "marketing_titles_found": "NONE_FOUND (/about-us cites unnamed 'Founder & CEO' and mentions project managers/engineers/support agents with no named team roster or marketing title)",
+  "hiring_marketing_role": "NO (no careers page on safeboxenergy.com)",
+  "need_score": 4,
+  "score_flags": "NO_OR_STALE_BLOG_90D (+2) | NO_MARKETING_TITLE_ON_TEAM (+2)",
+  "qualified": true,
+  "signal_categories": [
+    "blog",
+    "team"
+  ],
+  "unique_offer": "GreenBand Energy-as-a-Service solar subscriptions plus smart hardware (PowerBoxes, inverters, solar water pumps) with 300+ completed Nigerian projects.",
+  "closest_overlap": "TBD_PHASE_5",
+  "pitch_hook": "Safebox Energy won an Edo State grant in August 2026 and promotes GreenBand EaaS actively on Instagram, yet has zero blog/editorial content to capture B2B healthcare/SME search intent and no visible marketing leadership.",
+  "evidence_paths": "evidence/phase2/q_safebox_b11.json | evidence/phase1/hy_sl_ng_renew_2026.md | evidence/phase4/safebox-energy_home.md | evidence/phase4/safebox-energy_about.md | evidence/phase4/safebox-energy_ig_scrape.md | evidence/phase4/safebox-energy_ig_interact.json | evidence/phase4/safebox-energy_ig_stop.json | screenshots/safebox-energy_instagram.png"
+}

@@ -1,0 +1,31 @@
+{
+  "httpStatus": 200,
+  "success": true,
+  "data": {
+    "markdown": "# Reel by Logistics, dispatch rider in Benin City (@officialzummey)\n\nYour customers deserve more than a great product, they deserve a smooth delivery experience too. 📦✨\n\nWith the right logistics partner, you can keep customers happy, reduce delivery stress and focus on growing your business.\n\nReady for better deliveries? Switch to Zummey Logistics today. 🏍️💨\n\n#ZummeyLogistics #ReliableDelivery #BusinessGrowth #LogisticsNigeria #DeliveryMadeEasy\n\n2026-11-12 · 8 likes · 0 comments · 85 plays\n",
+    "metadata": {
+      "description": "Your customers deserve more than a great product, they deserve a smooth delivery experience too. 📦✨ With the right logistics partner, you can keep customers happy, reduce delivery stress and focus on growing your business. Ready for better deliveries? Switch to Zummey Logistics…",
+      "title": "Reel by Logistics, dispatch rider in Benin City (@officialzummey)",
+      "scrapeId": "01a22697-85c5-7587-9e46-c65aa5019897",
+      "sourceURL": "https://www.instagram.com/reel/DfopT4DImfl/",
+      "url": "https://www.instagram.com/p/DfopT4DImfl/",
+      "statusCode": 200,
+      "contentType": "text/markdown",
+      "proxyUsed": "basic",
+      "provider": {
+        "id": "influencers-club",
+        "creditsCost": 10,
+        "steps": [
+          {
+            "provider": "influencers-club",
+            "status": "matched",
+            "creditsCost": 10
+          }
+        ]
+      },
+      "creditsUsed": 10,
+      "concurrencyLimited": false
+    },
+    "links": []
+  }
+}

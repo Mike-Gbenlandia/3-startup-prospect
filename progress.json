@@ -8,9 +8,8 @@
     },
     "audit": {
       "DROPPED": 270,
-      "DONE": 75,
+      "DONE": 80,
       "BLOCKED": 1,
-      "IN_PROGRESS": 5,
       "PENDING": 41
     },
     "total_candidates": 392
@@ -20,6 +19,6 @@
     "step": null,
     "open_session_ids": []
   },
-  "next_action": "Audit Batch 15 (pricepally, zummey-technologies, safebox-energy, dawn-ai-study, lena)",
-  "last_updated": "2026-11-29T09:14:57.318Z"
+  "next_action": "Audit Batch 16 (ileemore-technologies, heels-and-tech, nursepadi, lalitah, traindtrainer)",
+  "last_updated": "2026-11-29T09:19:19.984Z"
 }

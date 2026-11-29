@@ -1,0 +1,39 @@
+{
+  "httpStatus": 200,
+  "success": true,
+  "data": {
+    "web": [
+      {
+        "url": "https://www.instagram.com/lena.africahq/",
+        "title": "Lena Africa (@lena.africahq) • Instagram photos and videos",
+        "description": "Lena Africa · @lena.africahq. 32 posts. 162 followers. 224 following. Nonprofit organization. We are HackNG, and our aim is to create practical solutions to the ...",
+        "position": 1
+      },
+      {
+        "url": "https://www.facebook.com/LenaAfricaOfficial/photos/",
+        "title": "Lena Africa (@LenaAfricaOfficial) - Photos",
+        "description": "Lena Africa, Durban. 214 likes. Funky plus size Queen teaching you to rock your curves and love yourself. Ill teach you how to dress for your body and...",
+        "position": 2
+      },
+      {
+        "url": "https://ai.digitallyfitawards.com/nominee?slug=lena&event=africa-ai-future-awards",
+        "title": "Lena · Africa AI Future Awards",
+        "description": "Lena delivers curriculum-aligned lessons with an AI tutor. Follow Us Instagram X Facebook. An AI-powered mathematics tutor designed to tackle Nigeria's ...",
+        "position": 3
+      },
+      {
+        "url": "https://www.instagram.com/p/CJzUBEcDIpq/",
+        "title": "Be there at 6:15 pm GMT +1 prompt tomorrow as this HackNG ...",
+        "description": "Hey everyone! We need y'alls help big time! The Marvelous @mubbiee is pitching for our startup(https://lena.africa/ ) in the Founders Live Prime Time 2024 ...",
+        "position": 4
+      },
+      {
+        "url": "https://www.instagram.com/reel/DKMx12rIrWc/",
+        "title": "I m glad that I ve been under the artistic direction of one of the Best Swedish ...",
+        "position": 5
+      }
+    ]
+  },
+  "id": "01a22696-fc82-70b2-b299-1e34aa490ae0",
+  "creditsUsed": 2
+}

@@ -1,0 +1,40 @@
+{
+  "httpStatus": 200,
+  "success": true,
+  "data": {
+    "web": [
+      {
+        "url": "https://www.pricepally.com/about?srsltid=AY6E960OKL2Use5keGoMok-6pgkyJf-okkQpSTbVeHcA6pdKaXs5hCeB",
+        "title": "About | PricePally - Online grocery store",
+        "description": "About PricePally. ... It's about empowering African farmers, reducing post-harvest loss, improving food access, and creating a system that supports both ...",
+        "position": 1
+      },
+      {
+        "url": "https://pricepally.zohorecruit.com/jobs/Careers?utm_source=yeshub.ng",
+        "title": "Jobs at Pricepally Nigeria Limited",
+        "description": "Everyone at Pricepally Nigeria Limited is free to explore and work the way you want. Come join us!",
+        "position": 2
+      },
+      {
+        "url": "https://www.glassdoor.com/Salary/PricePally-Lagos-Salaries-EI_IE6718904.0,10_IL.11,16_IC2543876.htm",
+        "title": "PricePally Salaries in Lagos",
+        "description": "PricePally pay & benefits PricePally salaries PricePally salaries in Lagos. Glassdoor. About / Press · Awards · Blog · Research · Contact Us · Guides. Employers.",
+        "position": 3
+      },
+      {
+        "url": "https://ng.indeed.com/cmp/Pricepally",
+        "title": "Pricepally Careers and Employment",
+        "description": "... , and CEO insights. Compare pay for popular roles and read about the team's work-life balance. Uncover why Pricepally is the best company for you.",
+        "position": 4
+      },
+      {
+        "url": "https://www.myjobmag.com/jobs-at/pricepally",
+        "title": "Pricepally Jobs in Nigeria",
+        "description": "Marketing and Communication Media Production and Entertainment Medical ... About Pricepally. In 2019, Pricepally was born to bring innovation to an ...",
+        "position": 5
+      }
+    ]
+  },
+  "id": "01a22697-7026-76c8-a007-823c027cbd6b",
+  "creditsUsed": 2
+}

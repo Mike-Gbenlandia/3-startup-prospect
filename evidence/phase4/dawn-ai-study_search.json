@@ -1,0 +1,40 @@
+{
+  "httpStatus": 200,
+  "success": true,
+  "data": {
+    "web": [
+      {
+        "url": "https://www.dawnaistudy.com/solutions/workplaces",
+        "title": "Education × NeuroTechnology for Every Kind of Mind",
+        "description": "A one-page request template for HR or a disability office. Workplace inclusion. Team-level guidance for managers and people teams.",
+        "position": 1
+      },
+      {
+        "url": "https://dawnaistudy.com/fellowship",
+        "title": "DAWN AI Inclusive Fellowship · Nigeria",
+        "description": "Fellowship Program. Build practical skills to support children, families and inclusive classrooms. Learn about autism, ADHD, dyslexia, dyscalculia, dysgraphia, ...",
+        "position": 2
+      },
+      {
+        "url": "https://dawnaistudy.com/adult-neurotech",
+        "title": "Cognitive support for every stage of life.",
+        "description": "Join thousands of adults using DAWN's neurotechnology to maintain cognitive health, recover from neurological conditions, and excel in their careers.",
+        "position": 3
+      },
+      {
+        "url": "https://dawnaistudy.com/fund-dawn-ai-inc",
+        "title": "Fund DAWN AI, Inc. - Seed Round",
+        "description": "We teach the child. We decode the mind. DAWN pairs everyday classroom tools for parents and teachers with the neurotechnology clinicians and researchers ...",
+        "position": 4
+      },
+      {
+        "url": "https://www.dawnaistudy.com/dawn-academy",
+        "title": "This part didn't load properly",
+        "description": "We teach the child. We decode the mind. DAWN pairs everyday classroom tools for parents and teachers with the neurotechnology clinicians and researchers ...",
+        "position": 5
+      }
+    ]
+  },
+  "id": "01a22697-03e7-73c2-9ffc-e98f6f5dd76a",
+  "creditsUsed": 2
+}

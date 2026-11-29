@@ -1,0 +1,69 @@
+{
+  "slug": "pricepally",
+  "name": "PricePally",
+  "website": "https://www.pricepally.com/",
+  "industry": "Agritech / Online Grocery & Bulk Food E-Commerce",
+  "city": "Lagos",
+  "what_they_do": "Nigerian online farm-fresh food and grocery platform enabling individuals and businesses in Lagos, Abuja, Ibadan, and Port Harcourt to buy bulk and household groceries directly from farmers and wholesalers.",
+  "recent_activity": "2026-08-19: Secured follow-on equity investment led by Five35 Ventures (https://launchbaseafrica.com/2026/08/19/five35-ventures) | 2026-08-25: Posted Monitoring, Evaluation and Inclusion Manager role on Zoho Recruit (https://pricepally.zohorecruit.com/jobs/Careers) | 2026-11-28: Active daily promos on Instagram (@pricepally, 55,624 followers)",
+  "tier": "C",
+  "round_type": "Follow-on Equity Investment (round stage unspecified)",
+  "amount": "Not disclosed",
+  "funding_date": "2026-08-19",
+  "investors": "Five35 Ventures (lead)",
+  "funding_sources": "https://www.startuplist.africa/funding/pricepally-funding-round-undisclosed-4d74597 | https://launchbaseafrica.com/2026/08/19/five35-ventures | https://www.pricepally.com/",
+  "funding_confidence": "CONFIRMED_2_SOURCES",
+  "founder_or_marketing_contact": "NOT_FOUND (pricepally.com SSR returns client hydration error; no public leadership contact exposed)",
+  "instagram_url": "https://www.instagram.com/pricepally/",
+  "ig_status": "OK",
+  "ig_followers": "55,624",
+  "ig_post_1": {
+    "raw_timestamp_text": "2026-11-28 (November 28, 2026 in DOM; skipped 3 pinned 2026-07-20 posts at top)",
+    "absolute_date": "2026-11-28",
+    "type": "Photo",
+    "url": "https://www.instagram.com/pricepally/p/DgSWjO5DR8e/"
+  },
+  "ig_post_2": {
+    "raw_timestamp_text": "2026-11-27 (November 27, 2026 in DOM)",
+    "absolute_date": "2026-11-27",
+    "type": "Reel",
+    "url": "https://www.instagram.com/pricepally/reel/DgPhl2ktfWA/"
+  },
+  "ig_post_3": {
+    "raw_timestamp_text": "2026-11-27 (November 27, 2026 in DOM)",
+    "absolute_date": "2026-11-27",
+    "type": "Reel",
+    "url": "https://www.instagram.com/pricepally/reel/DgPObhktnO8/"
+  },
+  "ig_post_4": {
+    "raw_timestamp_text": "2026-11-26 (November 26, 2026 in DOM)",
+    "absolute_date": "2026-11-26",
+    "type": "Reel",
+    "url": "https://www.instagram.com/pricepally/reel/DgNZjo6twi1/"
+  },
+  "ig_post_5": {
+    "raw_timestamp_text": "2026-11-24 (November 24, 2026 in DOM)",
+    "absolute_date": "2026-11-24",
+    "type": "Photo",
+    "url": "https://www.instagram.com/pricepally/p/DgH4dhQDfbO/"
+  },
+  "ig_days_since_latest": 1,
+  "ig_median_gap_days": 0.5,
+  "ig_screenshot_path": "screenshots/pricepally_instagram.png",
+  "blog_url": "https://blog.pricepally.com/",
+  "blog_last_post_date": "2026-02-20 (PricePally Launches HER Program to Empower Women Delivery Partners in Lagos)",
+  "blog_posts_last_90_days": 0,
+  "marketing_titles_found": "NONE_FOUND (no public team roster on pricepally.com SSR; careers portal lists only Monitoring, Evaluation and Inclusion Manager)",
+  "hiring_marketing_role": "NO (only Monitoring, Evaluation and Inclusion Manager open on pricepally.zohorecruit.com)",
+  "need_score": 4,
+  "score_flags": "NO_OR_STALE_BLOG_90D (+2) | NO_MARKETING_TITLE_ON_TEAM (+2)",
+  "qualified": true,
+  "signal_categories": [
+    "blog",
+    "team"
+  ],
+  "unique_offer": "Community-powered farm-fresh and bulk grocery delivery across 4 major Nigerian cities with B2B loyalty rewards and 55.6K+ IG reach.",
+  "closest_overlap": "TBD_PHASE_5",
+  "pitch_hook": "PricePally raised follow-on equity from Five35 Ventures in August 2026 and posts daily on Instagram (55.6K followers), yet its corporate blog (blog.pricepally.com) has been dormant since February 2026 and no marketing leadership is publicly visible.",
+  "evidence_paths": "evidence/phase2/pricepally_83d969846f.md | evidence/phase2/q_pricepally_b11.json | evidence/phase2/q_pricepally_stage_b11.json | evidence/phase4/pricepally_home.md | evidence/phase4/pricepally_about.md | evidence/phase4/pricepally_blog.md | evidence/phase4/pricepally_careers.md | evidence/phase4/pricepally_search.json | evidence/phase4/pricepally_team_search.json | evidence/phase4/pricepally_ig_scrape.md | evidence/phase4/pricepally_ig_interact.json | evidence/phase4/pricepally_ig_stop.json | screenshots/pricepally_instagram.png"
+}

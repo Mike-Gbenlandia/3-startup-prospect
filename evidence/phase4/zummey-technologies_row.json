@@ -1,0 +1,69 @@
+{
+  "slug": "zummey-technologies",
+  "name": "Zummey Technologies",
+  "website": "https://www.zummey.com/",
+  "industry": "Logistics / On-Demand Delivery & E-Mobility",
+  "city": "Benin City",
+  "what_they_do": "On-demand last-mile delivery platform in Benin City (trading as Zummey Logistics) using electric bicycles and dispatch riders to connect SMEs, food vendors, and farmers with fast, low-cost parcel delivery.",
+  "recent_activity": "2026-08-18: Won Edo Youth Impact Forum 2.0 Grant from Edo State Government (https://msmeafricaonline.com/edo-state-awards-%E2%82%A640m-grants-to-10-youth-led-ventures-to-support-business-growth) | 2026-11-25: Actively advertising 500-naira Benin City deliveries via @officialzummey Instagram Reels",
+  "tier": "C",
+  "round_type": "Grant (Edo Youth Impact Forum 2.0)",
+  "amount": "Not disclosed",
+  "funding_date": "2026-08-18",
+  "investors": "Edo State Government",
+  "funding_sources": "https://www.startuplist.africa/funding/zummey-technologies-grant-undisclosed-1513653 | https://msmeafricaonline.com/edo-state-awards-%E2%82%A640m-grants-to-10-youth-led-ventures-to-support-business-growth | https://www.zummey.com/",
+  "funding_confidence": "CONFIRMED_2_SOURCES",
+  "founder_or_marketing_contact": "Aghedo Precious Osama (Director per Nigerian corporate filing RC-7512237); 09068499532",
+  "instagram_url": "https://www.instagram.com/officialzummey/",
+  "ig_status": "OK",
+  "ig_followers": "257",
+  "ig_post_1": {
+    "raw_timestamp_text": "2026-11-25 (November 25, 2026 in DOM; skipped 3 pinned posts at top: 2026-02-23, 2025-10-10, 2025-06-17)",
+    "absolute_date": "2026-11-25",
+    "type": "Reel",
+    "url": "https://www.instagram.com/officialzummey/reel/DgKRkxEIQCs/"
+  },
+  "ig_post_2": {
+    "raw_timestamp_text": "2026-11-20 (November 20, 2026 in DOM)",
+    "absolute_date": "2026-11-20",
+    "type": "Reel",
+    "url": "https://www.instagram.com/officialzummey/reel/Df9Lgv4I308/"
+  },
+  "ig_post_3": {
+    "raw_timestamp_text": "2026-11-19 (November 19, 2026 in DOM)",
+    "absolute_date": "2026-11-19",
+    "type": "Photo",
+    "url": "https://www.instagram.com/officialzummey/p/Df7HR8voTR-/"
+  },
+  "ig_post_4": {
+    "raw_timestamp_text": "2026-11-16 (November 16, 2026 in DOM)",
+    "absolute_date": "2026-11-16",
+    "type": "Photo",
+    "url": "https://www.instagram.com/officialzummey/p/DfzA3AYoKdq/"
+  },
+  "ig_post_5": {
+    "raw_timestamp_text": "2026-11-13 (November 13, 2026 in DOM)",
+    "absolute_date": "2026-11-13",
+    "type": "Reel",
+    "url": "https://www.instagram.com/officialzummey/reel/DfrWAgnoIcr/"
+  },
+  "ig_days_since_latest": 4,
+  "ig_median_gap_days": 3,
+  "ig_screenshot_path": "screenshots/zummey-technologies_instagram.png",
+  "blog_url": "NOT_FOUND",
+  "blog_last_post_date": "NOT_FOUND",
+  "blog_posts_last_90_days": 0,
+  "marketing_titles_found": "NONE_FOUND (no team roster or marketing title on zummey.com or /about)",
+  "hiring_marketing_role": "NO (no careers page on zummey.com)",
+  "need_score": 4,
+  "score_flags": "NO_OR_STALE_BLOG_90D (+2) | NO_MARKETING_TITLE_ON_TEAM (+2)",
+  "qualified": true,
+  "signal_categories": [
+    "blog",
+    "team"
+  ],
+  "unique_offer": "Electric-bicycle and rider-dispatched last-mile logistics in Benin City starting from N400-N500 per delivery with live Android app tracking.",
+  "closest_overlap": "TBD_PHASE_5",
+  "pitch_hook": "Zummey won an Edo State grant in August 2026 and produces frequent Instagram Reels for its 257-follower page, yet lacks any blog/SEO engine and has no dedicated marketing leadership on its site.",
+  "evidence_paths": "evidence/phase2/zummey_sl_b11.md | evidence/phase2/q_zummey_b11.json | evidence/phase4/zummey-technologies_home.md | evidence/phase4/zummey-technologies_about.md | evidence/phase4/zummey-technologies_search2.json | evidence/phase4/zummey-technologies_ig_reel.md | evidence/phase4/zummey-technologies_ig_scrape.md | evidence/phase4/zummey-technologies_ig_interact.json | evidence/phase4/zummey-technologies_ig_stop.json | screenshots/zummey-technologies_instagram.png"
+}

@@ -1,0 +1,26 @@
+{
+  "httpStatus": 200,
+  "success": true,
+  "data": {
+    "markdown": "## Something went wrong\n\nWe're sorry for the inconvenience. Please try refreshing the page.\n\nRefresh Page\n\nAt PricePally Nigeria Limited (PricePally) we use cookies on our website to help us provide the best browsing experience for you and to enable it function properly. By continuing to use our website you are deemed to have agreed to the use of cookies. To learn more, read our [Cookie's Policy](https://www.pricepally.com/cookie-policy) and [Privacy Policy/Notice](https://www.pricepally.com/privacy-policy).\n\nUnderstood",
+    "metadata": {
+      "viewport": "width=device-width, initial-scale=1",
+      "title": "About | PricePally - Online grocery store",
+      "language": "en",
+      "next-size-adjust": "",
+      "description": "About PricePally",
+      "favicon": "https://www.pricepally.com/logo.svg",
+      "scrapeId": "01a22698-0b00-74ab-81d5-6e8258d86404",
+      "sourceURL": "https://www.pricepally.com/about",
+      "url": "https://www.pricepally.com/about",
+      "statusCode": 200,
+      "contentType": "text/html; charset=utf-8",
+      "timezone": "America/New_York",
+      "proxyUsed": "basic",
+      "cacheState": "miss",
+      "indexId": "656acca2-9221-4739-a57c-e964309b6629",
+      "creditsUsed": 1,
+      "concurrencyLimited": false
+    }
+  }
+}

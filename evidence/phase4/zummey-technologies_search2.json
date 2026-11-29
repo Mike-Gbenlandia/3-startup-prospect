@@ -1,0 +1,39 @@
+{
+  "httpStatus": 200,
+  "success": true,
+  "data": {
+    "web": [
+      {
+        "url": "https://www.instagram.com/reel/DfopT4DImfl/",
+        "title": "Your customers deserve more than a great product, they ...",
+        "description": "Switch to Zummey Logistics today. 🏍️ #ZummeyLogistics ... Use Skyefleet logistics, a flight logistics company for all your parcel deliveries ...",
+        "position": 1
+      },
+      {
+        "url": "https://www.instagram.com/p/DfzA3AYoKdq/",
+        "title": "fast, convenient and dependable delivery when you need it. #Zummey ...",
+        "description": "Zummey helps businesses and customers move packages across Benin City without making delivery another daily headache. What matters most to you ...",
+        "position": 2
+      },
+      {
+        "url": "https://www.instagram.com/reel/Dbu9Q_BoMFA/",
+        "title": "Your customers deserve a premium delivery experience. Partner with ...",
+        "position": 3
+      },
+      {
+        "url": "https://www.startuplist.africa/startups/zummey-technologies",
+        "title": "Zummey Technologies: Company Profile, Funding & Investors",
+        "description": "## About Zummey Technologies\nZummey Technologies (trading as Zummey Logistics) runs an on-demand delivery platform in Benin City, Edo State.\n\n## Frequently asked about Zummey Technologies\nZummey Technologies is headquartered in Benin City, Nigeria.\n\nZummey Technologies operates in Logistics, Delivery and Electric Mobility.",
+        "position": 4
+      },
+      {
+        "url": "https://www.zummey.com/privacy",
+        "title": "Privacy Policy",
+        "description": "At Zummey Logistics, we are committed to protecting your personal information and your right to privacy. This policy outlines what data we collect, ...",
+        "position": 5
+      }
+    ]
+  },
+  "id": "01a22696-e91c-727b-bcc5-8e3f680ab286",
+  "creditsUsed": 2
+}

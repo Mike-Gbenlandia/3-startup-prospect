@@ -1,0 +1,69 @@
+{
+  "slug": "lena",
+  "name": "Lena",
+  "website": "https://lena.africa/",
+  "industry": "EdTech / K-12 & Higher-Ed Learning Management System",
+  "city": "Nigeria",
+  "what_they_do": "Offline-capable AI learning management system (Lena for Schools, Teachers, Students, and Lena Agent) for K-12 and higher-education institutions in underserved Nigerian communities.",
+  "recent_activity": "2026-08-04: Selected for Mastercard Foundation EdTech Fellowship Cohort 4 via CcHUB with up to $100K equity-free grant (https://cchub.africa/the-mastercard-foundation-edtech-fellowship-backs-12-early-stage-nigerian-startups-advancing-inclusive-education-through-innovation-and-evidence/) | 2026-10-28: Published Lena Agent course-reading post on /now | 2026-11-16: Shipped offline-mode and join-by-link release on /changelog",
+  "tier": "C",
+  "round_type": "Equity-free Grant (Mastercard Foundation EdTech Fellowship Cohort 4)",
+  "amount": "Up to $100K",
+  "funding_date": "2026-08-04",
+  "investors": "CcHUB, Mastercard Foundation",
+  "funding_sources": "https://www.startuplist.africa/funding/lena-grant-100k-usd-58bf4a5 | https://cchub.africa/the-mastercard-foundation-edtech-fellowship-backs-12-early-stage-nigerian-startups-advancing-inclusive-education-through-innovation-and-evidence/ | https://lena.africa/",
+  "funding_confidence": "CONFIRMED_2_SOURCES",
+  "founder_or_marketing_contact": "Fortune Emmanuel-King, Mubarak Idoko, Osaro Adade, Precious Ukaegbu (Co-founders per /about); sales@lena.africa",
+  "instagram_url": "https://www.instagram.com/lena.africahq/",
+  "ig_status": "OK",
+  "ig_followers": "162",
+  "ig_post_1": {
+    "raw_timestamp_text": "2025-10-25 (October 25, 2025 in DOM)",
+    "absolute_date": "2025-10-25",
+    "type": "Reel",
+    "url": "https://www.instagram.com/lena.africahq/reel/DQPP6rHjJsZ/"
+  },
+  "ig_post_2": {
+    "raw_timestamp_text": "2025-07-05 (July 05, 2025 in DOM)",
+    "absolute_date": "2025-07-05",
+    "type": "Carousel",
+    "url": "https://www.instagram.com/cradlerintl/p/DLt4mVmtPIv/"
+  },
+  "ig_post_3": {
+    "raw_timestamp_text": "2025-06-21 (June 21, 2025 in DOM)",
+    "absolute_date": "2025-06-21",
+    "type": "Photo",
+    "url": "https://www.instagram.com/cradlerintl/p/DLKNYGSI6tD/"
+  },
+  "ig_post_4": {
+    "raw_timestamp_text": "2025-06-11 in markdown (June 10, 2025 UTC in DOM)",
+    "absolute_date": "2025-06-11",
+    "type": "Reel",
+    "url": "https://www.instagram.com/cradlerintl/reel/DKvWnlyM_mT/"
+  },
+  "ig_post_5": {
+    "raw_timestamp_text": "2025-06-02 (June 02, 2025 in DOM)",
+    "absolute_date": "2025-06-02",
+    "type": "Photo",
+    "url": "https://www.instagram.com/cradlerintl/p/DKZqGius6Mc/"
+  },
+  "ig_days_since_latest": 400,
+  "ig_median_gap_days": 12,
+  "ig_screenshot_path": "screenshots/lena_instagram.png",
+  "blog_url": "https://lena.africa/now",
+  "blog_last_post_date": "2026-10-28 (Lena Agent can now read a whole course; /changelog updated 2026-11-16)",
+  "blog_posts_last_90_days": 1,
+  "marketing_titles_found": "NONE_FOUND (4 Co-founders listed on /about with no marketing/growth titles)",
+  "hiring_marketing_role": "NO (/about explicitly states 'We are not hiring at the moment. Check back later.')",
+  "need_score": 6,
+  "score_flags": "IG_STALE_30D (+2) | IG_MEDIAN_GAP_7D (+1) | IG_IRREGULAR_GAP (+1) | NO_MARKETING_TITLE_ON_TEAM (+2)",
+  "qualified": true,
+  "signal_categories": [
+    "Instagram",
+    "team"
+  ],
+  "unique_offer": "Offline-first school, teacher, and student LMS paired with course-grounded Lena Agent AI tutoring for low-resource Nigerian classrooms.",
+  "closest_overlap": "TBD_PHASE_5",
+  "pitch_hook": "Lena won up to $100K from CcHUB/Mastercard Foundation in August 2026 and actively ships product updates on /now, yet its Instagram (@lena.africahq) has been dormant since October 2025 (400 days) and its 4-founder team has no dedicated marketing lead.",
+  "evidence_paths": "evidence/phase2/lena_241b7217ae.md | evidence/phase1/hy_cchub_edtech_12.md | evidence/phase4/lena_home.md | evidence/phase4/lena_about.md | evidence/phase4/lena_now.md | evidence/phase4/lena_search.json | evidence/phase4/lena_ig_scrape.md | evidence/phase4/lena_ig_interact.json | evidence/phase4/lena_ig_stop.json | screenshots/lena_instagram.png"
+}

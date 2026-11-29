@@ -1,0 +1,39 @@
+{
+  "httpStatus": 200,
+  "success": true,
+  "data": {
+    "web": [
+      {
+        "url": "https://www.instagram.com/pricepally/?hl=en",
+        "title": "PricePally.com | Farm fresh food & Groceries ...",
+        "description": "56K followers · 1.9K+ following · 2895 posts · @pricepally: “ Reliable Grocery Delivery Service Farm-fresh foods at your doorstep 7+ years of ...",
+        "position": 1
+      },
+      {
+        "url": "https://blog.pricepally.com/",
+        "title": "Pricepally Blog",
+        "description": "PricePally, Nigeria's leading online food and grocery platform, has teamed up with Power Oil, Nigeria's No.1 healthy cooking oil brand. The ...",
+        "position": 2
+      },
+      {
+        "url": "https://www.instagram.com/reel/DfaGvJftvrt/",
+        "title": "Your sign to shop from us today  Download the PricePally App to ...",
+        "position": 3
+      },
+      {
+        "url": "https://blog.pricepally.com/herprogram/",
+        "title": "PricePally HER Program",
+        "description": "Pricepally, the brand to remember. PricePally HER Program: Earn, Ride | Women Delivery Initiative ...",
+        "position": 4
+      },
+      {
+        "url": "https://www.glassdoor.com/Salary/PricePally-Lagos-Salaries-EI_IE6718904.0,10_IL.11,16_IC2543876.htm",
+        "title": "PricePally Salaries in Lagos",
+        "description": "Explore how much PricePally employees make through salaries, wages, tips, bonuses, stock, commissions and more. Search by job title and location.",
+        "position": 5
+      }
+    ]
+  },
+  "id": "01a22696-be2e-76a9-98ee-327420051a7b",
+  "creditsUsed": 2
+}
