@@ -1,0 +1,70 @@
+{
+  "slug": "skillup-africa",
+  "name": "Skillup Africa",
+  "website": "https://skillupafrica.org/",
+  "industry": "EdTech / Tech Talent Bootcamp & Online School",
+  "city": "Lagos (Abijo GRA), Nigeria",
+  "what_they_do": "Nigerian tech education organization (powered by Zealight Innovation Labs Limited and Euidem Foundation) offering 6-month residential bootcamps (DSEP), online self-paced courses in Product Management, Data Analytics, and Cybersecurity, Skillup Africa Garage hardware/technical training in Ibadan, and Skillup Africa Media Cohort 1 in Ile-Ife.",
+  "recent_activity": "2026-08-04: Selected for Mastercard Foundation EdTech Fellowship Cohort 4 via CcHUB with up to $100K equity-free grant | 2026-02: Opened Skillup Africa Media Cohort 1 Ile-Ife applications and published latest SUA News posts (https://skillupafrica.org/blog/) | 2026-11-05: Shared CcHUB fellowship collaboration reel on Instagram (@_skillupafrica)",
+  "tier": "C",
+  "round_type": "Equity-free Grant (Mastercard Foundation EdTech Fellowship Cohort 4)",
+  "amount": "Up to $100K",
+  "funding_date": "2026-08-04",
+  "investors": "CcHUB, Mastercard Foundation",
+  "funding_sources": "https://www.startuplist.africa/funding/skillup-africa-grant-100k-usd-a71daa1 | https://cchub.africa/the-mastercard-foundation-edtech-fellowship-backs-12-early-stage-nigerian-startups-advancing-inclusive-education-through-innovation-and-evidence/",
+  "funding_confidence": "CONFIRMED_2_SOURCES",
+  "founder_or_marketing_contact": "Temitayo Diadem Adegoke (Founder/Provost); Tosin Adedeji (Executive Director); info@skillupafrica.com.ng",
+  "instagram_url": "https://www.instagram.com/_skillupafrica/",
+  "ig_status": "OK",
+  "ig_followers": "1,436",
+  "ig_post_1": {
+    "raw_timestamp_text": "2026-11-05 (November 05, 2026 in DOM; collab reel with @cchubafrica)",
+    "absolute_date": "2026-11-05",
+    "type": "Reel",
+    "url": "https://www.instagram.com/cchubafrica/reel/DfXg96-qPDU/"
+  },
+  "ig_post_2": {
+    "raw_timestamp_text": "2026-11-05 (November 05, 2026 in DOM)",
+    "absolute_date": "2026-11-05",
+    "type": "Carousel",
+    "url": "https://www.instagram.com/_skillupafrica/p/DfWolydCEmg/"
+  },
+  "ig_post_3": {
+    "raw_timestamp_text": "2026-11-02 (November 02, 2026 in DOM; 2026-11-03 in MD)",
+    "absolute_date": "2026-11-02",
+    "type": "Photo",
+    "url": "https://www.instagram.com/_skillupafrica/p/DfRYfKwoQ0j/"
+  },
+  "ig_post_4": {
+    "raw_timestamp_text": "2026-10-28 (October 28, 2026 in DOM)",
+    "absolute_date": "2026-10-28",
+    "type": "Photo",
+    "url": "https://www.instagram.com/_skillupafrica/p/DfCxrfbIHMq/"
+  },
+  "ig_post_5": {
+    "raw_timestamp_text": "2026-10-23 (October 23, 2026 in DOM)",
+    "absolute_date": "2026-10-23",
+    "type": "Photo",
+    "url": "https://www.instagram.com/_skillupafrica/p/De1qQNJoZqz/"
+  },
+  "ig_days_since_latest": 24,
+  "ig_median_gap_days": 4,
+  "ig_screenshot_path": "screenshots/skillup-africa_instagram.png",
+  "blog_url": "https://skillupafrica.org/blog/",
+  "blog_last_post_date": "2026-02-06",
+  "blog_posts_last_90_days": 0,
+  "marketing_titles_found": "NONE_FOUND (/team lists Advisory Board + Provost Temitayo Diadem Adegoke, Executive Director Tosin Adedeji, QA Lead Bamidele Ogunlade; Project Team section empty)",
+  "hiring_marketing_role": "NO (no public careers page; footer lists Volunteer and Collaborate pages only)",
+  "need_score": 5,
+  "score_flags": "IG_STALE_14D (+1) | NO_OR_STALE_BLOG_90D (+2) | NO_MARKETING_TITLE_ON_TEAM (+2)",
+  "qualified": true,
+  "signal_categories": [
+    "instagram",
+    "blog",
+    "team"
+  ],
+  "unique_offer": "Combines a 6-month residential tech bootcamp, online courses, Skillup Africa Garage technical training in Ibadan, and Skillup Africa Media Cohort 1 in Ile-Ife.",
+  "closest_overlap": "TBD_PHASE_5",
+  "pitch_hook": "Skillup Africa won up to $100K from CcHUB/Mastercard Foundation in August 2026, yet its blog has had no posts since 2026-02-06, @_skillupafrica has not posted in 24 days (since 2026-11-05), homepage counters still display '0K+'/'0+', and /team lists no marketing or growth role.",
+  "evidence_paths": "evidence/phase2/skillup_africa_99053c0b0c.md | evidence/phase1/hy_cchub_edtech_12.md | evidence/phase2/web_b6_edtech2.json | evidence/phase4/skillup-africa_home.json | evidence/phase4/skillup-africa_home.md | evidence/phase4/skillup-africa_about.json | evidence/phase4/skillup-africa_about.md | evidence/phase4/skillup-africa_team.json | evidence/phase4/skillup-africa_team.md | evidence/phase4/skillup-africa_blog.json | evidence/phase4/skillup-africa_blog.md | evidence/phase4/skillup-africa_ig_scrape.json | evidence/phase4/skillup-africa_ig_scrape.md | evidence/phase4/skillup-africa_ig_interact.json | evidence/phase4/skillup-africa_ig_stop.json | screenshots/skillup-africa_instagram.png"
+}

@@ -1,0 +1,107 @@
+{
+  "retrievalDate": "2026-11-27",
+  "slug": "ribara-analytica",
+  "poolEntry": {
+    "name": "Ribara Analytica",
+    "website": "NOT_FOUND",
+    "tier": "C",
+    "status": "VERIFIED",
+    "round_type_exact": "Equity-free Grant (Mastercard Foundation EdTech Fellowship Cohort 4)",
+    "amount": "Up to $100K",
+    "announced_date": "2026-08-04",
+    "investors": "CcHUB, Mastercard Foundation",
+    "hq_location": "Nigeria",
+    "funding_confidence": "CONFIRMED_2_SOURCES",
+    "source_urls": [
+      "https://www.startuplist.africa/funding/ribara-analytica-grant-100k-usd-60f7c9b",
+      "https://cchub.africa/the-mastercard-foundation-edtech-fellowship-backs-12-early-stage-nigerian-startups-advancing-inclusive-education-through-innovation-and-evidence/"
+    ],
+    "evidence_paths": [
+      "evidence/phase2/ribara_analytica_530de8fa21.md",
+      "evidence/phase1/hy_cchub_edtech_12.md"
+    ],
+    "batch_number": 12
+  },
+  "resolvedWebsite": "https://flipbz.org/ribara-analytica-wins-100k-mastercard-foundation-fellowship-for-closing-africas-education-to-employment-gap",
+  "searchCandidates": [
+    {
+      "url": "https://futureoflearning.cchub.africa/startup-directory/ribara-analytica/",
+      "title": "Ribara Analytica - Future of Learning",
+      "description": "### Ribara Analytica\n- Ogun, Nigeria\n\n[[https://ribara.co](https://ribara.co)](https://ribara.co/)\n\nJobs"
+    },
+    {
+      "url": "https://www.startuplist.africa/startups/ribara-analytica",
+      "title": "Ribara Analytica: Company Profile, Funding & Investors",
+      "description": "Ribara Analytica is an EdTech, Higher Education and Data Analytics company based in Ogun, Nigeria, founded in 2026 by Ada Peter."
+    },
+    {
+      "url": "https://msmeafricaonline.com/ribara-analytica-selected-for-100000-mastercard-foundation-edtech-fellowship/",
+      "title": "Ribara Analytica Selected for $100000 Mastercard Foundation ...",
+      "description": "Ribara Analytica has been selected as one of 12 early-stage Nigerian startups for the fourth cohort of the Mastercard Foundation EdTech ..."
+    },
+    {
+      "url": "https://flipbz.org/ribara-analytica-wins-100k-mastercard-foundation-fellowship-for-closing-africas-education-to-employment-gap",
+      "title": "Ribara Analytica Wins $100K Mastercard Foundation Fellowship ...",
+      "description": "Ribara Analytica has secured a place among Nigeria's most promising early stage education technology ventures, earning selection into the fourth cohort of ..."
+    },
+    {
+      "url": "https://www.linkedin.com/posts/punchnewspapers_%F0%9D%97%A6%F0%9D%98%81%F0%9D%97%AE%F0%9D%97%BF%F0%9D%98%81%F0%9D%98%82%F0%9D%97%BD-%F0%9D%97%B1%F0%9D%97%B2%F0%9D%97%BD%F0%9D%97%B9%F0%9D%97%BC%F0%9D%98%86%F0%9D%98%80-%F0%9D%97%B1%F0%9D%97%AE%F0%9D%98%81%F0%9D%97%AE-%F0%9D%98%81-activity-7495689484030701568-6sf2",
+      "title": "Ribara Analytica bridges graduate skills gap with data analytics",
+      "description": "Startup deploys data to address graduate skills gap Ribara Analytica, a Nigerian startup, ..."
+    }
+  ],
+  "scrapedPages": {
+    "home": {
+      "url": "https://flipbz.org/ribara-analytica-wins-100k-mastercard-foundation-fellowship-for-closing-africas-education-to-employment-gap",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/ribara-analytica_home.md",
+      "jsonPath": "evidence/phase4/ribara-analytica_home.json"
+    },
+    "about": {
+      "url": "https://flipbz.org/about-us",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/ribara-analytica_about.md",
+      "jsonPath": "evidence/phase4/ribara-analytica_about.json"
+    },
+    "careers": {
+      "url": "https://flipbz.org/best-oil-and-gas-courses-to-start-a-career-in-nigeria",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/ribara-analytica_careers.md",
+      "jsonPath": "evidence/phase4/ribara-analytica_careers.json"
+    }
+  },
+  "socialLinksFoundOnSite": {
+    "instagram": [
+      "https://www.instagram.com/flip.bz/"
+    ],
+    "linkedin": [],
+    "twitter": [
+      "https://x.com/flipbz909"
+    ]
+  },
+  "instagramAudit": {
+    "status": "IG scrape failed HTTP 404: The requested Exchange record was not found.",
+    "url": "https://www.instagram.com/flip.bz/",
+    "screenshotPath": null,
+    "mdText": "",
+    "interactParsed": null,
+    "allIgLinksFound": [
+      "https://www.instagram.com/flip.bz/"
+    ]
+  },
+  "evidencePaths": [
+    "evidence/phase2/ribara_analytica_530de8fa21.md",
+    "evidence/phase1/hy_cchub_edtech_12.md",
+    "evidence/phase4/ribara-analytica_site_search.json",
+    "evidence/phase4/ribara-analytica_home.json",
+    "evidence/phase4/ribara-analytica_home.md",
+    "evidence/phase4/ribara-analytica_about.json",
+    "evidence/phase4/ribara-analytica_about.md",
+    "evidence/phase4/ribara-analytica_careers.json",
+    "evidence/phase4/ribara-analytica_careers.md",
+    "evidence/phase4/ribara-analytica_ig_scrape.json"
+  ]
+}

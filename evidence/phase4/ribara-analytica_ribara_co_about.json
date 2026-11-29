@@ -1,0 +1,43 @@
+{
+  "httpStatus": 200,
+  "success": true,
+  "data": {
+    "markdown": "[![Ribara - Get Employable](https://ribara.co/assets/ribara-platform_logo-ABl-P26i.png)](https://ribara.co/about#)\n\n[Home](https://ribara.co/) [About](https://ribara.co/about) [How It Works](https://ribara.co/#how-it-works) [Contact Us](https://ribara.co/#contact) [Privacy Policy](https://ribara.co/privacy) [Talent Bridge](https://talent.ribara.co/)\n\n[Log In](https://platform.ribara.co/login) [Sign Up](https://platform.ribara.co/)\n\n# About Ribara\n\nRibara exists to strengthen the employability outcomes of higher-education systems by providing a shared, evidence-based infrastructure that links academic provision to labour-market reality.\n\nAcross higher education, institutions are increasingly held accountable for graduate outcomes without being given reliable, timely, and comparable signals on how employability is formed within curricula. Ribara addresses this structural gap by translating changes in work, skills, and roles into institutional insight that can inform governance, planning, and academic decision-making.\n\n## What Ribara Is\n\nRibara is an employability infrastructure for higher education. It operates as a translation layer between the world of work and academic systems.\n\nRibara maps all 163 sub-industries, tracks how entry-level and mid-career roles evolve, and converts these changes into structured signals that universities can use to evaluate curriculum relevance, skill coverage, and graduate readiness. These signals are aggregated across courses, programmes, departments, colleges, and institutions.\n\nRibara does not replace teaching, curriculum design, or career services. It provides the evidence base that enables them to function more effectively.\n\n## What Ribara Is Not\n\n- a learning management system\n- a labour-market analytics tool\n- a ranking or league table\n- an employability programme\n\nUnlike systems that focus on delivery or description, Ribara focuses on alignment and outcomes—specifically, whether what is taught is sufficient, current, and coherent relative to real employment pathways.\n\n## How Ribara Supports Governance\n\n- objective employability alignment indicators across programmes and departments\n- early visibility into emerging skill gaps and redundancies\n- cohort-level readiness signals available before graduation\n- comparable insight across faculties and institutions, where appropriate\n\nThese insights support informed decision-making in curriculum review, academic planning, accreditation preparation, resource allocation, and strategic engagement with industry.\n\n## Institutional Autonomy and Academic Integrity\n\nRibara is built to respect institutional autonomy and academic independence. Institutions retain full authority over curriculum design, pedagogy, and academic standards. Ribara does not prescribe content or teaching approaches. It provides structured insight that institutions may choose to act upon in line with their mission, context, and governance frameworks.\n\n## Scalability and System Design\n\nRibara is designed to operate at multiple levels:\n\n- individual institutions\n- multi-campus university systems\n- national and regional higher-education ecosystems\n\nIts infrastructure-first architecture allows insights to compound over time as participation grows, improving predictive value and system coherence without centralising control.\n\n## Data Responsibility and Trust\n\nRibara is built with a strong emphasis on data responsibility, transparency, and proportionality. Data is used to generate institutional insight, not to rank or penalise. Access is role-appropriate and governance-aligned. Signals are contextualised within academic structures and intended to support improvement rather than enforcement. Trust is treated as a system requirement, not a feature.\n\n## Development and Expertise\n\nRibara is developed by higher-education researchers and practitioners trained across global and African universities, including Harvard University and Covenant University, with direct experience in curriculum governance, digital learning systems, and employability analytics. This combination of global training and local institutional experience informs Ribara’s system-level design and governance-aware approach.\n\n## Long-Term Vision\n\nRibara’s long-term vision is to support higher-education systems in moving from reactive employability measures to continuous, evidence-based alignment between education and work. By strengthening this alignment, Ribara contributes to improved graduate outcomes, more resilient institutions, and stronger connections between education, industry, and society.\n\n## Engagement\n\nRibara works with universities, higher-education systems, and public-interest partners committed to improving employability outcomes through evidence rather than anecdote.\n\n[Request Institutional Access](https://platform.ribara.co/)\n\n[![Ribara - Get Employable](https://ribara.co/assets/ribara-platform_logo-ABl-P26i.png)](https://ribara.co/about#)\n\n#### Explore\n\n- [Home](https://ribara.co/)\n- [About](https://ribara.co/about)\n- [How It Works](https://ribara.co/#how-it-works)\n- [Contact Us](https://ribara.co/#contact)\n- [Privacy Policy](https://ribara.co/privacy)\n\n© 2026 Ribara. All rights reserved.\n\nRibara is built for institutions that take employability seriously, not as a slogan, but as a measurable responsibility.",
+    "metadata": {
+      "og:type": "website",
+      "language": "en",
+      "twitter:card": "summary_large_image",
+      "title": "Ribara — Get Employable | Employability Infrastructure",
+      "ogTitle": "Ribara Infrastructure",
+      "author": "Ribara",
+      "twitter:site": "@Ribara",
+      "description": "Ribara is the employability infrastructure for higher education. Track skills, improve learning outcomes, and get hired with data-driven career intelligence., Get Employable",
+      "og:title": "Ribara Infrastructure",
+      "viewport": "width=device-width, initial-scale=1.0",
+      "ogDescription": "Get Employable",
+      "og:description": "Get Employable",
+      "scrapeId": "01a226e0-f0c3-76c3-88b5-f688a0e57a0d",
+      "sourceURL": "https://ribara.co/about",
+      "url": "https://ribara.co/about",
+      "statusCode": 200,
+      "contentType": "text/html; charset=utf-8",
+      "timezone": "America/New_York",
+      "proxyUsed": "basic",
+      "cacheState": "miss",
+      "indexId": "925c28be-2a17-421b-bf58-f4d8aa9c8c6a",
+      "creditsUsed": 1,
+      "concurrencyLimited": false
+    },
+    "links": [
+      "https://ribara.co/about#",
+      "https://ribara.co/",
+      "https://ribara.co/about",
+      "https://ribara.co/#how-it-works",
+      "https://ribara.co/#contact",
+      "https://ribara.co/privacy",
+      "https://talent.ribara.co/",
+      "https://platform.ribara.co/login",
+      "https://platform.ribara.co/"
+    ]
+  }
+}

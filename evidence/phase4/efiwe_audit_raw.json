@@ -1,0 +1,95 @@
+{
+  "retrievalDate": "2026-11-27",
+  "slug": "efiwe",
+  "poolEntry": {
+    "name": "Efiwe",
+    "website": "https://efiwe.com/",
+    "tier": "C",
+    "status": "VERIFIED",
+    "round_type_exact": "Equity-free Grant (Mastercard Foundation EdTech Fellowship Cohort 4)",
+    "amount": "Up to $100K",
+    "announced_date": "2026-08-04",
+    "investors": "CcHUB, Mastercard Foundation",
+    "hq_location": "Nigeria",
+    "funding_confidence": "CONFIRMED_2_SOURCES",
+    "source_urls": [
+      "https://www.startuplist.africa/funding/efiwe-grant-100k-usd-413e53d",
+      "https://cchub.africa/the-mastercard-foundation-edtech-fellowship-backs-12-early-stage-nigerian-startups-advancing-inclusive-education-through-innovation-and-evidence/"
+    ],
+    "evidence_paths": [
+      "evidence/phase2/efiwe_1bb179f28d.md",
+      "evidence/phase1/hy_cchub_edtech_12.md",
+      "evidence/phase2/web_b6_edtech2.json"
+    ],
+    "batch_number": 13
+  },
+  "resolvedWebsite": "https://efiwe.com/",
+  "searchCandidates": [],
+  "scrapedPages": {
+    "home": {
+      "url": "https://efiwe.com/",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/efiwe_home.md",
+      "jsonPath": "evidence/phase4/efiwe_home.json"
+    },
+    "about": {
+      "url": "https://efiwe.com/about",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/efiwe_about.md",
+      "jsonPath": "evidence/phase4/efiwe_about.json"
+    },
+    "team": {
+      "url": "https://efiwe.com/team",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/efiwe_team.md",
+      "jsonPath": "evidence/phase4/efiwe_team.json"
+    },
+    "blog": {
+      "url": "https://efiwe.com/blog",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/efiwe_blog.md",
+      "jsonPath": "evidence/phase4/efiwe_blog.json"
+    },
+    "careers": {
+      "url": "https://efiwe.com/career",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/efiwe_careers.md",
+      "jsonPath": "evidence/phase4/efiwe_careers.json"
+    }
+  },
+  "socialLinksFoundOnSite": {
+    "instagram": [],
+    "linkedin": [
+      "https://www.linkedin.com/in/chidinwaogu",
+      "https://www.linkedin.com/in/abhinav-negi/",
+      "https://www.linkedin.com/in/preciousihunanyaeboh/"
+    ],
+    "twitter": [
+      "https://x.com/WithEfiwe"
+    ]
+  },
+  "instagramAudit": {
+    "status": "NO_IG_FOUND",
+    "url": "NOT_FOUND"
+  },
+  "evidencePaths": [
+    "evidence/phase2/efiwe_1bb179f28d.md",
+    "evidence/phase1/hy_cchub_edtech_12.md",
+    "evidence/phase2/web_b6_edtech2.json",
+    "evidence/phase4/efiwe_home.json",
+    "evidence/phase4/efiwe_home.md",
+    "evidence/phase4/efiwe_about.json",
+    "evidence/phase4/efiwe_about.md",
+    "evidence/phase4/efiwe_team.json",
+    "evidence/phase4/efiwe_team.md",
+    "evidence/phase4/efiwe_blog.json",
+    "evidence/phase4/efiwe_blog.md",
+    "evidence/phase4/efiwe_careers.json",
+    "evidence/phase4/efiwe_careers.md"
+  ]
+}

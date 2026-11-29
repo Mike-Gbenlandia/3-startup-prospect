@@ -1,0 +1,66 @@
+{
+  "retrievalDate": "2026-11-27",
+  "slug": "talktu",
+  "poolEntry": {
+    "name": "Talktu",
+    "website": "https://www.talktu.co/",
+    "tier": "C",
+    "status": "VERIFIED",
+    "round_type_exact": "Equity-free Grant (Mastercard Foundation EdTech Fellowship Cohort 4)",
+    "amount": "Up to $100K",
+    "announced_date": "2026-08-04",
+    "investors": "CcHUB, Mastercard Foundation",
+    "hq_location": "Nigeria",
+    "funding_confidence": "CONFIRMED_2_SOURCES",
+    "source_urls": [
+      "https://www.startuplist.africa/funding/talktu-grant-100k-usd-75ee33f",
+      "https://cchub.africa/the-mastercard-foundation-edtech-fellowship-backs-12-early-stage-nigerian-startups-advancing-inclusive-education-through-innovation-and-evidence/"
+    ],
+    "evidence_paths": [
+      "evidence/phase2/talktu_ad55227026.md",
+      "evidence/phase1/hy_cchub_edtech_12.md",
+      "evidence/phase2/web_b6_edtech2.json"
+    ],
+    "batch_number": 13
+  },
+  "resolvedWebsite": "https://www.talktu.co/",
+  "searchCandidates": [],
+  "scrapedPages": {
+    "home": {
+      "url": "https://www.talktu.co/",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/talktu_home.md",
+      "jsonPath": "evidence/phase4/talktu_home.json"
+    }
+  },
+  "socialLinksFoundOnSite": {
+    "instagram": [
+      "https://www.instagram.com/talktu.speech/"
+    ],
+    "linkedin": [
+      "https://www.linkedin.com/in/sarahtonkiri/",
+      "https://www.linkedin.com/in/ibraheem-salako-ph-d-49810b121/",
+      "https://www.linkedin.com/company/talktuspeech/"
+    ],
+    "twitter": []
+  },
+  "instagramAudit": {
+    "status": "IG scrape failed HTTP 404: The requested Exchange record was not found.",
+    "url": "https://www.instagram.com/talktu.speech/",
+    "screenshotPath": null,
+    "mdText": "",
+    "interactParsed": null,
+    "allIgLinksFound": [
+      "https://www.instagram.com/talktu.speech/"
+    ]
+  },
+  "evidencePaths": [
+    "evidence/phase2/talktu_ad55227026.md",
+    "evidence/phase1/hy_cchub_edtech_12.md",
+    "evidence/phase2/web_b6_edtech2.json",
+    "evidence/phase4/talktu_home.json",
+    "evidence/phase4/talktu_home.md",
+    "evidence/phase4/talktu_ig_scrape.json"
+  ]
+}

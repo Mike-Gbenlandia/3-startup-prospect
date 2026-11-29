@@ -1,0 +1,53 @@
+{
+  "retrievalDate": "2026-11-27",
+  "slug": "skilladder",
+  "poolEntry": {
+    "name": "Skilladder",
+    "website": "https://skilladder.ai/",
+    "tier": "C",
+    "status": "VERIFIED",
+    "round_type_exact": "Equity-free Grant (Mastercard Foundation EdTech Fellowship Cohort 4)",
+    "amount": "Up to $100K",
+    "announced_date": "2026-08-04",
+    "investors": "CcHUB, Mastercard Foundation",
+    "hq_location": "Nigeria",
+    "funding_confidence": "CONFIRMED_2_SOURCES",
+    "source_urls": [
+      "https://www.startuplist.africa/funding/skilladder-grant-100k-usd-f043c20",
+      "https://cchub.africa/the-mastercard-foundation-edtech-fellowship-backs-12-early-stage-nigerian-startups-advancing-inclusive-education-through-innovation-and-evidence/"
+    ],
+    "evidence_paths": [
+      "evidence/phase2/skilladder_5d28154980.md",
+      "evidence/phase1/hy_cchub_edtech_12.md",
+      "evidence/phase2/web_b6_edtech2.json"
+    ],
+    "batch_number": 12
+  },
+  "resolvedWebsite": "https://skilladder.ai/",
+  "searchCandidates": [],
+  "scrapedPages": {
+    "home": {
+      "url": "https://skilladder.ai/",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/skilladder_home.md",
+      "jsonPath": "evidence/phase4/skilladder_home.json"
+    }
+  },
+  "socialLinksFoundOnSite": {
+    "instagram": [],
+    "linkedin": [],
+    "twitter": []
+  },
+  "instagramAudit": {
+    "status": "NO_IG_FOUND",
+    "url": "NOT_FOUND"
+  },
+  "evidencePaths": [
+    "evidence/phase2/skilladder_5d28154980.md",
+    "evidence/phase1/hy_cchub_edtech_12.md",
+    "evidence/phase2/web_b6_edtech2.json",
+    "evidence/phase4/skilladder_home.json",
+    "evidence/phase4/skilladder_home.md"
+  ]
+}

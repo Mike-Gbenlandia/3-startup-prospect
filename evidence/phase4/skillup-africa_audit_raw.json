@@ -1,0 +1,224 @@
+{
+  "retrievalDate": "2026-11-27",
+  "slug": "skillup-africa",
+  "poolEntry": {
+    "name": "Skillup Africa",
+    "website": "https://skillupafrica.org/",
+    "tier": "C",
+    "status": "VERIFIED",
+    "round_type_exact": "Equity-free Grant (Mastercard Foundation EdTech Fellowship Cohort 4)",
+    "amount": "Up to $100K",
+    "announced_date": "2026-08-04",
+    "investors": "CcHUB, Mastercard Foundation",
+    "hq_location": "Nigeria",
+    "funding_confidence": "CONFIRMED_2_SOURCES",
+    "source_urls": [
+      "https://www.startuplist.africa/funding/skillup-africa-grant-100k-usd-a71daa1",
+      "https://cchub.africa/the-mastercard-foundation-edtech-fellowship-backs-12-early-stage-nigerian-startups-advancing-inclusive-education-through-innovation-and-evidence/"
+    ],
+    "evidence_paths": [
+      "evidence/phase2/skillup_africa_99053c0b0c.md",
+      "evidence/phase1/hy_cchub_edtech_12.md",
+      "evidence/phase2/web_b6_edtech2.json"
+    ],
+    "batch_number": 12
+  },
+  "resolvedWebsite": "https://skillupafrica.org/",
+  "searchCandidates": [],
+  "scrapedPages": {
+    "home": {
+      "url": "https://skillupafrica.org/",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/skillup-africa_home.md",
+      "jsonPath": "evidence/phase4/skillup-africa_home.json"
+    },
+    "about": {
+      "url": "https://skillupafrica.org/about-us",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/skillup-africa_about.md",
+      "jsonPath": "evidence/phase4/skillup-africa_about.json"
+    },
+    "team": {
+      "url": "https://skillupafrica.org/team",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/skillup-africa_team.md",
+      "jsonPath": "evidence/phase4/skillup-africa_team.json"
+    },
+    "blog": {
+      "url": "https://skillupafrica.org/blog",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/skillup-africa_blog.md",
+      "jsonPath": "evidence/phase4/skillup-africa_blog.json"
+    }
+  },
+  "socialLinksFoundOnSite": {
+    "instagram": [
+      "https://www.instagram.com/_skillupafrica/"
+    ],
+    "linkedin": [
+      "https://www.linkedin.com/in/richard-igbiriki/",
+      "https://www.linkedin.com/in/tunde-mo-aguda/",
+      "https://www.linkedin.com/in/oluwatobi-ogundele-25b198b2/",
+      "http://www.linkedin.com/bdthemes/",
+      "https://www.linkedin.com/in/abiodunatobatele/",
+      "https://www.linkedin.com/in/bayoshoe/",
+      "https://www.linkedin.com/in/ademola-morebise/",
+      "https://www.linkedin.com/in/adeyinka-adegbenro/",
+      "https://www.linkedin.com/in/babajidemiltonmacaulay/",
+      "https://www.linkedin.com/in/darmie/"
+    ],
+    "twitter": [
+      "http://www.twitter.com/bdthemes/",
+      "https://twitter.com/SkillupAfrica1"
+    ]
+  },
+  "instagramAudit": {
+    "status": "OK",
+    "url": "https://www.instagram.com/_skillupafrica/",
+    "screenshotPath": "screenshots/skillup-africa_instagram.png",
+    "mdText": "# Skillup Africa (@_skillupafrica)\n\nTraining both young and old to become confident problem solvers and skilled creator.\nOngoing Cohort 👇\n\n1,436 followers · 134 following\n\nLinks: https://www.skillupafrica.org\n\n## Recent posts\n\n- [For many young people, gaining the right skills and knowing how to put them to use is a challenge. Skillup Africa is an…](https://instagram.com/p/DfXg96-qPDU) · 2026-11-05 · 23 likes · 1 comments · 315 views\n- [Are you the person who enjoys figuring out how a product should work? The one who loves finding meaning in numbers? Or…](https://instagram.com/p/DfWolydCEmg) · 2026-11-05 · 2 likes · 0 comments\n- [Don’t let the year end with the same skills you started with. Invest in yourself, explore new possibilities, and take t…](https://instagram.com/p/DfRYfKwoQ0j) · 2026-11-03 · 2 likes · 0 comments\n- [You have procrastinated this far, it's time to get into action and do what you said you will do. Looking to learn some…](https://instagram.com/p/DfCxrfbIHMq) · 2026-10-28 · 3 likes · 0 comments\n- [Big dreams are great. But what skills are you building to bring yours to life? 👀 Whether you want to grow professional…](https://instagram.com/p/De1qQNJoZqz) · 2026-10-23 · 1 likes · 0 comments\n- [Some skills make you curious. Others make you say, “This is definitely for me!” 👀😂 If you had to choose just ONE skil…](https://instagram.com/p/DejOVASCMNF) · 2026-10-16 · 4 likes · 0 comments\n- [Training one million Africans by 2030 is an ambitious goal, and reaching it requires people who are not just willing to…](https://instagram.com/p/DebY2CIoJqn) · 2026-10-13 · 4 likes · 0 comments\n- [The Skillup Africa Community brings people together to learn from professionals, discover opportunities, share knowledg…](https://instagram.com/p/DeTuTXuocJl) · 2026-10-10 · 2 likes · 0 comments\n- [Last month, we brought together young people, mentors, and graduates of our just concluded Media Bootcamp in Ile-Ife fo…](https://instagram.com/p/DeR5QISofZM) · 2026-10-09 · 12 likes · 0 comments · 154 views\n- [If you have been thinking about learning a new skill, changing direction or finally taking that idea seriously, this co…](https://instagram.com/p/DeOVeQXo7uK) · 2026-10-08 · 6 likes · 0 comments\n- [Nigeria is more than a place we call home. It is the people who build, create, teach, solve, serve and keep believing i…](https://instagram.com/p/Dd9Qq_1o8WR) · 2026-10-01 · 6 likes · 0 comments\n- [Last Saturday, at the Skillup Africa NEXT event, we had the privilege of bringing creators, students, and industry prof…](https://instagram.com/p/Ddtm9SWCBTj) · 2026-09-25 · 13 likes · 0 comments\n",
+    "interactParsed": {
+      "title": "Skillup Africa (@_skillupafrica) • Instagram photos and videos",
+      "url": "https://www.instagram.com/_skillupafrica/",
+      "bodyText": "Log In\nSign Up\n_skillupafrica\n1,436 followers\n134 following\nSkillup Africa\n_skillupafrica\nTraining both young and old to become confident problem solvers and skilled creator.\nOngoing Cohort 👇\nskillupafrica.org\nSUAG\nOnline school\nTestimonials\nSkillup Radio\nFun content\nSkillup Team\nFAQs\nEvents\nShow more posts from _skillupafrica\nMeta\nAbout\nBlog\nJobs\nHelp\nAPI\nPrivacy\nConsumer Health Privacy\nTerms\nLocations\nPopular\nInstagram Lite\nMeta AI\nMuse\nThreads\nContact Uploading & Non-Users\nMeta Verified\nEnglish\nAfrikaans\nالعربية\nČeština\nDansk\nDeutsch\nΕλληνικά\nEnglish\nEnglish (UK)\nEspañol (España)\nEspañol\nفارسی\nSuomi\nFrançais\nעברית\nBahasa Indonesia\nItaliano\n日本語\n한국어\nBahasa Melayu\nNorsk\nNederlands\nPolski\nPortuguês (Brasil)\nPortuguês (Portugal)\nРусский\nSvenska\nภาษาไทย\nFilipino\nTürkçe\n中文(简体)\n中文(台灣)\nবাংলা\nગુજરાતી\nहिन्दी\nHrvatski\nMagyar\nಕನ್ನಡ\nമലയാളം\nमराठी\nनेपाली\nਪੰਜਾਬੀ\nසිංහල\nSlovenčina\nதமிழ்\nతెలుగు\nاردو\nTiếng Việt\n中文(香港)\nБългарски\nFrançais (Canada)\nRomână\nСрпски\nУкраїнська\n© 2026 Instagram from Meta\nSee photos, videos and more from _skillupafrica\nSign up and never miss a post from _skillupafrica.\nSign up\nLog in",
+      "domData": {
+        "posts": [
+          {
+            "href": "/cchubafrica/reel/DfXg96-qPDU/",
+            "imgAlt": "Video by Co-creation HUB (CcHUB) Limited on November 05, 2026. May be a meme of one or more people, beard and text.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/_skillupafrica/p/DfWolydCEmg/",
+            "imgAlt": "Photo by Skillup Africa on November 05, 2026.",
+            "svgs": [
+              "Carousel"
+            ],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": true
+          },
+          {
+            "href": "/_skillupafrica/p/DfRYfKwoQ0j/",
+            "imgAlt": "Photo by Skillup Africa on November 02, 2026. May be an image of text.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          },
+          {
+            "href": "/_skillupafrica/p/DfCxrfbIHMq/",
+            "imgAlt": "Photo by Skillup Africa on October 28, 2026. May be a graphic of standing, magazine, screen, calendar, poster, office and text.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          },
+          {
+            "href": "/_skillupafrica/p/De1qQNJoZqz/",
+            "imgAlt": "Photo by Skillup Africa on October 23, 2026. May be a graphic of magazine, screen, tablet, poster and text.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          },
+          {
+            "href": "/_skillupafrica/p/DejOVASCMNF/",
+            "imgAlt": "Photo by Skillup Africa on October 16, 2026.",
+            "svgs": [
+              "Carousel"
+            ],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": true
+          },
+          {
+            "href": "/_skillupafrica/p/DebY2CIoJqn/",
+            "imgAlt": "Photo by Skillup Africa on October 13, 2026. May be an image of text.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          },
+          {
+            "href": "/_skillupafrica/p/DeTuTXuocJl/",
+            "imgAlt": "Photo by Skillup Africa on October 10, 2026. May be a graphic of one or more people, magazine, poster and text.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          },
+          {
+            "href": "/_skillupafrica/reel/DeR5QISofZM/",
+            "imgAlt": "Video by Skillup Africa on October 09, 2026. May be a video game screenshot of text.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/_skillupafrica/p/DeOVeQXo7uK/",
+            "imgAlt": "Photo by Skillup Africa on October 07, 2026. May be a graphic of magazine, poster, screen, card and text.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          },
+          {
+            "href": "/_skillupafrica/p/Dd9Qq_1o8WR/",
+            "imgAlt": "Photo by Skillup Africa on October 01, 2026. May be an image of poster and text.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          },
+          {
+            "href": "/_skillupafrica/p/Ddtm9SWCBTj/",
+            "imgAlt": "Photo by Skillup Africa on September 25, 2026.",
+            "svgs": [
+              "Carousel"
+            ],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": true
+          }
+        ],
+        "extLinks": [
+          "https://www.threads.com/@_skillupafrica?xmt=AQG0MplPNRrEf4rqMh0RQ3s1JyZS5uO3MLPb0QkFmxO5ZpM"
+        ],
+        "loginWall": false
+      }
+    },
+    "allIgLinksFound": [
+      "https://www.instagram.com/_skillupafrica/"
+    ]
+  },
+  "evidencePaths": [
+    "evidence/phase2/skillup_africa_99053c0b0c.md",
+    "evidence/phase1/hy_cchub_edtech_12.md",
+    "evidence/phase2/web_b6_edtech2.json",
+    "evidence/phase4/skillup-africa_home.json",
+    "evidence/phase4/skillup-africa_home.md",
+    "evidence/phase4/skillup-africa_about.json",
+    "evidence/phase4/skillup-africa_about.md",
+    "evidence/phase4/skillup-africa_team.json",
+    "evidence/phase4/skillup-africa_team.md",
+    "evidence/phase4/skillup-africa_blog.json",
+    "evidence/phase4/skillup-africa_blog.md",
+    "evidence/phase4/skillup-africa_ig_scrape.json",
+    "evidence/phase4/skillup-africa_ig_scrape.md",
+    "evidence/phase4/skillup-africa_ig_interact.json",
+    "evidence/phase4/skillup-africa_ig_stop.json"
+  ]
+}

@@ -1,19 +1,17 @@
 # HANDOFF
 
 - **Finished**:
-  - Phase 0, 1 (392 raw), 2 (122 verified, 270 rejected), Phase 3 Pilot of 5, Phase 4 Tier A (10), Tier B (2), and first 68 Tier C (`telios`..`traindtrainer`).
-  - Batch 16 finalized: `ileemore-technologies` (score 7 Q), `heels-and-tech` (score 6 Q), `nursepadi` (score 7 Q), `lalitah` (score 6 Q), `traindtrainer` (score 4 Q).
-  - Total audited `DONE`: 85 (`68` qualified, `17` not qualified), `1` `BLOCKED` (`friendnpal`), `36` `PENDING` (`34` Tier C + `2` Tier D).
+  - Phase 0, 1 (392 raw), 2 (122 verified, 270 rejected), Phase 3 Pilot of 5, Phase 4 Tier A (10), Tier B (2), and first 73 Tier C (`telios`..`talktu`).
+  - Batch 17 finalized: `skillup-africa` (score 5 Q), `ribara-analytica` (score 6 Q), `skilladder` (score 6 Q), `efiwe` (score 5 Q), `talktu` (score 6 Q).
+  - Queue status: `90` `DONE` (`81` in `startups_master.json`: `68` qualified, `13` not qualified; 9 earlier non-master `DONE` rows), `1` `BLOCKED` (`friendnpal`), `31` `PENDING` (`29` Tier C + `2` Tier D).
 - **Next**:
-  - Audit Batch 17 (`skillup-africa`, `ribara-analytica`, `skilladder`, `efiwe`, `talktu`) and remaining Tier C & D startups in batches of 5.
+  - Audit Batch 18 (`choppaddi`, `yolat`, `blink-labs`, `jumpa`, `useazza`) and remaining 26 startups in batches of 5.
+  - For `NOT_FOUND` websites (`blink-labs`, `jumpa`, etc.), verify `*_site_search.json` candidates before finalizing so press/directory links are rejected.
   - Inspect every IG screenshot via `view_file`, finalize via `phase3_finalize_row.ts`, and update `HANDOFF.md` + commit/push every 5 startups.
 - **Must Not Redo**:
-  - Do NOT re-run Phase 0–2, Pilot 5, `friendnpal`, Tier A (10), Tier B (2), or first 68 Tier C startups (`telios`..`traindtrainer`).
+  - Do NOT re-run Phase 0–2, Pilot 5, `friendnpal`, Tier A (10), Tier B (2), or first 73 Tier C startups (`telios`..`talktu`).
 - **Open Problems**:
   - `friendnpal`: HTTP 500 `SCRAPE_ALL_ENGINES_FAILED` (`BLOCKED`).
   - `peoplepulse`: `/careers` HTTP 500 (`BLOCKED`).
-  - `leaflet`, `shellify`, `agrosavvy-consult`: No discoverable official company website (`website=NOT_FOUND`, `ig_status=NO_IG_FOUND`).
-  - `shellify`: Rangler links `shellify.me`, verified unrelated Nintendo Switch Joy-Con shop (`shellify_me.md`).
-  - `tesa-global-solutions`: Official domain `tesaglobalsolutions.com` shows HOSTAFRICA `SERVICES SUSPENDED`.
-  - `vendy`: `vendy.ng` serves unrelated Kleevar/PurplePay branding; audited `myvendy.com` instead (`@paywithvendy` IG HTTP 404).
-  - `sparklean-station-nigeria`: `sparkleanstation.com` redirects to invite-only `/auth` portal with no public pages.
+  - `talktu`: footer IG `@talktu.speech` returns HTTP 404 (`THIRD_PARTY_DATA_NOT_FOUND`).
+  - `ribara-analytica`: `ribara.co` resolved manually after search returned `flipbz.org` article.

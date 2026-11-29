@@ -1,0 +1,40 @@
+{
+  "httpStatus": 200,
+  "success": true,
+  "data": {
+    "web": [
+      {
+        "url": "https://futureoflearning.cchub.africa/startup-directory/ribara-analytica/",
+        "title": "Ribara Analytica - Future of Learning",
+        "description": "### Ribara Analytica\n- Ogun, Nigeria\n\n[[https://ribara.co](https://ribara.co)](https://ribara.co/)\n\nJobs",
+        "position": 1
+      },
+      {
+        "url": "https://www.startuplist.africa/startups/ribara-analytica",
+        "title": "Ribara Analytica: Company Profile, Funding & Investors",
+        "description": "Ribara Analytica is an EdTech, Higher Education and Data Analytics company based in Ogun, Nigeria, founded in 2026 by Ada Peter.",
+        "position": 2
+      },
+      {
+        "url": "https://msmeafricaonline.com/ribara-analytica-selected-for-100000-mastercard-foundation-edtech-fellowship/",
+        "title": "Ribara Analytica Selected for $100000 Mastercard Foundation ...",
+        "description": "Ribara Analytica has been selected as one of 12 early-stage Nigerian startups for the fourth cohort of the Mastercard Foundation EdTech ...",
+        "position": 3
+      },
+      {
+        "url": "https://flipbz.org/ribara-analytica-wins-100k-mastercard-foundation-fellowship-for-closing-africas-education-to-employment-gap",
+        "title": "Ribara Analytica Wins $100K Mastercard Foundation Fellowship ...",
+        "description": "Ribara Analytica has secured a place among Nigeria's most promising early stage education technology ventures, earning selection into the fourth cohort of ...",
+        "position": 4
+      },
+      {
+        "url": "https://www.linkedin.com/posts/punchnewspapers_%F0%9D%97%A6%F0%9D%98%81%F0%9D%97%AE%F0%9D%97%BF%F0%9D%98%81%F0%9D%98%82%F0%9D%97%BD-%F0%9D%97%B1%F0%9D%97%B2%F0%9D%97%BD%F0%9D%97%B9%F0%9D%97%BC%F0%9D%98%86%F0%9D%98%80-%F0%9D%97%B1%F0%9D%97%AE%F0%9D%98%81%F0%9D%97%AE-%F0%9D%98%81-activity-7495689484030701568-6sf2",
+        "title": "Ribara Analytica bridges graduate skills gap with data analytics",
+        "description": "Startup deploys data to address graduate skills gap Ribara Analytica, a Nigerian startup, ...",
+        "position": 5
+      }
+    ]
+  },
+  "id": "01a226df-ed58-772f-bc42-5ce2c60442a3",
+  "creditsUsed": 2
+}
