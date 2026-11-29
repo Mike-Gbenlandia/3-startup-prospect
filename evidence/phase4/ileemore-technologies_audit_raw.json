@@ -1,0 +1,219 @@
+{
+  "retrievalDate": "2026-11-27",
+  "slug": "ileemore-technologies",
+  "poolEntry": {
+    "name": "Ileemore Technologies",
+    "website": "NOT_FOUND",
+    "tier": "C",
+    "status": "VERIFIED",
+    "round_type_exact": "Equity-free Grant (Mastercard Foundation EdTech Fellowship Cohort 4)",
+    "amount": "Up to $100K",
+    "announced_date": "2026-08-04",
+    "investors": "CcHUB, Mastercard Foundation",
+    "hq_location": "Nigeria",
+    "funding_confidence": "CONFIRMED_2_SOURCES",
+    "source_urls": [
+      "https://www.startuplist.africa/funding/ileemore-technologies-grant-100k-usd-3d15f52",
+      "https://cchub.africa/the-mastercard-foundation-edtech-fellowship-backs-12-early-stage-nigerian-startups-advancing-inclusive-education-through-innovation-and-evidence/"
+    ],
+    "evidence_paths": [
+      "evidence/phase2/ileemore_technologies_c75c57bdea.md",
+      "evidence/phase1/hy_cchub_edtech_12.md"
+    ],
+    "batch_number": 12
+  },
+  "resolvedWebsite": "https://ileemore.com/",
+  "searchCandidates": [
+    {
+      "url": "https://ileemore.com/",
+      "title": "Ileemore Edge | Offline-First Learning Infrastructure",
+      "description": "Ileemore powers EdTech apps, including our own AI-driven e-learning platform ... Ileemore Technologies Limited — Mastercard Foundation EdTech Startup Directory."
+    },
+    {
+      "url": "https://ng.linkedin.com/company/ileemore",
+      "title": "Ileemore Technologies Limited",
+      "description": "Website: http://www.ileemore.com. External link for Ileemore Technologies Limited ; Industry: E-Learning Providers ; Company size: 11-50 employees ; Headquarters ..."
+    },
+    {
+      "url": "https://futureoflearning.cchub.africa/startup-directory/ileemore/",
+      "title": "Ileemore Technologies Limited - Future of Learning",
+      "description": "Ileemore Technologies is an AI-powered EdTech company building offline-first digital learning infrastructure for underserved and low-connectivity communities ..."
+    },
+    {
+      "url": "https://www.instagram.com/reel/Df2VmneqFsP/",
+      "title": "Living in an underserved community should not be a barrier to access ..."
+    },
+    {
+      "url": "https://www.startuplist.africa/startups/ileemore-technologies",
+      "title": "Ileemore Technologies: Company Profile, Funding & Investors",
+      "description": "Ileemore Technologies is an EdTech, E-Learning and Artificial Intelligence company based in Lagos, Nigeria, founded in 2025."
+    }
+  ],
+  "scrapedPages": {
+    "home": {
+      "url": "https://ileemore.com/",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/ileemore-technologies_home.md",
+      "jsonPath": "evidence/phase4/ileemore-technologies_home.json"
+    }
+  },
+  "socialLinksFoundOnSite": {
+    "instagram": [
+      "https://www.instagram.com/ileemore/"
+    ],
+    "linkedin": [
+      "https://www.linkedin.com/company/ileemore/"
+    ],
+    "twitter": [
+      "https://twitter.com/ileemore_edu"
+    ]
+  },
+  "instagramAudit": {
+    "status": "OK",
+    "url": "https://www.instagram.com/ileemore/",
+    "screenshotPath": "screenshots/ileemore-technologies_instagram.png",
+    "mdText": "# ileemore.com (@ileemore)\n\nOffline Learning Infrastructure for EdTechs.\nReach learners with your digital solutions without the cost and fluctuations of internet.\nReach out!\n\n298 followers · 112 following\n\nLinks: https://www.ileemore.com/\n\n## Recent posts\n\n- [As we progress into the 2026 CcHub Mastercard Foundation EdTech Fellowship, we are making an open call to EdTech startu…](https://instagram.com/p/DcKU_ABiOjC) · 2026-08-18 · 181 likes · 37 comments · 1,373 views\n- [I’m excited to share that Ileemore Technologies Limited @ileemore has been selected for the Co-creation HUB (CcHUB) Lim…](https://instagram.com/p/Dbo9HobCKxJ) · 2026-08-05 · 127 likes · 41 comments\n- [THIRD PLACE~ We have @ileemore🎊 Congratulations, we take pride in your success and the expertise you’ve demonstrated.\ud83d…](https://instagram.com/p/DHdzcX7oyCl) · 2025-03-21 · 11 comments · 1,398 views\n- [Living in an underserved community should not be a barrier to access quality education. Ileemore Technologies is an off…](https://instagram.com/p/Df2VmneqFsP) · 2026-11-17 · 18 likes · 1 comments · 378 views\n- [We are really grateful for the Cohort 4.0 of the GETAccelerated program by Grooming Endowment. @groomingendowment The p…](https://instagram.com/p/DT5aYSjjcGV) · 2026-01-24 · 21 likes · 0 comments · 598 views\n- [We are honoured to have been a part of @regxta_ (MTN ‘25)’s (one of the fastest growing digital banks in Nigeria) Grass…](https://instagram.com/p/DTn6UNxjaE7) · 2026-01-17 · 11 likes · 0 comments\n- [We are happy to announce that we are 1 of the 10 startups selected to participate in Cohort 4 of the GETAccelerated Pro…](https://instagram.com/p/DRIgUaiDYGp) · 2025-11-16 · 10 likes · 0 comments\n- [Pass your 2025 JAMB & WAEC once using ileemore.com ileemore.com helps you practice Jamb and Waec practice questions wit…](https://instagram.com/p/DD2e60Ho8tF) · 2024-12-21 · 12 likes · 1 comments\n- [I’m excited to announce my selection into the @54collective_vc (fka Founders Factory) Business Support Accelerator Prog…](https://instagram.com/p/DAJU_EeoWxo) · 2024-09-20 · 118 likes · 18 comments\n- [Happy to share our CEO’s speaking engagement at the United Nations Science Summit. Reposted from @presido_lee I’m happy…](https://instagram.com/p/C_2_wvIozrr) · 2024-09-13 · 15 likes · 0 comments\n- [WE ARE REBRANDING It has always been our vision at Ileemore to improve the learning outcomes of students in Africa and…](https://instagram.com/p/C3HZ5pso1Tu) · 2024-02-09 · 13 likes · 2 comments\n- [Still in the spirit of yesterday’s celebration of International Women's Day, we are pleased to share our latest success…](https://instagram.com/p/CplKfGrIooN) · 2023-03-09 · 19 likes · 0 comments\n",
+    "interactParsed": {
+      "title": "ileemore.com (@ileemore) • Instagram photos and videos",
+      "url": "https://www.instagram.com/ileemore/",
+      "bodyText": "Log In\nSign Up\nileemore\n298 followers\n112 following\nileemore.com\nOffline Learning Infrastructure for EdTechs.\nReach learners with your digital solutions without the cost and... \nmore\nwww.ileemore.com and 1 more\nThe Press\nMastercard Fou\nNew Look!\nImpact Stories\n2023 UTME\n2022 Jamb & Waec\nIleemoreOpen\nTake a Test\nSolved Questions\nAsk a Tutor\nShow more posts from ileemore\nMeta\nAbout\nBlog\nJobs\nHelp\nAPI\nPrivacy\nConsumer Health Privacy\nTerms\nLocations\nPopular\nInstagram Lite\nMeta AI\nMuse\nThreads\nContact Uploading & Non-Users\nMeta Verified\nEnglish\nAfrikaans\nالعربية\nČeština\nDansk\nDeutsch\nΕλληνικά\nEnglish\nEnglish (UK)\nEspañol (España)\nEspañol\nفارسی\nSuomi\nFrançais\nעברית\nBahasa Indonesia\nItaliano\n日本語\n한국어\nBahasa Melayu\nNorsk\nNederlands\nPolski\nPortuguês (Brasil)\nPortuguês (Portugal)\nРусский\nSvenska\nภาษาไทย\nFilipino\nTürkçe\n中文(简体)\n中文(台灣)\nবাংলা\nગુજરાતી\nहिन्दी\nHrvatski\nMagyar\nಕನ್ನಡ\nമലയാളം\nमराठी\nनेपाली\nਪੰਜਾਬੀ\nසිංහල\nSlovenčina\nதமிழ்\nతెలుగు\nاردو\nTiếng Việt\n中文(香港)\nБългарски\nFrançais (Canada)\nRomână\nСрпски\nУкраїнська\n© 2026 Instagram from Meta\nSee photos, videos and more from ileemore\nSign up and never miss a post from ileemore.\nSign up\nLog in",
+      "domData": {
+        "posts": [
+          {
+            "href": "/ileemore/reel/DcKU_ABiOjC/",
+            "imgAlt": "Video by ileemore.com on August 17, 2026.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/presido_lee/p/Dbo9HobCKxJ/",
+            "imgAlt": "Photo by Precious Isola 🌍 🌎 🌏 on August 04, 2026.",
+            "svgs": [
+              "Carousel"
+            ],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": true
+          },
+          {
+            "href": "/the_beyondlimits/reel/DHdzcX7oyCl/",
+            "imgAlt": "Video by BEYOND LIMITS GLOBAL on March 21, 2025.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/cchubafrica/reel/Df2VmneqFsP/",
+            "imgAlt": "Video by Co-creation HUB (CcHUB) Limited on November 17, 2026. May be an image of one or more people, beard, people standing, screen and text.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/ileemore/reel/DT5aYSjjcGV/",
+            "imgAlt": "Video by ileemore.com on January 24, 2026.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/ileemore/p/DTn6UNxjaE7/",
+            "imgAlt": "Photo by ileemore.com on January 17, 2026.",
+            "svgs": [
+              "Carousel"
+            ],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": true
+          },
+          {
+            "href": "/ileemore/p/DRIgUaiDYGp/",
+            "imgAlt": "Photo by ileemore.com on November 16, 2025.",
+            "svgs": [
+              "Carousel"
+            ],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": true
+          },
+          {
+            "href": "/ileemore/p/DD2e60Ho8tF/",
+            "imgAlt": "Photo by ileemore.com on December 21, 2024.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          },
+          {
+            "href": "/presido_lee/p/DAJU_EeoWxo/",
+            "imgAlt": "Photo by Precious Isola 🌍 🌎 🌏 on September 20, 2024.",
+            "svgs": [
+              "Carousel"
+            ],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": true
+          },
+          {
+            "href": "/ileemore/p/C_2_wvIozrr/",
+            "imgAlt": "Photo by ileemore.com on September 13, 2024.",
+            "svgs": [
+              "Carousel"
+            ],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": true
+          },
+          {
+            "href": "/ileemore/p/C3HZ5pso1Tu/",
+            "imgAlt": "Photo by ileemore.com on February 08, 2024.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          },
+          {
+            "href": "/ileemore/p/CplKfGrIooN/",
+            "imgAlt": "Photo by ileemore.com on March 09, 2023.",
+            "svgs": [
+              "Carousel"
+            ],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": true
+          }
+        ],
+        "extLinks": [],
+        "loginWall": false
+      }
+    },
+    "allIgLinksFound": [
+      "https://www.instagram.com/ileemore/"
+    ]
+  },
+  "evidencePaths": [
+    "evidence/phase2/ileemore_technologies_c75c57bdea.md",
+    "evidence/phase1/hy_cchub_edtech_12.md",
+    "evidence/phase4/ileemore-technologies_site_search.json",
+    "evidence/phase4/ileemore-technologies_home.json",
+    "evidence/phase4/ileemore-technologies_home.md",
+    "evidence/phase4/ileemore-technologies_ig_scrape.json",
+    "evidence/phase4/ileemore-technologies_ig_scrape.md",
+    "evidence/phase4/ileemore-technologies_ig_interact.json",
+    "evidence/phase4/ileemore-technologies_ig_stop.json"
+  ]
+}

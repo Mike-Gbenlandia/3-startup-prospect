@@ -8,9 +8,9 @@
     },
     "audit": {
       "DROPPED": 270,
-      "DONE": 80,
+      "DONE": 85,
       "BLOCKED": 1,
-      "PENDING": 41
+      "PENDING": 36
     },
     "total_candidates": 392
   },
@@ -19,6 +19,6 @@
     "step": null,
     "open_session_ids": []
   },
-  "next_action": "Audit Batch 16 (ileemore-technologies, heels-and-tech, nursepadi, lalitah, traindtrainer)",
-  "last_updated": "2026-11-29T09:19:19.984Z"
+  "next_action": "Audit Batch 17 (skillup-africa, ribara-analytica, skilladder, efiwe, talktu)",
+  "last_updated": "2026-11-29T09:26:07.364Z"
 }

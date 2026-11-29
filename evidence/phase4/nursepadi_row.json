@@ -1,0 +1,69 @@
+{
+  "slug": "nursepadi",
+  "name": "NursePadi",
+  "website": "https://nursepadi.com/",
+  "industry": "EdTech / Healthcare & Nursing Exam Prep",
+  "city": "Nigeria",
+  "what_they_do": "Gamified web-based nursing education and NMCN licensure exam prep platform (4,175+ learners, 5,216+ curriculum-aligned questions, 250-question timed mock exams, analytics, and live group exams).",
+  "recent_activity": "2026-08-04: Selected for Mastercard Foundation EdTech Fellowship Cohort 4 via CcHUB with up to $100K equity-free grant | 2026-09-28: Partnered with Heels and Tech FemNest Labs Cohort 2 | 2026-10-16: Featured in CcHUB Fellowship video",
+  "tier": "C",
+  "round_type": "Equity-free Grant (Mastercard Foundation EdTech Fellowship Cohort 4)",
+  "amount": "Up to $100K",
+  "funding_date": "2026-08-04",
+  "investors": "CcHUB, Mastercard Foundation",
+  "funding_sources": "https://www.startuplist.africa/funding/nursepadi-grant-100k-usd-78954d5 | https://cchub.africa/the-mastercard-foundation-edtech-fellowship-backs-12-early-stage-nigerian-startups-advancing-inclusive-education-through-innovation-and-evidence/",
+  "funding_confidence": "CONFIRMED_2_SOURCES",
+  "founder_or_marketing_contact": "Ede Ifeanyichukwu (Co-Founder); Obike Minah Chinenyenwa (Co-Founder); investors@nursepadi.com",
+  "instagram_url": "https://www.instagram.com/nursepadi/",
+  "ig_status": "OK",
+  "ig_followers": "30",
+  "ig_post_1": {
+    "raw_timestamp_text": "2026-10-16 (October 16, 2026 in DOM; skipped top-left pinned fellowship announcement dated 2026-08-04)",
+    "absolute_date": "2026-10-16",
+    "type": "Reel",
+    "url": "https://www.instagram.com/cchubafrica/reel/Dej7VQLq4CO/"
+  },
+  "ig_post_2": {
+    "raw_timestamp_text": "2026-09-28 (September 28, 2026 in DOM)",
+    "absolute_date": "2026-09-28",
+    "type": "Carousel",
+    "url": "https://www.instagram.com/nursepadi/p/Dd0qiyFjvaN/"
+  },
+  "ig_post_3": {
+    "raw_timestamp_text": "2026-09-23 (September 23, 2026 in DOM)",
+    "absolute_date": "2026-09-23",
+    "type": "Photo",
+    "url": "https://www.instagram.com/heelsandtech/p/DdnyfocRg4F/"
+  },
+  "ig_post_4": {
+    "raw_timestamp_text": "2026-05-24 (May 24, 2026 in DOM)",
+    "absolute_date": "2026-05-24",
+    "type": "Photo",
+    "url": "https://www.instagram.com/nursepadi/p/DYv-CVqIkkf/"
+  },
+  "ig_post_5": {
+    "raw_timestamp_text": "2025-10-13 (October 13, 2025 in DOM)",
+    "absolute_date": "2025-10-13",
+    "type": "Photo",
+    "url": "https://www.instagram.com/nursepadi/p/DPvcp1WDA-o/"
+  },
+  "ig_days_since_latest": 44,
+  "ig_median_gap_days": 70,
+  "ig_screenshot_path": "screenshots/nursepadi_instagram.png",
+  "blog_url": "https://nursepadi.com/blog.php",
+  "blog_last_post_date": "2026-09-28",
+  "blog_posts_last_90_days": 1,
+  "marketing_titles_found": "NONE_FOUND (no team roster or marketing/growth title on nursepadi.com)",
+  "hiring_marketing_role": "NO (/careers.php states 'No open roles right now')",
+  "need_score": 7,
+  "score_flags": "IG_STALE_30D (+2) | IG_MEDIAN_GAP_14D (+2) | IG_IRREGULAR_GAP (+1) | NO_MARKETING_TITLE_ON_TEAM (+2)",
+  "qualified": true,
+  "signal_categories": [
+    "Instagram",
+    "team"
+  ],
+  "unique_offer": "NMCN-aligned gamified nursing exam prep platform combining 5,200+ curriculum questions, 250-question timed mock exams, and live peer group exams.",
+  "closest_overlap": "TBD_PHASE_5",
+  "pitch_hook": "NursePadi won up to $100K from CcHUB/Mastercard Foundation in August 2026 with 4,175+ nursing learners, yet @nursepadi has only 30 followers, posts sporadically (70-day median gap, 44 days stale), has no open roles, and lists no marketing lead.",
+  "evidence_paths": "evidence/phase2/nursepadi_3403c8c9a1.md | evidence/phase1/hy_cchub_edtech_12.md | evidence/phase4/nursepadi_home.md | evidence/phase4/nursepadi_blog.md | evidence/phase4/nursepadi_careers.md | evidence/phase4/nursepadi_founder_search.json | evidence/search_1795944220601.json | evidence/phase4/nursepadi_ig_search2.json | evidence/search_1795944175571.json | evidence/phase4/nursepadi_ig_scrape.md | evidence/phase4/nursepadi_ig_interact.json | screenshots/nursepadi_instagram.png"
+}

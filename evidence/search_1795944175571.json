@@ -1,0 +1,40 @@
+{
+  "httpStatus": 200,
+  "success": true,
+  "data": {
+    "web": [
+      {
+        "url": "https://www.instagram.com/nursepadi/",
+        "title": "NursePadi",
+        "description": "Reimagining the future of nursing education. Building pathways from better learning to careers in healthcare.",
+        "position": 1
+      },
+      {
+        "url": "https://www.instagram.com/p/DbowwlViMWp/",
+        "title": "nursepadi has been selected as one of 12 startups in the @cchubafrica ...",
+        "description": "With 3,200+ aspiring nurses already learning with NursePadi, this fellowship gives us an opportunity to deepen our impact, improve learning ...",
+        "position": 2
+      },
+      {
+        "url": "https://www.instagram.com/p/DbpXMnACBg8/",
+        "title": "Big news! 🎉 NursePadi has been selected as one of 12 startups ...",
+        "description": "For NursePadi, it reinforces our vision of transforming nursing education and expanding equitable access to quality learning particularly for young girls and ...",
+        "position": 3
+      },
+      {
+        "url": "https://www.instagram.com/p/Dd0qiyFjvaN/",
+        "title": "NursePadi x FemNest Labs 🎉 We're excited to announce that ...",
+        "description": "FemNest Labs 2.0 is a 5-week venture-building programme supporting 30 early-stage women innovators building tech-enabled solutions to real challenges in female ...",
+        "position": 4
+      },
+      {
+        "url": "https://www.instagram.com/p/DPQaSTpCHBg/",
+        "title": "Happy Independence from all of us at NursePadi #nmcn ...",
+        "description": "In this special message, ANPA President Dr. Gertie Anyanwoke celebrates the dedication, service, and invaluable contributions of our members, ...",
+        "position": 5
+      }
+    ]
+  },
+  "id": "01a2269d-590d-766b-ba76-364b58335295",
+  "creditsUsed": 2
+}

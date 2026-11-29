@@ -1,0 +1,62 @@
+{
+  "retrievalDate": "2026-11-27",
+  "slug": "traindtrainer",
+  "poolEntry": {
+    "name": "TrainDTrainer",
+    "website": "https://traindtrainer.com/",
+    "tier": "C",
+    "status": "VERIFIED",
+    "round_type_exact": "Equity-free Grant (Mastercard Foundation EdTech Fellowship Cohort 4)",
+    "amount": "Up to $100K",
+    "announced_date": "2026-08-04",
+    "investors": "CcHUB, Mastercard Foundation",
+    "hq_location": "Nigeria",
+    "funding_confidence": "CONFIRMED_2_SOURCES",
+    "source_urls": [
+      "https://www.startuplist.africa/funding/traindtrainer-grant-100k-usd-5e31a1a",
+      "https://cchub.africa/the-mastercard-foundation-edtech-fellowship-backs-12-early-stage-nigerian-startups-advancing-inclusive-education-through-innovation-and-evidence/"
+    ],
+    "evidence_paths": [
+      "evidence/phase2/traindtrainer_ad48364520.md",
+      "evidence/phase1/hy_cchub_edtech_12.md",
+      "evidence/phase2/web_b6_edtech2.json"
+    ],
+    "batch_number": 12
+  },
+  "resolvedWebsite": "https://traindtrainer.com/",
+  "searchCandidates": [],
+  "scrapedPages": {
+    "home": {
+      "url": "https://traindtrainer.com/",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/traindtrainer_home.md",
+      "jsonPath": "evidence/phase4/traindtrainer_home.json"
+    },
+    "about": {
+      "url": "https://traindtrainer.com/about-us",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/traindtrainer_about.md",
+      "jsonPath": "evidence/phase4/traindtrainer_about.json"
+    }
+  },
+  "socialLinksFoundOnSite": {
+    "instagram": [],
+    "linkedin": [],
+    "twitter": []
+  },
+  "instagramAudit": {
+    "status": "NO_IG_FOUND",
+    "url": "NOT_FOUND"
+  },
+  "evidencePaths": [
+    "evidence/phase2/traindtrainer_ad48364520.md",
+    "evidence/phase1/hy_cchub_edtech_12.md",
+    "evidence/phase2/web_b6_edtech2.json",
+    "evidence/phase4/traindtrainer_home.json",
+    "evidence/phase4/traindtrainer_home.md",
+    "evidence/phase4/traindtrainer_about.json",
+    "evidence/phase4/traindtrainer_about.md"
+  ]
+}

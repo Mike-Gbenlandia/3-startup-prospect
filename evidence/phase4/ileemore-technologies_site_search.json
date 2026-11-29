@@ -1,0 +1,39 @@
+{
+  "httpStatus": 200,
+  "success": true,
+  "data": {
+    "web": [
+      {
+        "url": "https://ileemore.com/",
+        "title": "Ileemore Edge | Offline-First Learning Infrastructure",
+        "description": "Ileemore powers EdTech apps, including our own AI-driven e-learning platform ... Ileemore Technologies Limited — Mastercard Foundation EdTech Startup Directory.",
+        "position": 1
+      },
+      {
+        "url": "https://ng.linkedin.com/company/ileemore",
+        "title": "Ileemore Technologies Limited",
+        "description": "Website: http://www.ileemore.com. External link for Ileemore Technologies Limited ; Industry: E-Learning Providers ; Company size: 11-50 employees ; Headquarters ...",
+        "position": 2
+      },
+      {
+        "url": "https://futureoflearning.cchub.africa/startup-directory/ileemore/",
+        "title": "Ileemore Technologies Limited - Future of Learning",
+        "description": "Ileemore Technologies is an AI-powered EdTech company building offline-first digital learning infrastructure for underserved and low-connectivity communities ...",
+        "position": 3
+      },
+      {
+        "url": "https://www.instagram.com/reel/Df2VmneqFsP/",
+        "title": "Living in an underserved community should not be a barrier to access ...",
+        "position": 4
+      },
+      {
+        "url": "https://www.startuplist.africa/startups/ileemore-technologies",
+        "title": "Ileemore Technologies: Company Profile, Funding & Investors",
+        "description": "Ileemore Technologies is an EdTech, E-Learning and Artificial Intelligence company based in Lagos, Nigeria, founded in 2025.",
+        "position": 5
+      }
+    ]
+  },
+  "id": "01a2269a-70e3-71ba-8800-74ffe83effc2",
+  "creditsUsed": 2
+}

@@ -1,0 +1,71 @@
+{
+  "retrievalDate": "2026-11-27",
+  "slug": "nursepadi",
+  "poolEntry": {
+    "name": "NursePadi",
+    "website": "https://nursepadi.com/",
+    "tier": "C",
+    "status": "VERIFIED",
+    "round_type_exact": "Equity-free Grant (Mastercard Foundation EdTech Fellowship Cohort 4)",
+    "amount": "Up to $100K",
+    "announced_date": "2026-08-04",
+    "investors": "CcHUB, Mastercard Foundation",
+    "hq_location": "Nigeria",
+    "funding_confidence": "CONFIRMED_2_SOURCES",
+    "source_urls": [
+      "https://www.startuplist.africa/funding/nursepadi-grant-100k-usd-78954d5",
+      "https://cchub.africa/the-mastercard-foundation-edtech-fellowship-backs-12-early-stage-nigerian-startups-advancing-inclusive-education-through-innovation-and-evidence/"
+    ],
+    "evidence_paths": [
+      "evidence/phase2/nursepadi_3403c8c9a1.md",
+      "evidence/phase1/hy_cchub_edtech_12.md",
+      "evidence/phase2/web_b5_edtech.json"
+    ],
+    "batch_number": 12
+  },
+  "resolvedWebsite": "https://nursepadi.com/",
+  "searchCandidates": [],
+  "scrapedPages": {
+    "home": {
+      "url": "https://nursepadi.com/",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/nursepadi_home.md",
+      "jsonPath": "evidence/phase4/nursepadi_home.json"
+    },
+    "blog": {
+      "url": "https://nursepadi.com/blog.php",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/nursepadi_blog.md",
+      "jsonPath": "evidence/phase4/nursepadi_blog.json"
+    },
+    "careers": {
+      "url": "https://nursepadi.com/careers.php",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/nursepadi_careers.md",
+      "jsonPath": "evidence/phase4/nursepadi_careers.json"
+    }
+  },
+  "socialLinksFoundOnSite": {
+    "instagram": [],
+    "linkedin": [],
+    "twitter": []
+  },
+  "instagramAudit": {
+    "status": "NO_IG_FOUND",
+    "url": "NOT_FOUND"
+  },
+  "evidencePaths": [
+    "evidence/phase2/nursepadi_3403c8c9a1.md",
+    "evidence/phase1/hy_cchub_edtech_12.md",
+    "evidence/phase2/web_b5_edtech.json",
+    "evidence/phase4/nursepadi_home.json",
+    "evidence/phase4/nursepadi_home.md",
+    "evidence/phase4/nursepadi_blog.json",
+    "evidence/phase4/nursepadi_blog.md",
+    "evidence/phase4/nursepadi_careers.json",
+    "evidence/phase4/nursepadi_careers.md"
+  ]
+}

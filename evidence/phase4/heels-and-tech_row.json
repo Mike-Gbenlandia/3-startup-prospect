@@ -1,0 +1,70 @@
+{
+  "slug": "heels-and-tech",
+  "name": "Heels and Tech",
+  "website": "https://heelsandtech.com/",
+  "industry": "EdTech / Women's No-Code Upskilling & Career Incubation",
+  "city": "Lagos, Nigeria",
+  "what_they_do": "Community-based no-code EdTech platform and FemNest venture incubator helping women globally transition into tech careers across 35+ courses with financing (HT Pay) and talent placement.",
+  "recent_activity": "2026-08-04: Selected for Mastercard Foundation EdTech Fellowship Cohort 4 via CcHUB with up to $100K equity-free grant | 2026-09/10: Ran FemNest Labs Cohort 2 women's health/tech incubator with partners (NursePadi, Purelife Pharmacy); @heelsandtech active through 2026-10-08",
+  "tier": "C",
+  "round_type": "Equity-free Grant (Mastercard Foundation EdTech Fellowship Cohort 4)",
+  "amount": "Up to $100K",
+  "funding_date": "2026-08-04",
+  "investors": "CcHUB, Mastercard Foundation",
+  "funding_sources": "https://www.startuplist.africa/funding/heels-and-tech-grant-100k-usd-bd30eff | https://cchub.africa/the-mastercard-foundation-edtech-fellowship-backs-12-early-stage-nigerian-startups-advancing-inclusive-education-through-innovation-and-evidence/",
+  "funding_confidence": "CONFIRMED_2_SOURCES",
+  "founder_or_marketing_contact": "Bisola Alabi (Founder, @abisbis_); bella@heelsandtech.com; coursemanager@heelsandtech.com",
+  "instagram_url": "https://www.instagram.com/heelsandtech/",
+  "ig_status": "OK",
+  "ig_followers": "81,336",
+  "ig_post_1": {
+    "raw_timestamp_text": "2026-10-08 (October 08, 2026 in DOM; skipped 3 older top-grid pinned posts: 2025-01-08, 2023-11-17, 2025-06-26)",
+    "absolute_date": "2026-10-08",
+    "type": "Reel",
+    "url": "https://www.instagram.com/heelsandtech/reel/DePfVQ0RxDy/"
+  },
+  "ig_post_2": {
+    "raw_timestamp_text": "2026-10-08 (October 08, 2026 in DOM)",
+    "absolute_date": "2026-10-08",
+    "type": "Photo",
+    "url": "https://www.instagram.com/heelsandtech/p/DePKKSttytN/"
+  },
+  "ig_post_3": {
+    "raw_timestamp_text": "2026-10-08 (October 08, 2026 in DOM)",
+    "absolute_date": "2026-10-08",
+    "type": "Photo",
+    "url": "https://www.instagram.com/heelsandtech/p/DePI0ZItMAc/"
+  },
+  "ig_post_4": {
+    "raw_timestamp_text": "2026-10-08 (October 08, 2026 in DOM)",
+    "absolute_date": "2026-10-08",
+    "type": "Photo",
+    "url": "https://www.instagram.com/heelsandtech/p/DePH6spNmoZ/"
+  },
+  "ig_post_5": {
+    "raw_timestamp_text": "2026-10-08 (October 08, 2026 in DOM)",
+    "absolute_date": "2026-10-08",
+    "type": "Carousel",
+    "url": "https://www.instagram.com/heelsandtech/p/DePCU6-De2z/"
+  },
+  "ig_days_since_latest": 52,
+  "ig_median_gap_days": 0,
+  "ig_screenshot_path": "screenshots/heels-and-tech_instagram.png",
+  "blog_url": "https://heelsandtech.com/blog/",
+  "blog_last_post_date": "2025-12-30 (published December 30, 2025; modified 2026-05-29)",
+  "blog_posts_last_90_days": 0,
+  "marketing_titles_found": "NONE_FOUND (/about-us profiles only Founder Bisola Alabi; no team roster or internal marketing/growth title)",
+  "hiring_marketing_role": "NO (/job-openings/ is an alumni job board; no internal careers page)",
+  "need_score": 6,
+  "score_flags": "IG_STALE_30D (+2) | NO_OR_STALE_BLOG_90D (+2) | NO_MARKETING_TITLE_ON_TEAM (+2)",
+  "qualified": true,
+  "signal_categories": [
+    "Instagram",
+    "blog",
+    "team"
+  ],
+  "unique_offer": "No-code tech transition bootcamps paired with HT Pay student financing and the FemNest female-founder venture incubator.",
+  "closest_overlap": "TBD_PHASE_5",
+  "pitch_hook": "Heels and Tech won up to $100K from CcHUB/Mastercard Foundation in August 2026 and runs a 81K-follower Instagram community, yet @heelsandtech has not posted since 2026-10-08 (52 days), the blog has no new posts in 2026 (last published 2025-12-30), and no marketing lead is listed.",
+  "evidence_paths": "evidence/phase2/heels_and_tech_3cbcbde315.md | evidence/phase1/hy_cchub_edtech_12.md | evidence/phase4/heels-and-tech_home.md | evidence/phase4/heels-and-tech_about.md | evidence/phase4/heels-and-tech_blog.md | evidence/phase4/heels-and-tech_blog_post1.json | evidence/scrape_1795944135883.json | evidence/phase4/heels-and-tech_ig_search2.json | evidence/search_1795944173794.json | evidence/phase4/heels-and-tech_ig_scrape.md | evidence/phase4/heels-and-tech_ig_interact.json | screenshots/heels-and-tech_instagram.png"
+}

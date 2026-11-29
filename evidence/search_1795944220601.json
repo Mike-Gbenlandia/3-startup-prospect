@@ -1,0 +1,28 @@
+{
+  "httpStatus": 200,
+  "success": true,
+  "data": {
+    "web": [
+      {
+        "url": "https://www.youtube.com/watch?v=pWlo8EQCJCk",
+        "title": "NursePadi Intro Video (Mastercard Foundation EdTech Fellowship ...",
+        "description": "Preparing for a nursing licensing exam comes with a lot of reading, practice, and trying to find the right resources. NursePadi is ...",
+        "position": 1
+      },
+      {
+        "url": "https://futureoflearning.cchub.africa/startup-directory/nursepadi/",
+        "title": "NursePadi - Future of Learning",
+        "description": "NursePadi is a web-based nursing exam preparation and learning platform ... Founder(s). Ede Ifeanyichukwu Linkedin Profile. Obike Minah Chinenyenwa ...",
+        "position": 2
+      },
+      {
+        "url": "https://www.startuplist.africa/startups/nursepadi",
+        "title": "NursePadi: Company Profile, Funding & Investors",
+        "description": "Founders listed for NursePadi include Ede Ifeanyichukwu (Co-Founder) and Obike Minah Chinenyenwa (Co-Founder). How much funding has NursePadi ...",
+        "position": 3
+      }
+    ]
+  },
+  "id": "01a2269e-08f7-7679-b9d0-2e2565f87a78",
+  "creditsUsed": 2
+}

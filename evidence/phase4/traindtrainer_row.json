@@ -1,0 +1,69 @@
+{
+  "slug": "traindtrainer",
+  "name": "TrainDTrainer",
+  "website": "https://traindtrainer.com/",
+  "industry": "EdTech / Teacher Professional Development & Inclusive AI",
+  "city": "Nigeria",
+  "what_they_do": "CPD- and TRCN-accredited pan-African educator training community (14,000+ teachers across 12+ countries) offering school transformation programs, inclusive-education TAFS cohorts, and Africa's first teacher-focused AI platform, Onyaka AI.",
+  "recent_activity": "2026-08-04: Selected for Mastercard Foundation EdTech Fellowship Cohort 4 via CcHUB with up to $100K equity-free grant | Active November 2026 Instagram education quotes series (@traindtrainer); homepage social links broken (#) and site footer contains uncleaned SEO spam",
+  "tier": "C",
+  "round_type": "Equity-free Grant (Mastercard Foundation EdTech Fellowship Cohort 4)",
+  "amount": "Up to $100K",
+  "funding_date": "2026-08-04",
+  "investors": "CcHUB, Mastercard Foundation",
+  "funding_sources": "https://www.startuplist.africa/funding/traindtrainer-grant-100k-usd-5e31a1a | https://cchub.africa/the-mastercard-foundation-edtech-fellowship-backs-12-early-stage-nigerian-startups-advancing-inclusive-education-through-innovation-and-evidence/",
+  "funding_confidence": "CONFIRMED_2_SOURCES",
+  "founder_or_marketing_contact": "Dr. Onyekachi Onwudike-Jumbo (Founder & Executive Director, @kachyjumbo); admin@traindtrainer.com",
+  "instagram_url": "https://www.instagram.com/traindtrainer/",
+  "ig_status": "OK",
+  "ig_followers": "3,482",
+  "ig_post_1": {
+    "raw_timestamp_text": "2026-11-28 (November 28, 2026 in DOM; skipped 3 older top-grid pinned posts: 2026-07-08, 2024-09-19, 2026-02-12)",
+    "absolute_date": "2026-11-28",
+    "type": "Photo",
+    "url": "https://www.instagram.com/traindtrainer/p/DgSjO0Lmiz7/"
+  },
+  "ig_post_2": {
+    "raw_timestamp_text": "2026-11-28 (November 28, 2026 in DOM)",
+    "absolute_date": "2026-11-28",
+    "type": "Photo",
+    "url": "https://www.instagram.com/traindtrainer/p/DgShRlPD8OZ/"
+  },
+  "ig_post_3": {
+    "raw_timestamp_text": "2026-11-28 (November 28, 2026 in DOM)",
+    "absolute_date": "2026-11-28",
+    "type": "Photo",
+    "url": "https://www.instagram.com/traindtrainer/p/DgSgd1En1H7/"
+  },
+  "ig_post_4": {
+    "raw_timestamp_text": "2026-11-28 (November 28, 2026 in DOM)",
+    "absolute_date": "2026-11-28",
+    "type": "Photo",
+    "url": "https://www.instagram.com/traindtrainer/p/DgSfx5knDRr/"
+  },
+  "ig_post_5": {
+    "raw_timestamp_text": "2026-11-28 (November 28, 2026 in DOM)",
+    "absolute_date": "2026-11-28",
+    "type": "Photo",
+    "url": "https://www.instagram.com/traindtrainer/p/DgSfVtHDt1G/"
+  },
+  "ig_days_since_latest": 1,
+  "ig_median_gap_days": 0,
+  "ig_screenshot_path": "screenshots/traindtrainer_instagram.png",
+  "blog_url": "https://traindtrainer.com/category/blog/",
+  "blog_last_post_date": "NOT_FOUND (WordPress default 'Hello world!' placeholder only)",
+  "blog_posts_last_90_days": 0,
+  "marketing_titles_found": "NONE_FOUND (/about-us names only Founder & Executive Director Dr. Onyekachi Onwudike-Jumbo; no team roster or marketing/growth title)",
+  "hiring_marketing_role": "NO (footer Careers link points to /contact/ with no open positions)",
+  "need_score": 4,
+  "score_flags": "NO_OR_STALE_BLOG_90D (+2) | NO_MARKETING_TITLE_ON_TEAM (+2)",
+  "qualified": true,
+  "signal_categories": [
+    "blog",
+    "team"
+  ],
+  "unique_offer": "Onyaka AI and TRCN-approved inclusive-education teacher fellowships reaching 14,000+ African educators across 12+ countries.",
+  "closest_overlap": "TBD_PHASE_5",
+  "pitch_hook": "TrainDTrainer won up to $100K from CcHUB/Mastercard Foundation in August 2026 and runs Onyaka AI for 14,000+ educators, yet its /category/blog/ still contains only WordPress's default 'Hello world!' post, website social links point to '#', and no marketing lead is listed.",
+  "evidence_paths": "evidence/phase2/traindtrainer_ad48364520.md | evidence/phase1/hy_cchub_edtech_12.md | evidence/phase4/traindtrainer_home.md | evidence/phase4/traindtrainer_about.md | evidence/phase4/traindtrainer_blog.json | evidence/scrape_1795944262831.json | evidence/phase4/traindtrainer_ig_search.json | evidence/search_1795944140782.json | evidence/phase4/traindtrainer_ig_scrape.md | evidence/phase4/traindtrainer_ig_interact.json | screenshots/traindtrainer_instagram.png"
+}

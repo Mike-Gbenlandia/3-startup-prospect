@@ -1,0 +1,40 @@
+{
+  "httpStatus": 200,
+  "success": true,
+  "data": {
+    "web": [
+      {
+        "url": "https://www.instagram.com/heelsandtech/",
+        "title": "Transition into Tech with NO CODE (@heelsandtech)",
+        "description": "We ensure every woman is able to participate in todays digital economy. Email - bella@heelsandtech.com @femnestlab · @digitaldreamersafrica · heelsandtech.",
+        "position": 1
+      },
+      {
+        "url": "https://www.instagram.com/p/DFxhtekxTmv/",
+        "title": "Meet Bisola Alabi (@abisbis_), the founder of Heels & Tech ...",
+        "description": "Meet Bisola Alabi (@abisbis_), the founder of Heels & Tech (@heelsandtech). ✨ Heels and Tech is an EdTech company dedicated to bridging the ...",
+        "position": 2
+      },
+      {
+        "url": "https://www.instagram.com/reel/DJToIA7tVT3/",
+        "title": "Throwback to when Oracle Academy in partnership with Heels ...",
+        "description": "30 likes, 0 comments - heelsandtech on May 6, 2025: \"Throwback to when Oracle Academy in partnership with Heels and Tech hosted The Innovation Hub of The ...",
+        "position": 3
+      },
+      {
+        "url": "https://www.instagram.com/p/DVIvCZcjFOF/",
+        "title": "Vibe Coding allows businesses, individuals, organizations to work ...",
+        "description": "Swipe left to see what you will be learning. Send a DM or mail to register coursemanager@heelsandtech.com. February 24.",
+        "position": 4
+      },
+      {
+        "url": "https://www.instagram.com/p/DZUYQ3nDZGR/",
+        "title": "We are here to remind you that 'The industry doesn't only need women in ...",
+        "description": "heelsandtech.com. The goal is not just for women to be in tech. It's for women to lead it. Not as the 'only one in the room.' ...",
+        "position": 5
+      }
+    ]
+  },
+  "id": "01a2269d-5228-74be-b5e0-e8a18dd3afe9",
+  "creditsUsed": 2
+}

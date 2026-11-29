@@ -1,0 +1,33 @@
+{
+  "httpStatus": 200,
+  "success": true,
+  "data": {
+    "markdown": "[![NursePadi](https://nursepadi.com/learn/logo.png)](https://nursepadi.com/index.php)[Login](https://nursepadi.com/login.php) [Register](https://nursepadi.com/register.php)\n\n# Stories & Resources\n\nStudy tips, NMCN updates, success stories, and career guidance for Nigerian nursing students.\n\n[All](https://nursepadi.com/blog.php) [Study Tips (1)](https://nursepadi.com/blog.php?category=study-tips) [Career Guide (1)](https://nursepadi.com/blog.php?category=career-guide)\n\n[![NursePadi x FemNest](https://nursepadi.com/uploads/blog/blog_1790580398_4487.jpg)\\\\\n\\\\\n⭐ Featured\\\\\n\\\\\nCareer Guide\\\\\n\\\\\n**NursePadi x FemNest** \\\\\n\\\\\n‎FemNest Labs 2.0 is a 5-week venture-building programme supporting 30 early-stage women innovators building tech-enabled solutions to real challenges in female and family health…\\\\\n\\\\\nSep 28, 2026· 1 min read](https://nursepadi.com/blog_post.php?slug=nursepadi-x-femnest)\n\n[![How to Ace Your NMCN Midwifery Exams Using NursePadi: The Ultimate Study Guide](https://nursepadi.com/uploads/blog/blog_1787988023_7738.jpg)\\\\\n\\\\\nStudy Tips **How to Ace Your NMCN Midwifery Exams Using NursePadi: The Ultimate Study Guide** \\\\\n\\\\\nPreparing for the Nursing and Midwifery Council of Nigeria (NMCN) exams can be overwhelming, but you do not have to rely…\\\\\n\\\\\nAug 29, 20269 min read349 views](https://nursepadi.com/blog_post.php?slug=how-to-ace-your-nmcn-midwifery-exams-using-nursepadi)",
+    "metadata": {
+      "viewport": "width=device-width, initial-scale=1.0",
+      "title": "Stories & Blog — NursePadi",
+      "language": "en",
+      "scrapeId": "01a2269b-6694-71d9-bc36-f5a853e458e6",
+      "sourceURL": "https://nursepadi.com/blog.php",
+      "url": "https://nursepadi.com/blog.php",
+      "statusCode": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "timezone": "America/New_York",
+      "proxyUsed": "basic",
+      "cacheState": "miss",
+      "indexId": "824f6243-7d0d-4ca0-95c2-5e4ab3993a1b",
+      "creditsUsed": 1,
+      "concurrencyLimited": false
+    },
+    "links": [
+      "https://nursepadi.com/index.php",
+      "https://nursepadi.com/login.php",
+      "https://nursepadi.com/register.php",
+      "https://nursepadi.com/blog.php",
+      "https://nursepadi.com/blog.php?category=study-tips",
+      "https://nursepadi.com/blog.php?category=career-guide",
+      "https://nursepadi.com/blog_post.php?slug=nursepadi-x-femnest",
+      "https://nursepadi.com/blog_post.php?slug=how-to-ace-your-nmcn-midwifery-exams-using-nursepadi"
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "httpStatus": 200,
+  "success": true,
+  "data": {
+    "web": [
+      {
+        "url": "https://www.instagram.com/lalitah_ng/",
+        "title": "Lalitah (@lalitah_ng) • Instagram photos and videos",
+        "description": "At Lalitah, they will learn practical skills, receive mentorship, gain access to markets and connect with the right capital to start and grow their businesses.",
+        "position": 1
+      },
+      {
+        "url": "https://www.instagram.com/lalitah_ng/reels/",
+        "title": "Lalitah (@lalitah_ng) · Nigeria, Nigeria · Instagram photos and videos",
+        "description": "Your future start here just Join LALITAH now !!!! Send a DM ...",
+        "position": 2
+      },
+      {
+        "url": "https://www.instagram.com/lalitahafrica/",
+        "title": "Lalitah (@lalitahafrica) • Instagram photos and videos",
+        "description": "@lalitah_ng LALITAH IS NOW OFFICIALLY AN AFRILABS ENTERPRISE SUPPORT ORGANIZATION @afrilabs We are excited ... Nigeria 4.Clay burners · 1 ...",
+        "position": 3
+      },
+      {
+        "url": "https://www.instagram.com/reel/DcJDYrLNPKJ/",
+        "title": "+234 812 817 3911. We are ready to adopt them into the Lalitah",
+        "position": 4
+      },
+      {
+        "url": "https://www.instagram.com/p/DbYwwMqDvYr/",
+        "title": "Welcome to Lalitah 🎊🎊 we're excited to have you with us",
+        "description": "Welcome to Lalitah we're excited to have you with us - @lalitah_ng on July 29, 2026.",
+        "position": 5
+      }
+    ]
+  },
+  "id": "01a2269c-cad7-71ff-9b1a-2a0cc7257a8f",
+  "creditsUsed": 2
+}

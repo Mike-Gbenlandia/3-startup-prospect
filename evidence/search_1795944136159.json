@@ -1,0 +1,39 @@
+{
+  "httpStatus": 200,
+  "success": true,
+  "data": {
+    "web": [
+      {
+        "url": "https://www.instagram.com/p/DFxhtekxTmv/",
+        "title": "Meet Bisola Alabi (@abisbis_), the founder of Heels & Tech ...",
+        "description": "✨ Heels and Tech is an EdTech company dedicated to bridging the gap between women and men in technology by equipping women with technical ...",
+        "position": 1
+      },
+      {
+        "url": "https://www.instagram.com/reel/DHyddBnzwQC/",
+        "title": "To close out Women's Month 2025, we are privileged to have partnered with ...",
+        "position": 2
+      },
+      {
+        "url": "https://www.linkedin.com/posts/bisolaalabi_our-heels-and-tech-page-of-over-80000-followers-activity-7515381807354101760-ZTgg",
+        "title": "Bisola Alabi's Post",
+        "description": "Our Heels and Tech page of over 80,000 followers has just been suspended by Instagram, and I'm heartbroken as I type this.",
+        "position": 3
+      },
+      {
+        "url": "https://www.instagram.com/p/C2jpZcdInKS/",
+        "title": "Her cousin got a job in Canada 💃💃Now enquiring for her husband. It's never ...",
+        "description": "At Heels and Tech, we help beginners understand no-code automation through hands-on, practical training designed to make learning simple ...",
+        "position": 4
+      },
+      {
+        "url": "https://www.instagram.com/p/DeygTACICv_/",
+        "title": "🚨 Opportunity Alert: FemNest 2.0 by Heels and Tech ...",
+        "description": "Heels and Tech has opened applications for FemNest 2.0, a five week incubator for Nigerian women building tech solutions to challenges affecting ...",
+        "position": 5
+      }
+    ]
+  },
+  "id": "01a2269c-bf20-709c-9662-62de22ceead3",
+  "creditsUsed": 2
+}

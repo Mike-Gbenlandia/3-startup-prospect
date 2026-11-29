@@ -1,0 +1,39 @@
+{
+  "httpStatus": 200,
+  "success": true,
+  "data": {
+    "web": [
+      {
+        "url": "https://www.instagram.com/p/Daa9ZMYDXXk/?__d=undefined",
+        "title": "Yesterday wasn't just training. It was a shift! At the Instructor ...",
+        "description": "traindtrainer's profile picture traindtrainer · Video by @traindtrainer on November 18, 2026. May be an image of one. 19 likes. The excitement ...",
+        "position": 1
+      },
+      {
+        "url": "https://www.instagram.com/p/DQ6z_QFApc8/",
+        "title": "Join us this weekend at Asaba and Warri for the Train the Trainers ...",
+        "description": "traindtrainer. •. Follow. Photo by @traindtrainer on July 27, 2026. May be a graphic of poster. Photo by @traindtrainer on July 27, 2026.",
+        "position": 2
+      },
+      {
+        "url": "https://www.instagram.com/p/DTP7j4CiGWp/",
+        "title": "Explore the top trends in education and training for 2025 📚 📍Here are the five ...",
+        "description": "Photo by @traindtrainer on November 03, 2026. May be a Twitter screenshot of. For us, it is more than attendance; it is the change that ...",
+        "position": 3
+      },
+      {
+        "url": "https://www.linkedin.com/posts/traindtrainer_brand-service-flyer-2-activity-7480531291508019202-yHL_",
+        "title": "TrainDTrainer: Equipping Educators for Africa's Future",
+        "description": "Welcome to TrainDTrainer: Equipping Educators for the Future of Learning Education is changing faster than ever before.",
+        "position": 4
+      },
+      {
+        "url": "https://www.instagram.com/reel/DXu2cP6NKdr/",
+        "title": "Are you a teacher in any African country, this is for you? Join us tomorrow ...",
+        "position": 5
+      }
+    ]
+  },
+  "id": "01a2269c-d127-741e-8c05-11b86b7c00e3",
+  "creditsUsed": 2
+}

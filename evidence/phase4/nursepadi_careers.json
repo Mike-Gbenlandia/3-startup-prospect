@@ -1,0 +1,29 @@
+{
+  "httpStatus": 200,
+  "success": true,
+  "data": {
+    "markdown": "[![NursePadi](https://nursepadi.com/learn/logo.png)](https://nursepadi.com/)\n\n[Login](https://nursepadi.com/login.php) [Register](https://nursepadi.com/register.php)\n\n# Do the best work  of your life.\n\nWe are on a mission to empower the next generation of Nigerian nurses. Join us in building EdTech that saves careers and ultimately, lives.\n\n## Open Positions\n\nCome build the future of healthcare education with us.\n\n🔍\n\n### No open roles right now\n\nWe're always looking for exceptional talent. Send your CV to [careers@nursepadi.com](mailto:careers@nursepadi.com)",
+    "metadata": {
+      "title": "Careers — NursePadi",
+      "language": "en",
+      "viewport": "width=device-width, initial-scale=1.0",
+      "scrapeId": "01a2269b-805e-72f9-a859-9770bb05c00c",
+      "sourceURL": "https://nursepadi.com/careers.php",
+      "url": "https://nursepadi.com/careers.php",
+      "statusCode": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "timezone": "America/New_York",
+      "proxyUsed": "basic",
+      "cacheState": "miss",
+      "indexId": "47bbac3b-b353-4190-a2ee-7a76365ae754",
+      "creditsUsed": 1,
+      "concurrencyLimited": false
+    },
+    "links": [
+      "https://nursepadi.com/",
+      "https://nursepadi.com/login.php",
+      "https://nursepadi.com/register.php",
+      "mailto:careers@nursepadi.com"
+    ]
+  }
+}
