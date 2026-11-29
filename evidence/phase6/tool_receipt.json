@@ -1,0 +1,825 @@
+{
+  "total_log_lines": 1369,
+  "counts_by_tool": {
+    "alexandria": 7,
+    "credit_usage": 37,
+    "interact": 75,
+    "interact_stop": 75,
+    "scrape": 931,
+    "search": 244
+  },
+  "counts_by_outcome": {
+    "blocked": 44,
+    "error": 14,
+    "ok": 1311
+  },
+  "outcomes_by_tool": {
+    "alexandria": {
+      "ok": 7
+    },
+    "credit_usage": {
+      "ok": 37
+    },
+    "interact": {
+      "ok": 75
+    },
+    "interact_stop": {
+      "ok": 75
+    },
+    "scrape": {
+      "ok": 892,
+      "blocked": 26,
+      "error": 13
+    },
+    "search": {
+      "ok": 225,
+      "blocked": 18,
+      "error": 1
+    }
+  },
+  "credits_by_tool": {
+    "alexandria": 35,
+    "scrape": 911,
+    "search": 514
+  },
+  "total_logged_credits_used": 1460,
+  "calls_with_null_credits": 245,
+  "interact_sessions_distinct_started": 75,
+  "interact_sessions_distinct_stopped": 75,
+  "interact_stop_calls_total": 75,
+  "unstopped_interact_session_ids": [],
+  "error_count": 14,
+  "blocked_count": 44,
+  "errors_sample_first_20": [
+    {
+      "line": 234,
+      "timestamp": "2026-11-25T09:37:55.698Z",
+      "tool": "scrape",
+      "exact_input": {
+        "url": "https://weetracker.com/2026/11/16/protegey-secures-pre-seed-funding-lvlup-ventures/",
+        "formats": [
+          "markdown",
+          "links"
+        ]
+      },
+      "raw_output_path": "evidence/phase1/hy_wt_protegey.json"
+    },
+    {
+      "line": 363,
+      "timestamp": "2026-11-25T12:03:25.743Z",
+      "tool": "search",
+      "exact_input": {
+        "query": "\"Talent Nation\" Aboyeji website",
+        "limit": 5
+      },
+      "raw_output_path": "evidence/phase2/q_talent_nation_web.json"
+    },
+    {
+      "line": 683,
+      "timestamp": "2026-11-27T08:45:56.521Z",
+      "tool": "scrape",
+      "exact_input": {
+        "url": "https://friendnpal.com/",
+        "formats": [
+          "markdown",
+          "links"
+        ],
+        "onlyMainContent": false
+      },
+      "raw_output_path": "evidence/phase3/friendnpal_home.json"
+    },
+    {
+      "line": 695,
+      "timestamp": "2026-11-27T08:49:10.230Z",
+      "tool": "scrape",
+      "exact_input": {
+        "url": "https://www.peoplepulseafrica.com/careers",
+        "formats": [
+          "markdown",
+          "links"
+        ],
+        "onlyMainContent": false
+      },
+      "raw_output_path": "evidence/phase3/peoplepulse_careers.json"
+    },
+    {
+      "line": 725,
+      "timestamp": "2026-11-27T09:03:41.504Z",
+      "tool": "scrape",
+      "exact_input": {
+        "url": "https://www.instagram.com/flowvahub/",
+        "formats": [
+          "markdown"
+        ],
+        "waitFor": 3000
+      },
+      "raw_output_path": "evidence/phase4/bravoo_ig_scrape.json"
+    },
+    {
+      "line": 876,
+      "timestamp": "2026-11-27T14:23:45.659Z",
+      "tool": "scrape",
+      "exact_input": {
+        "url": "https://www.instagram.com/paywithvendy/",
+        "formats": [
+          "markdown"
+        ],
+        "waitFor": 3000
+      },
+      "raw_output_path": "evidence/phase4/vendy_ig_scrape.json"
+    },
+    {
+      "line": 1044,
+      "timestamp": "2026-11-29T09:04:18.733Z",
+      "tool": "scrape",
+      "exact_input": {
+        "url": "https://www.instagram.com/kidsthatcode_ng/",
+        "formats": [
+          "markdown"
+        ],
+        "waitFor": 3000
+      },
+      "raw_output_path": "evidence/phase4/kidsthatcode_ig_scrape.json"
+    },
+    {
+      "line": 1075,
+      "timestamp": "2026-11-29T09:09:04.967Z",
+      "tool": "scrape",
+      "exact_input": {
+        "url": "https://www.instagram.com/airsmat_inc/",
+        "formats": [
+          "markdown"
+        ],
+        "waitFor": 3000
+      },
+      "raw_output_path": "evidence/phase4/airsmat_ig_scrape.json"
+    },
+    {
+      "line": 1170,
+      "timestamp": "2026-11-29T10:36:06.546Z",
+      "tool": "scrape",
+      "exact_input": {
+        "url": "https://www.instagram.com/flip.bz/",
+        "formats": [
+          "markdown"
+        ],
+        "waitFor": 3000
+      },
+      "raw_output_path": "evidence/phase4/ribara-analytica_ig_scrape.json"
+    },
+    {
+      "line": 1181,
+      "timestamp": "2026-11-29T10:41:38.500Z",
+      "tool": "scrape",
+      "exact_input": {
+        "url": "https://www.instagram.com/talktu.speech/",
+        "formats": [
+          "markdown"
+        ],
+        "waitFor": 3000
+      },
+      "raw_output_path": "evidence/phase4/talktu_ig_scrape.json"
+    },
+    {
+      "line": 1204,
+      "timestamp": "2026-11-29T10:45:25.980Z",
+      "tool": "scrape",
+      "exact_input": {
+        "url": "https://www.instagram.com/azza.hq/",
+        "formats": [
+          "markdown"
+        ],
+        "waitFor": 3000
+      },
+      "raw_output_path": "evidence/phase4/useazza_ig_scrape.json"
+    },
+    {
+      "line": 1215,
+      "timestamp": "2026-11-29T10:48:58.398Z",
+      "tool": "scrape",
+      "exact_input": {
+        "url": "https://www.instagram.com/codar_hq/",
+        "formats": [
+          "markdown"
+        ],
+        "waitFor": 3000
+      },
+      "raw_output_path": "evidence/phase4/codar-tech-africa_ig_scrape.json"
+    },
+    {
+      "line": 1285,
+      "timestamp": "2026-11-29T12:54:45.823Z",
+      "tool": "scrape",
+      "exact_input": {
+        "url": "https://www.instagram.com/all_arbitrate/",
+        "formats": [
+          "markdown"
+        ],
+        "waitFor": 3000
+      },
+      "raw_output_path": "evidence/phase4/all-arbitrates_ig_scrape.json"
+    },
+    {
+      "line": 1334,
+      "timestamp": "2026-11-29T13:56:13.115Z",
+      "tool": "scrape",
+      "exact_input": {
+        "url": "https://www.instagram.com/sproutlytribe/",
+        "formats": [
+          "markdown"
+        ],
+        "waitFor": 3000
+      },
+      "raw_output_path": "evidence/phase4/sproutly_ig_scrape.json"
+    }
+  ],
+  "blocked_calls": [
+    {
+      "line": 25,
+      "timestamp": "2026-11-24T14:54:56.542Z",
+      "tool": "search",
+      "exact_input": {
+        "query": "Nigerian HR tech OR payroll OR recruitment startup raises funding 2026",
+        "limit": 20,
+        "sources": [
+          "web"
+        ],
+        "tbs": "cdr:1,cd_min:07/01/2026,cd_max:11/24/2026"
+      },
+      "raw_output_path": "evidence/phase1/search_ind_hr.json"
+    },
+    {
+      "line": 26,
+      "timestamp": "2026-11-24T14:54:56.713Z",
+      "tool": "search",
+      "exact_input": {
+        "query": "Nigerian insurtech OR insurance startup raises funding 2026",
+        "limit": 20,
+        "sources": [
+          "web"
+        ],
+        "tbs": "cdr:1,cd_min:07/01/2026,cd_max:11/24/2026"
+      },
+      "raw_output_path": "evidence/phase1/search_ind_insurtech.json"
+    },
+    {
+      "line": 28,
+      "timestamp": "2026-11-24T14:55:01.621Z",
+      "tool": "search",
+      "exact_input": {
+        "query": "Nigerian legaltech OR foodtech OR food startup raises funding 2026",
+        "limit": 20,
+        "sources": [
+          "web"
+        ],
+        "tbs": "cdr:1,cd_min:07/01/2026,cd_max:11/24/2026"
+      },
+      "raw_output_path": "evidence/phase1/search_ind_legal_food.json"
+    },
+    {
+      "line": 29,
+      "timestamp": "2026-11-24T14:55:01.628Z",
+      "tool": "search",
+      "exact_input": {
+        "query": "Nigerian mobility OR transport OR EV startup raises funding 2026",
+        "limit": 20,
+        "sources": [
+          "web"
+        ],
+        "tbs": "cdr:1,cd_min:07/01/2026,cd_max:11/24/2026"
+      },
+      "raw_output_path": "evidence/phase1/search_ind_mobility.json"
+    },
+    {
+      "line": 30,
+      "timestamp": "2026-11-24T14:55:01.637Z",
+      "tool": "search",
+      "exact_input": {
+        "query": "Nigerian AI OR artificial intelligence OR cybersecurity startup raises funding 2026",
+        "limit": 20,
+        "sources": [
+          "web"
+        ],
+        "tbs": "cdr:1,cd_min:07/01/2026,cd_max:11/24/2026"
+      },
+      "raw_output_path": "evidence/phase1/search_ind_ai_cyber.json"
+    },
+    {
+      "line": 31,
+      "timestamp": "2026-11-24T14:55:01.728Z",
+      "tool": "search",
+      "exact_input": {
+        "query": "site:techpoint.africa startup raises OR pre-seed OR seed OR funding 2026",
+        "limit": 20,
+        "sources": [
+          "web"
+        ],
+        "tbs": "cdr:1,cd_min:07/01/2026,cd_max:11/24/2026"
+      },
+      "raw_output_path": "evidence/phase1/search_press_techpoint.json"
+    },
+    {
+      "line": 32,
+      "timestamp": "2026-11-24T14:55:01.729Z",
+      "tool": "search",
+      "exact_input": {
+        "query": "site:disruptafrica.com Nigeria startup funding OR raises OR pre-seed OR seed 2026",
+        "limit": 20,
+        "sources": [
+          "web"
+        ],
+        "tbs": "cdr:1,cd_min:07/01/2026,cd_max:11/24/2026"
+      },
+      "raw_output_path": "evidence/phase1/search_press_disruptafrica.json"
+    },
+    {
+      "line": 33,
+      "timestamp": "2026-11-24T14:55:01.730Z",
+      "tool": "search",
+      "exact_input": {
+        "query": "site:techcabal.com Nigerian startup raises OR pre-seed OR seed OR funding 2026",
+        "limit": 20,
+        "sources": [
+          "web"
+        ],
+        "tbs": "cdr:1,cd_min:07/01/2026,cd_max:11/24/2026"
+      },
+      "raw_output_path": "evidence/phase1/search_press_techcabal.json"
+    },
+    {
+      "line": 34,
+      "timestamp": "2026-11-24T14:55:01.821Z",
+      "tool": "search",
+      "exact_input": {
+        "query": "site:benjamindada.com startup raises OR pre-seed OR seed OR funding 2026",
+        "limit": 20,
+        "sources": [
+          "web"
+        ],
+        "tbs": "cdr:1,cd_min:07/01/2026,cd_max:11/24/2026"
+      },
+      "raw_output_path": "evidence/phase1/search_press_benjamindada.json"
+    },
+    {
+      "line": 35,
+      "timestamp": "2026-11-24T14:55:01.822Z",
+      "tool": "search",
+      "exact_input": {
+        "query": "site:techcrunch.com Nigeria OR Lagos startup raises OR seed OR pre-seed 2026",
+        "limit": 20,
+        "sources": [
+          "web"
+        ],
+        "tbs": "cdr:1,cd_min:07/01/2026,cd_max:11/24/2026"
+      },
+      "raw_output_path": "evidence/phase1/search_press_techcrunch.json"
+    },
+    {
+      "line": 36,
+      "timestamp": "2026-11-24T14:55:01.991Z",
+      "tool": "search",
+      "exact_input": {
+        "query": "\"Africa: The Big Deal\" Nigeria startups funding July August September October November 2026",
+        "limit": 20,
+        "sources": [
+          "web"
+        ],
+        "tbs": "cdr:1,cd_min:07/01/2026,cd_max:11/24/2026"
+      },
+      "raw_output_path": "evidence/phase1/search_press_bigdeal.json"
+    },
+    {
+      "line": 37,
+      "timestamp": "2026-11-24T14:55:02.081Z",
+      "tool": "search",
+      "exact_input": {
+        "query": "(site:thecondia.com OR site:launchbaseafrica.com OR site:techinafrica.com OR site:weetracker.com) Nigerian startup raises OR pre-seed OR seed 2026",
+        "limit": 20,
+        "sources": [
+          "web"
+        ],
+        "tbs": "cdr:1,cd_min:07/01/2026,cd_max:11/24/2026"
+      },
+      "raw_output_path": "evidence/phase1/search_press_condia_launchbase.json"
+    },
+    {
+      "line": 38,
+      "timestamp": "2026-11-24T14:55:02.082Z",
+      "tool": "search",
+      "exact_input": {
+        "query": "Nigerian startups (\"Google for Startups\" OR \"Antler\" OR \"Founders Factory Africa\" OR \"54 Collective\") cohort 2026",
+        "limit": 20,
+        "sources": [
+          "web"
+        ],
+        "tbs": "cdr:1,cd_min:07/01/2026,cd_max:11/24/2026"
+      },
+      "raw_output_path": "evidence/phase1/search_acc_google_antler.json"
+    },
+    {
+      "line": 39,
+      "timestamp": "2026-11-24T14:55:02.083Z",
+      "tool": "search",
+      "exact_input": {
+        "query": "Nigeria OR Lagos startups (\"Y Combinator\" OR \"Techstars\" OR \"ARM Labs\") cohort 2026",
+        "limit": 20,
+        "sources": [
+          "web"
+        ],
+        "tbs": "cdr:1,cd_min:07/01/2026,cd_max:11/24/2026"
+      },
+      "raw_output_path": "evidence/phase1/search_acc_yc_techstars.json"
+    },
+    {
+      "line": 40,
+      "timestamp": "2026-11-24T14:55:02.171Z",
+      "tool": "search",
+      "exact_input": {
+        "query": "Nigerian startups (\"MEST\" OR \"Catalyst Fund\" OR \"Norrsken22\" OR \"Startupbootcamp\" OR \"Madica\" OR \"Baobab Network\") 2026",
+        "limit": 20,
+        "sources": [
+          "web"
+        ],
+        "tbs": "cdr:1,cd_min:07/01/2026,cd_max:11/24/2026"
+      },
+      "raw_output_path": "evidence/phase1/search_acc_mest_catalyst_norrsken.json"
+    },
+    {
+      "line": 41,
+      "timestamp": "2026-11-24T14:55:02.172Z",
+      "tool": "search",
+      "exact_input": {
+        "query": "Nigerian startup angel round OR grant OR accelerator cohort selected July August September October November 2026",
+        "limit": 20,
+        "sources": [
+          "web"
+        ],
+        "tbs": "cdr:1,cd_min:07/01/2026,cd_max:11/24/2026"
+      },
+      "raw_output_path": "evidence/phase1/search_acc_local_angel.json"
+    },
+    {
+      "line": 42,
+      "timestamp": "2026-11-24T14:55:02.173Z",
+      "tool": "search",
+      "exact_input": {
+        "query": "site:linkedin.com/posts (\"pre-seed\" OR \"seed round\" OR \"angel round\" OR \"accelerator\") (\"Nigeria\" OR \"Lagos\" OR \"Abuja\") 2026",
+        "limit": 20,
+        "sources": [
+          "web"
+        ],
+        "tbs": "cdr:1,cd_min:07/01/2026,cd_max:11/24/2026"
+      },
+      "raw_output_path": "evidence/phase1/search_social_linkedin.json"
+    },
+    {
+      "line": 43,
+      "timestamp": "2026-11-24T14:55:02.261Z",
+      "tool": "search",
+      "exact_input": {
+        "query": "site:x.com (\"raised\" OR \"pre-seed\" OR \"seed round\" OR \"YC\" OR \"Techstars\") (\"Nigeria\" OR \"Lagos\" OR \"Nigerian startup\") 2026",
+        "limit": 20,
+        "sources": [
+          "web"
+        ],
+        "tbs": "cdr:1,cd_min:07/01/2026,cd_max:11/24/2026"
+      },
+      "raw_output_path": "evidence/phase1/search_social_x.json"
+    },
+    {
+      "line": 75,
+      "timestamp": "2026-11-24T15:01:20.634Z",
+      "tool": "scrape",
+      "exact_input": {
+        "url": "https://www.startuplist.africa/fundings/nigeria",
+        "formats": [
+          "markdown",
+          "links"
+        ]
+      },
+      "raw_output_path": "evidence/phase1/roundup_startuplist_fundings_nigeria.json"
+    },
+    {
+      "line": 94,
+      "timestamp": "2026-11-24T15:03:37.884Z",
+      "tool": "scrape",
+      "exact_input": {
+        "url": "https://weetracker.com/category/funding/",
+        "formats": [
+          "markdown",
+          "links"
+        ]
+      },
+      "raw_output_path": "evidence/phase1/roundup_weetracker_funding.json"
+    },
+    {
+      "line": 121,
+      "timestamp": "2026-11-25T09:18:50.350Z",
+      "tool": "scrape",
+      "exact_input": {
+        "url": "https://disruptafrica.com/2026/09/07/cascador-picks-10-nigerian-startups-for-2026-scaleup-growth-programme/",
+        "formats": [
+          "markdown",
+          "links"
+        ]
+      },
+      "raw_output_path": "evidence/phase1/hy_disruptafrica_cascador_10.json"
+    },
+    {
+      "line": 132,
+      "timestamp": "2026-11-25T09:19:57.902Z",
+      "tool": "scrape",
+      "exact_input": {
+        "url": "https://african-startups.com/news/funding/finca-ventures-prize-2026-six-african-startups-win-400k-in-grants/",
+        "formats": [
+          "markdown",
+          "links"
+        ]
+      },
+      "raw_output_path": "evidence/phase1/hy_as_finca_2026.json"
+    },
+    {
+      "line": 151,
+      "timestamp": "2026-11-25T09:22:22.066Z",
+      "tool": "scrape",
+      "exact_input": {
+        "url": "https://www.startuplist.africa/fundings/nigeria/undisclosed-investment",
+        "formats": [
+          "markdown",
+          "links"
+        ]
+      },
+      "raw_output_path": "evidence/phase1/hy_sl_ng_undisclosed_inv.json"
+    },
+    {
+      "line": 162,
+      "timestamp": "2026-11-25T09:23:32.299Z",
+      "tool": "scrape",
+      "exact_input": {
+        "url": "https://www.startuplist.africa/fundings/nigeria/e-commerce",
+        "formats": [
+          "markdown",
+          "links"
+        ]
+      },
+      "raw_output_path": "evidence/phase1/hy_sl_ng_ecommerce.json"
+    },
+    {
+      "line": 268,
+      "timestamp": "2026-11-25T09:48:23.890Z",
+      "tool": "scrape",
+      "exact_input": {
+        "url": "https://fireround.dev/companies/khaime",
+        "formats": [
+          "markdown",
+          "links"
+        ]
+      },
+      "raw_output_path": "evidence/phase2/khaime_838dd3c689.json"
+    },
+    {
+      "line": 269,
+      "timestamp": "2026-11-25T09:48:23.980Z",
+      "tool": "scrape",
+      "exact_input": {
+        "url": "https://fireround.dev/companies/vibe-jungle",
+        "formats": [
+          "markdown",
+          "links"
+        ]
+      },
+      "raw_output_path": "evidence/phase2/vibe_jungle_2253e8b272.json"
+    },
+    {
+      "line": 270,
+      "timestamp": "2026-11-25T09:48:24.073Z",
+      "tool": "scrape",
+      "exact_input": {
+        "url": "https://www.startuplist.africa/funding/storipod-undisclosed-investment-undisclosed-022fe5d",
+        "formats": [
+          "markdown",
+          "links"
+        ]
+      },
+      "raw_output_path": "evidence/phase2/storipod_76368090c8.json"
+    },
+    {
+      "line": 271,
+      "timestamp": "2026-11-25T09:48:24.162Z",
+      "tool": "scrape",
+      "exact_input": {
+        "url": "https://weetracker.com/2026/11/16/protegey-secures-pre-seed-funding-lvlup-ventures/",
+        "formats": [
+          "markdown",
+          "links"
+        ]
+      },
+      "raw_output_path": "evidence/phase2/protegey_f41ae09869.json"
+    },
+    {
+      "line": 282,
+      "timestamp": "2026-11-25T11:50:56.946Z",
+      "tool": "scrape",
+      "exact_input": {
+        "url": "https://www.startuplist.africa/funding/upsmart-energies-grant-1m-ngn-59cb2af",
+        "formats": [
+          "markdown",
+          "links"
+        ]
+      },
+      "raw_output_path": "evidence/phase2/upsmart_energies_b2ef2500a2.json"
+    },
+    {
+      "line": 295,
+      "timestamp": "2026-11-25T11:51:38.245Z",
+      "tool": "scrape",
+      "exact_input": {
+        "url": "https://www.startuplist.africa/funding/niteon-grant-60m-ngn-fdbdde3",
+        "formats": [
+          "markdown",
+          "links"
+        ]
+      },
+      "raw_output_path": "evidence/phase2/niteon_a4b50a5d2f.json"
+    },
+    {
+      "line": 296,
+      "timestamp": "2026-11-25T11:51:44.699Z",
+      "tool": "scrape",
+      "exact_input": {
+        "url": "https://www.protegey.com/en",
+        "formats": [
+          "markdown",
+          "links"
+        ]
+      },
+      "raw_output_path": "evidence/phase2/protegey_site.json"
+    },
+    {
+      "line": 297,
+      "timestamp": "2026-11-25T11:51:45.934Z",
+      "tool": "scrape",
+      "exact_input": {
+        "url": "https://african-startups.com/news/funding/vibe-jungle-raises-400k-to-lower-production-costs-for-african-creators/",
+        "formats": [
+          "markdown",
+          "links"
+        ]
+      },
+      "raw_output_path": "evidence/phase2/vibe_jungle_article.json"
+    },
+    {
+      "line": 298,
+      "timestamp": "2026-11-25T11:51:50.491Z",
+      "tool": "scrape",
+      "exact_input": {
+        "url": "https://www.startuplist.africa/funding/niteon-grant-60m-ngn-fdbdde3",
+        "formats": [
+          "markdown",
+          "links"
+        ]
+      },
+      "raw_output_path": "evidence/phase2/niteon_a4b50a5d2f.json"
+    },
+    {
+      "line": 299,
+      "timestamp": "2026-11-25T11:51:53.743Z",
+      "tool": "scrape",
+      "exact_input": {
+        "url": "https://www.protegey.com/en",
+        "formats": [
+          "markdown",
+          "links"
+        ]
+      },
+      "raw_output_path": "evidence/phase2/protegey_site_81f3d48662.json"
+    },
+    {
+      "line": 300,
+      "timestamp": "2026-11-25T11:52:05.998Z",
+      "tool": "scrape",
+      "exact_input": {
+        "url": "https://www.protegey.com/en",
+        "formats": [
+          "markdown",
+          "links"
+        ]
+      },
+      "raw_output_path": "evidence/phase2/protegey_site_81f3d48662.json"
+    },
+    {
+      "line": 301,
+      "timestamp": "2026-11-25T11:52:07.587Z",
+      "tool": "scrape",
+      "exact_input": {
+        "url": "https://african-startups.com/news/funding/vibe-jungle-raises-400k-to-lower-production-costs-for-african-creators/",
+        "formats": [
+          "markdown",
+          "links"
+        ]
+      },
+      "raw_output_path": "evidence/phase2/vibe_jungle_article_48cd48bf34.json"
+    },
+    {
+      "line": 358,
+      "timestamp": "2026-11-25T12:01:40.791Z",
+      "tool": "scrape",
+      "exact_input": {
+        "url": "https://startupin60.com/p/insead-backed-krosai-raised-135000",
+        "formats": [
+          "markdown"
+        ]
+      },
+      "raw_output_path": "evidence/phase2/krosai_s60.json"
+    },
+    {
+      "line": 397,
+      "timestamp": "2026-11-25T12:09:04.571Z",
+      "tool": "scrape",
+      "exact_input": {
+        "url": "https://businessday.ng/brands-advertising/article/standard-chartered-foundation-women-in-tech-accelerator-winners-in-nigeria-announced/",
+        "formats": [
+          "markdown"
+        ]
+      },
+      "raw_output_path": "evidence/phase2/scf_wit_bd_b8.json"
+    },
+    {
+      "line": 443,
+      "timestamp": "2026-11-25T12:14:20.101Z",
+      "tool": "scrape",
+      "exact_input": {
+        "url": "https://www.startuplist.africa/funding/blockops-pre-seed-250k-usd-2462cea",
+        "formats": [
+          "markdown",
+          "links"
+        ]
+      },
+      "raw_output_path": "evidence/phase2/blockops_89d1606b32.json"
+    },
+    {
+      "line": 485,
+      "timestamp": "2026-11-25T15:07:21.205Z",
+      "tool": "scrape",
+      "exact_input": {
+        "url": "https://www.startuplist.africa/funding/paycashless-grant-78k-usd-3fe4c9d",
+        "formats": [
+          "markdown",
+          "links"
+        ]
+      },
+      "raw_output_path": "evidence/phase2/paycashless_94a86de0e3.json"
+    },
+    {
+      "line": 486,
+      "timestamp": "2026-11-25T15:07:33.467Z",
+      "tool": "scrape",
+      "exact_input": {
+        "url": "https://www.startuplist.africa/funding/paycashless-grant-78k-usd-3fe4c9d",
+        "formats": [
+          "markdown",
+          "links"
+        ]
+      },
+      "raw_output_path": "evidence/phase2/paycashless_94a86de0e3.json"
+    },
+    {
+      "line": 487,
+      "timestamp": "2026-11-25T15:07:35.060Z",
+      "tool": "scrape",
+      "exact_input": {
+        "url": "https://www.startuplist.africa/funding/codar-tech-africa-funding-round-1-5m-usd-9109041",
+        "formats": [
+          "markdown",
+          "links"
+        ]
+      },
+      "raw_output_path": "evidence/phase2/codar_tech_africa_55adc3b339.json"
+    },
+    {
+      "line": 508,
+      "timestamp": "2026-11-25T15:10:21.309Z",
+      "tool": "scrape",
+      "exact_input": {
+        "url": "https://cchub.africa/nigerias-data-entry-academy-wins-first-place-at-undps-timbuktoo-edtech-competition",
+        "formats": [
+          "markdown",
+          "links"
+        ]
+      },
+      "raw_output_path": "evidence/phase2/data_entry_cchub_8b18c7e9d9.json"
+    },
+    {
+      "line": 601,
+      "timestamp": "2026-11-26T11:02:06.937Z",
+      "tool": "scrape",
+      "exact_input": {
+        "url": "https://startuplist.africa/funding/suregroup-seed-125k-usd-6c82a39",
+        "formats": [
+          "markdown"
+        ]
+      },
+      "raw_output_path": "evidence/phase2/sl_suregroup.json"
+    }
+  ]
+}

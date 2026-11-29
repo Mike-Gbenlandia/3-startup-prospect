@@ -1,0 +1,506 @@
+{
+  "seed": 20261129,
+  "sample_size": 15,
+  "passed": 15,
+  "failed": 0,
+  "failure_rate_pct": 0.0,
+  "rows": [
+    {
+      "slug": "zendtrax",
+      "name": "Zendtrax",
+      "tier": "A",
+      "round_type": "Pre-seed (MARL Accelerator 14th Cohort SAFE)",
+      "amount": "$50K",
+      "funding_date": "2026-10-21",
+      "rescrape_md_path": "evidence/phase6/verify_zendtrax.md",
+      "rescrape_chars": 5025,
+      "funding_ok": true,
+      "checks": {
+        "name_hit": true,
+        "date_hit": true,
+        "amt_hit": true
+      },
+      "snippets": [
+        "[Skip to content](https://www.startuplist.africa/funding/zendtrax-accelerator-50k-usd-55e3060#main-content)",
+        "2. \u203a [Zendtrax](https://www.startuplist.africa/startups/zendtrax)",
+        "3. \u203a [Funding](https://www.startuplist.africa/startups/zendtrax/fundings)"
+      ],
+      "screenshot_ok": true,
+      "screenshot_note": "OK (NO_IG_FOUND / NOT_FOUND)",
+      "math_ok": true,
+      "math_details": {
+        "gaps": [],
+        "computed_median": null,
+        "recorded_median": "NOT_FOUND",
+        "computed_score": 6,
+        "recorded_score": 6
+      },
+      "overall_pass": true
+    },
+    {
+      "slug": "airsmat",
+      "name": "AirSmat",
+      "tier": "C",
+      "round_type": "Catalytic Early Financing (Village Capital Africa Ecosystem Catalysts Facility)",
+      "amount": "$150K",
+      "funding_date": "2026-09-03",
+      "rescrape_md_path": "evidence/phase6/verify_airsmat.md",
+      "rescrape_chars": 6618,
+      "funding_ok": true,
+      "checks": {
+        "name_hit": true,
+        "date_hit": true,
+        "amt_hit": true
+      },
+      "snippets": [
+        "[Skip to content](https://www.startuplist.africa/funding/airsmat-funding-round-150k-usd-c3fd5ed#main-content)",
+        "2. \u203a [AirSmat](https://www.startuplist.africa/startups/airsmat)",
+        "3. \u203a [Funding](https://www.startuplist.africa/startups/airsmat/fundings)"
+      ],
+      "screenshot_ok": true,
+      "screenshot_note": "OK (NO_IG_FOUND / NOT_FOUND)",
+      "math_ok": true,
+      "math_details": {
+        "gaps": [],
+        "computed_median": null,
+        "recorded_median": "NOT_FOUND",
+        "computed_score": 6,
+        "recorded_score": 6
+      },
+      "overall_pass": true
+    },
+    {
+      "slug": "vantrace",
+      "name": "Vantrace",
+      "tier": "C",
+      "round_type": "iDICE Startup Bridge Growth Lab Equity",
+      "amount": "$100K",
+      "funding_date": "2026-11-19",
+      "rescrape_md_path": "evidence/phase6/verify_vantrace.md",
+      "rescrape_chars": 4541,
+      "funding_ok": true,
+      "checks": {
+        "name_hit": true,
+        "date_hit": true,
+        "amt_hit": true
+      },
+      "snippets": [
+        "[Skip to content](https://www.startuplist.africa/funding/vantrace-equity-investment-100k-usd-776acf7#main-content)",
+        "2. \u203a [Vantrace](https://www.startuplist.africa/startups/vantrace)",
+        "3. \u203a [Funding](https://www.startuplist.africa/startups/vantrace/fundings)"
+      ],
+      "screenshot_ok": true,
+      "screenshot_note": "OK (NO_IG_FOUND / NOT_FOUND)",
+      "math_ok": true,
+      "math_details": {
+        "gaps": [],
+        "computed_median": null,
+        "recorded_median": "NOT_FOUND",
+        "computed_score": 6,
+        "recorded_score": 6
+      },
+      "overall_pass": true
+    },
+    {
+      "slug": "navidyn",
+      "name": "Navidyn",
+      "tier": "C",
+      "round_type": "Equity-free prize (TC Battlefield 2026 3rd Place)",
+      "amount": "$2.5K",
+      "funding_date": "2026-10-30",
+      "rescrape_md_path": "evidence/phase6/verify_navidyn.md",
+      "rescrape_chars": 4445,
+      "funding_ok": true,
+      "checks": {
+        "name_hit": true,
+        "date_hit": true,
+        "amt_hit": true
+      },
+      "snippets": [
+        "[Skip to content](https://www.startuplist.africa/funding/navidyn-equity-free-prize-2500-usd-8fca81c#main-content)",
+        "2. \u203a [Navidyn](https://www.startuplist.africa/startups/navidyn)",
+        "3. \u203a [Funding](https://www.startuplist.africa/startups/navidyn/fundings)"
+      ],
+      "screenshot_ok": true,
+      "screenshot_note": "OK (104299 bytes)",
+      "math_ok": true,
+      "math_details": {
+        "gaps": [
+          173
+        ],
+        "computed_median": 173,
+        "recorded_median": 173,
+        "computed_score": 7,
+        "recorded_score": 7
+      },
+      "overall_pass": true
+    },
+    {
+      "slug": "fuelventa",
+      "name": "Fuelventa",
+      "tier": "A",
+      "round_type": "Pre-seed",
+      "amount": "$45K ($44.7K)",
+      "funding_date": "2026-11-03",
+      "rescrape_md_path": "evidence/phase6/verify_fuelventa.md",
+      "rescrape_chars": 14712,
+      "funding_ok": true,
+      "checks": {
+        "name_hit": true,
+        "date_hit": true,
+        "amt_hit": true
+      },
+      "snippets": [
+        "![Fuelventa logo](https://www.trysignalbase.com/_next/image?url=https%3A%2F%2Fimages.trysignalbase.com%2FFuelventa.png&w=3840&q=75)",
+        "# Fuelventa Raises $45K in Pre-Seed Round",
+        "Recently funded \u00b7 $44.7K Pre-seedTechnology, Information and Media![](https://images.trysignalbase.com/flags/NG.svg)NG [View source](https://www.linkedin.com/feed/update/urn:li:act"
+      ],
+      "screenshot_ok": true,
+      "screenshot_note": "OK (NO_IG_FOUND / NOT_FOUND)",
+      "math_ok": true,
+      "math_details": {
+        "gaps": [],
+        "computed_median": null,
+        "recorded_median": "NOT_FOUND",
+        "computed_score": 4,
+        "recorded_score": 4
+      },
+      "overall_pass": true
+    },
+    {
+      "slug": "gazuntype",
+      "name": "Gazuntype",
+      "tier": "C",
+      "round_type": "Non-dilutive Grant (Google Play Indie Games Fund Africa 2026)",
+      "amount": "Not disclosed ($1M total fund across 10 studios)",
+      "funding_date": "2026-10-28",
+      "rescrape_md_path": "evidence/phase6/verify_gazuntype.md",
+      "rescrape_chars": 5241,
+      "funding_ok": true,
+      "checks": {
+        "name_hit": true,
+        "date_hit": true,
+        "amt_hit": true
+      },
+      "snippets": [
+        "[Skip to content](https://www.startuplist.africa/funding/gazuntype-grant-undisclosed-2826c91#main-content)",
+        "2. \u203a [Gazuntype](https://www.startuplist.africa/startups/gazuntype)",
+        "3. \u203a [Funding](https://www.startuplist.africa/startups/gazuntype/fundings)"
+      ],
+      "screenshot_ok": true,
+      "screenshot_note": "OK (NO_IG_FOUND / NOT_FOUND)",
+      "math_ok": true,
+      "math_details": {
+        "gaps": [],
+        "computed_median": null,
+        "recorded_median": "NOT_FOUND",
+        "computed_score": 6,
+        "recorded_score": 6
+      },
+      "overall_pass": true
+    },
+    {
+      "slug": "agrosavvy-consult",
+      "name": "Agrosavvy Consult",
+      "tier": "C",
+      "round_type": "NiYA-Cascador Non-dilutive Grant",
+      "amount": "NGN 5M (~$3,711)",
+      "funding_date": "2026-11-10",
+      "rescrape_md_path": "evidence/phase6/verify_agrosavvy-consult.md",
+      "rescrape_chars": 23027,
+      "funding_ok": true,
+      "checks": {
+        "name_hit": true,
+        "date_hit": true,
+        "amt_hit": true
+      },
+      "snippets": [
+        "[![Eight Nigerian founders get over $29,000 in government-backed business support](https://c76c7bbc41.mjedge.net/wp-content/uploads/tc/2026/11/cascador.webp)](https://techcabal.com",
+        "[Share on Facebook](https://www.facebook.com/dialog/share?app_id=252296078952383&display=popup&href=https%3A%2F%2Ftechcabal.com%2F2026%2F11%2F10%2Fcascador-niya-select-eight-founde",
+        "[Share on Facebook](https://www.facebook.com/dialog/share?app_id=252296078952383&display=popup&href=https%3A%2F%2Ftechcabal.com%2F2026%2F11%2F10%2Fcascador-niya-select-eight-founde"
+      ],
+      "screenshot_ok": true,
+      "screenshot_note": "OK (NO_IG_FOUND / NOT_FOUND)",
+      "math_ok": true,
+      "math_details": {
+        "gaps": [],
+        "computed_median": null,
+        "recorded_median": "NOT_FOUND",
+        "computed_score": 6,
+        "recorded_score": 6
+      },
+      "overall_pass": true
+    },
+    {
+      "slug": "rigo",
+      "name": "Rigo",
+      "tier": "C",
+      "round_type": "Accelerator / Investment Candidacy (Renew Venture Lab: EmFi Series top 15)",
+      "amount": "Undisclosed (part of $250K venture-building package for 47 finalists; investment consideration)",
+      "funding_date": "2026-07-09",
+      "rescrape_md_path": "evidence/phase6/verify_rigo.md",
+      "rescrape_chars": 9129,
+      "funding_ok": true,
+      "checks": {
+        "name_hit": true,
+        "date_hit": true,
+        "amt_hit": true
+      },
+      "snippets": [
+        "![renew logo](https://www.renewcapital.com/images/system/Logo.svg)",
+        "- [Training Portal](https://training.renewcapital.com/)",
+        "- [Investor Portal](https://invest.renewcapital.com/)"
+      ],
+      "screenshot_ok": true,
+      "screenshot_note": "OK (247700 bytes)",
+      "math_ok": true,
+      "math_details": {
+        "gaps": [
+          3,
+          0,
+          3,
+          0
+        ],
+        "computed_median": 1.5,
+        "recorded_median": 1.5,
+        "computed_score": 4,
+        "recorded_score": 4
+      },
+      "overall_pass": true
+    },
+    {
+      "slug": "trade-lenda",
+      "name": "Trade Lenda",
+      "tier": "C",
+      "round_type": "Catalytic Early Financing (Village Capital Africa Ecosystem Catalysts Facility)",
+      "amount": "$300K",
+      "funding_date": "2026-09-03",
+      "rescrape_md_path": "evidence/phase6/verify_trade-lenda.md",
+      "rescrape_chars": 6299,
+      "funding_ok": true,
+      "checks": {
+        "name_hit": true,
+        "date_hit": true,
+        "amt_hit": true
+      },
+      "snippets": [
+        "[Skip to content](https://www.startuplist.africa/funding/trade-lenda-funding-round-300k-usd-b683912#main-content)",
+        "2. \u203a [Trade Lenda](https://www.startuplist.africa/startups/trade-lenda)",
+        "3. \u203a [Funding](https://www.startuplist.africa/startups/trade-lenda/fundings)"
+      ],
+      "screenshot_ok": true,
+      "screenshot_note": "OK (NO_IG_FOUND / NOT_FOUND)",
+      "math_ok": true,
+      "math_details": {
+        "gaps": [],
+        "computed_median": null,
+        "recorded_median": "NOT_FOUND",
+        "computed_score": 7,
+        "recorded_score": 7
+      },
+      "overall_pass": true
+    },
+    {
+      "slug": "blockops",
+      "name": "Blockops",
+      "tier": "A",
+      "round_type": "Pre-seed",
+      "amount": "$250K",
+      "funding_date": "2026-08-12",
+      "rescrape_md_path": "evidence/phase6/verify_blockops.md",
+      "rescrape_chars": 5752,
+      "funding_ok": true,
+      "checks": {
+        "name_hit": true,
+        "date_hit": true,
+        "amt_hit": true
+      },
+      "snippets": [
+        "[Skip to content](https://www.startuplist.africa/funding/blockops-pre-seed-250k-usd-2462cea#main-content)",
+        "2. \u203a [Blockops](https://www.startuplist.africa/startups/blockops)",
+        "3. \u203a [Funding](https://www.startuplist.africa/startups/blockops/fundings)"
+      ],
+      "screenshot_ok": true,
+      "screenshot_note": "OK (NO_IG_FOUND / NOT_FOUND)",
+      "math_ok": true,
+      "math_details": {
+        "gaps": [],
+        "computed_median": null,
+        "recorded_median": "NOT_FOUND",
+        "computed_score": 6,
+        "recorded_score": 6
+      },
+      "overall_pass": true
+    },
+    {
+      "slug": "terra-industries",
+      "name": "Terra Industries",
+      "tier": "B",
+      "round_type": "Seed extension",
+      "amount": "$18M ($52M seed total)",
+      "funding_date": "2026-08-17",
+      "rescrape_md_path": "evidence/phase6/verify_terra-industries.md",
+      "rescrape_chars": 5969,
+      "funding_ok": true,
+      "checks": {
+        "name_hit": true,
+        "date_hit": true,
+        "amt_hit": true
+      },
+      "snippets": [
+        "[Terra Industries home](https://www.terraindustries.co/)",
+        "[Back to Newsroom](https://www.terraindustries.co/newsroom)",
+        "# Terra Industries Extends Seed Round to $52M and Opens London Office"
+      ],
+      "screenshot_ok": true,
+      "screenshot_note": "OK (NO_IG_FOUND / NOT_FOUND)",
+      "math_ok": true,
+      "math_details": {
+        "gaps": [],
+        "computed_median": null,
+        "recorded_median": "NOT_FOUND",
+        "computed_score": 4,
+        "recorded_score": 4
+      },
+      "overall_pass": true
+    },
+    {
+      "slug": "godash",
+      "name": "GoDash",
+      "tier": "C",
+      "round_type": "iDICE Startup Bridge Growth Lab Equity",
+      "amount": "$100K",
+      "funding_date": "2026-11-19",
+      "rescrape_md_path": "evidence/phase6/verify_godash.md",
+      "rescrape_chars": 4503,
+      "funding_ok": true,
+      "checks": {
+        "name_hit": true,
+        "date_hit": true,
+        "amt_hit": true
+      },
+      "snippets": [
+        "[Skip to content](https://www.startuplist.africa/funding/godash-equity-investment-100k-usd-3c20a0d#main-content)",
+        "2. \u203a [GoDash](https://www.startuplist.africa/startups/godash)",
+        "3. \u203a [Funding](https://www.startuplist.africa/startups/godash/fundings)"
+      ],
+      "screenshot_ok": true,
+      "screenshot_note": "OK (180197 bytes)",
+      "math_ok": true,
+      "math_details": {
+        "gaps": [
+          4,
+          7,
+          7,
+          5
+        ],
+        "computed_median": 6.0,
+        "recorded_median": 6,
+        "computed_score": 5,
+        "recorded_score": 5
+      },
+      "overall_pass": true
+    },
+    {
+      "slug": "nexa-ai",
+      "name": "Nexa AI",
+      "tier": "C",
+      "round_type": "Grant / Innovation Prize (Wema Bank Hackaholics 7.0)",
+      "amount": "NGN 20M",
+      "funding_date": "2026-11-06",
+      "rescrape_md_path": "evidence/phase6/verify_nexa-ai.md",
+      "rescrape_chars": 25494,
+      "funding_ok": true,
+      "checks": {
+        "name_hit": true,
+        "date_hit": true,
+        "amt_hit": true
+      },
+      "snippets": [
+        "[Skip to content](https://guardian.ng/technology/tech/wema-bank-awards-n300m-to-11-innovators-at-hackaholics-7-0/#main-content)",
+        "[Home](https://guardian.ng/)/[Technology](https://guardian.ng/category/technology/)/[Technology](https://guardian.ng/category/technology/tech/)/**Wema Bank awards N300m to 11 innov",
+        "# Wema Bank awards N300m to 11 innovators at Hackaholics 7.0"
+      ],
+      "screenshot_ok": true,
+      "screenshot_note": "OK (276015 bytes)",
+      "math_ok": true,
+      "math_details": {
+        "gaps": [
+          56,
+          2,
+          115,
+          24
+        ],
+        "computed_median": 40.0,
+        "recorded_median": 40,
+        "computed_score": 7,
+        "recorded_score": 7
+      },
+      "overall_pass": true
+    },
+    {
+      "slug": "aeon",
+      "name": "Aeon",
+      "tier": "A",
+      "round_type": "Pre-seed",
+      "amount": "$1M (extended to $2M total on 2026-11-25)",
+      "funding_date": "2026-09-18",
+      "rescrape_md_path": "evidence/phase6/verify_aeon.md",
+      "rescrape_chars": 6508,
+      "funding_ok": true,
+      "checks": {
+        "name_hit": true,
+        "date_hit": true,
+        "amt_hit": true
+      },
+      "snippets": [
+        "[Skip to content](https://fireround.dev/companies/aeon#content)",
+        "[Feed](https://fireround.dev/feed)/ [Companies](https://fireround.dev/companies)/Aeon Cyber Defense",
+        "# Aeon Cyber Defense"
+      ],
+      "screenshot_ok": true,
+      "screenshot_note": "OK (NO_IG_FOUND / NOT_FOUND)",
+      "math_ok": true,
+      "math_details": {
+        "gaps": [],
+        "computed_median": null,
+        "recorded_median": "NOT_FOUND",
+        "computed_score": 4,
+        "recorded_score": 4
+      },
+      "overall_pass": true
+    },
+    {
+      "slug": "odnaworld",
+      "name": "Odnaworld",
+      "tier": "C",
+      "round_type": "Her Startup 2nd Accelerator Cohort (convertible revenue-based financing)",
+      "amount": "Undisclosed (convertible RBF)",
+      "funding_date": "2026-11-23",
+      "rescrape_md_path": "evidence/phase6/verify_odnaworld.md",
+      "rescrape_chars": 15630,
+      "funding_ok": true,
+      "checks": {
+        "name_hit": true,
+        "date_hit": true,
+        "amt_hit": true
+      },
+      "snippets": [
+        "[Close Menu](https://disruptafrica.com/2026/11/23/her-startup-selects-12-women-led-startups-for-2nd-accelerator-cohort/#)",
+        "[Facebook](https://disruptafrica.com/2026/11/23/her-startup-selects-12-women-led-startups-for-2nd-accelerator-cohort/#) [X (Twitter)](https://disruptafrica.com/2026/11/23/her-start",
+        "[Search](https://disruptafrica.com/2026/11/23/her-startup-selects-12-women-led-startups-for-2nd-accelerator-cohort/# \"Search\")"
+      ],
+      "screenshot_ok": true,
+      "screenshot_note": "OK (NO_IG_FOUND / NOT_FOUND)",
+      "math_ok": true,
+      "math_details": {
+        "gaps": [],
+        "computed_median": null,
+        "recorded_median": "NOT_FOUND",
+        "computed_score": 6,
+        "recorded_score": 6
+      },
+      "overall_pass": true
+    }
+  ]
+}

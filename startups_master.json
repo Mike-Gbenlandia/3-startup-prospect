@@ -1407,7 +1407,7 @@
     "ig_post_5": "NOT_FOUND",
     "ig_days_since_latest": "NOT_FOUND",
     "ig_median_gap_days": "NOT_FOUND",
-    "ig_screenshot_path": "NONE",
+    "ig_screenshot_path": "NOT_FOUND",
     "blog_url": "https://tradelenda.com/blog",
     "blog_last_post_date": "NOT_FOUND (blog page live with 'No articles yet. Our first stories are on the way.')",
     "blog_posts_last_90_days": 0,
@@ -1583,7 +1583,7 @@
     "funding_confidence": "CONFIRMED_2_SOURCES",
     "founder_or_marketing_contact": "David Sokefun (Founder & CEO); contact@codarhq.com",
     "instagram_url": "https://www.instagram.com/codar_hq/",
-    "ig_status": "HTTP_404 (Exchange record not found on website Instagram URL)",
+    "ig_status": "NO_IG_FOUND",
     "ig_followers": "NOT_FOUND",
     "ig_post_1": "NOT_FOUND",
     "ig_post_2": "NOT_FOUND",
@@ -2874,7 +2874,7 @@
     "funding_confidence": "CONFIRMED_2_SOURCES",
     "founder_or_marketing_contact": "Soji Sanyaolu (Founder & CEO); https://airsmat.com/contact",
     "instagram_url": "https://www.instagram.com/airsmat_inc/",
-    "ig_status": "HTTP_404 (Exchange record not found on footer Instagram URL)",
+    "ig_status": "NO_IG_FOUND",
     "ig_followers": "NOT_FOUND",
     "ig_post_1": "NOT_FOUND",
     "ig_post_2": "NOT_FOUND",
@@ -2883,7 +2883,7 @@
     "ig_post_5": "NOT_FOUND",
     "ig_days_since_latest": "NOT_FOUND",
     "ig_median_gap_days": "NOT_FOUND",
-    "ig_screenshot_path": "NONE",
+    "ig_screenshot_path": "NOT_FOUND",
     "blog_url": "NOT_FOUND",
     "blog_last_post_date": "NOT_FOUND",
     "blog_posts_last_90_days": 0,
@@ -4340,12 +4340,37 @@
     "founder_or_marketing_contact": "Olukayode Odeyinde (Founder, per Renew Capital); hello@rigohq.com; support@rigofinance.com",
     "instagram_url": "https://www.instagram.com/therigohq/",
     "ig_status": "OK",
-    "ig_followers": 5778,
-    "ig_post_1": "2026-11-26 \u00b7 Carousel (after 2 pinned reels 2026-09-17 & 2026-06-19)",
-    "ig_post_2": "2026-11-23 \u00b7 Carousel",
-    "ig_post_3": "2026-11-23 \u00b7 Carousel",
-    "ig_post_4": "2026-11-20 \u00b7 Carousel",
-    "ig_post_5": "2026-11-20 \u00b7 Carousel",
+    "ig_followers": "5778",
+    "ig_post_1": {
+      "raw_timestamp_text": "2026-11-26 (firecrawl markdown)",
+      "absolute_date": "2026-11-26",
+      "type": "Carousel",
+      "url": "https://instagram.com/p/DgNUKaSiMHO"
+    },
+    "ig_post_2": {
+      "raw_timestamp_text": "2026-11-23 (firecrawl markdown)",
+      "absolute_date": "2026-11-23",
+      "type": "Carousel",
+      "url": "https://instagram.com/p/DgFwXtWCFo9"
+    },
+    "ig_post_3": {
+      "raw_timestamp_text": "2026-11-23 (firecrawl markdown)",
+      "absolute_date": "2026-11-23",
+      "type": "Carousel",
+      "url": "https://instagram.com/p/DgFAq52FYzf"
+    },
+    "ig_post_4": {
+      "raw_timestamp_text": "2026-11-20 (firecrawl markdown)",
+      "absolute_date": "2026-11-20",
+      "type": "Carousel",
+      "url": "https://instagram.com/p/Df-BrUFDMCO"
+    },
+    "ig_post_5": {
+      "raw_timestamp_text": "2026-11-20 (firecrawl markdown)",
+      "absolute_date": "2026-11-20",
+      "type": "Carousel",
+      "url": "https://instagram.com/p/Df9z85_jIQg"
+    },
     "ig_days_since_latest": 3,
     "ig_median_gap_days": 1.5,
     "ig_screenshot_path": "screenshots/rigo_instagram.png",
@@ -4429,12 +4454,37 @@
     "founder_or_marketing_contact": "Peremi Arepade (CEO / CTO); Esther Abiator (Copywriter & Brand Strategist, per F6S); info@flezpay.com",
     "instagram_url": "https://www.instagram.com/flezpay/",
     "ig_status": "OK",
-    "ig_followers": 1755,
-    "ig_post_1": "2026-08-09 \u00b7 Reel",
-    "ig_post_2": "2026-08-09 \u00b7 Photo",
-    "ig_post_3": "2026-08-09 \u00b7 Reel",
-    "ig_post_4": "2026-07-30 \u00b7 Reel",
-    "ig_post_5": "2025-11-03 \u00b7 Reel",
+    "ig_followers": "1755",
+    "ig_post_1": {
+      "raw_timestamp_text": "2026-08-09 (firecrawl markdown)",
+      "absolute_date": "2026-08-09",
+      "type": "Reel",
+      "url": "https://instagram.com/p/Db1LudvEkdp"
+    },
+    "ig_post_2": {
+      "raw_timestamp_text": "2026-08-09 (firecrawl markdown)",
+      "absolute_date": "2026-08-09",
+      "type": "Photo",
+      "url": "https://instagram.com/p/Db1LssEjGv6"
+    },
+    "ig_post_3": {
+      "raw_timestamp_text": "2026-08-09 (firecrawl markdown)",
+      "absolute_date": "2026-08-09",
+      "type": "Reel",
+      "url": "https://instagram.com/p/Db1LejJCj7z"
+    },
+    "ig_post_4": {
+      "raw_timestamp_text": "2026-07-30 (firecrawl markdown)",
+      "absolute_date": "2026-07-30",
+      "type": "Reel",
+      "url": "https://instagram.com/p/Dbbw02GN_w9"
+    },
+    "ig_post_5": {
+      "raw_timestamp_text": "2025-11-03 (firecrawl markdown)",
+      "absolute_date": "2025-11-03",
+      "type": "Reel",
+      "url": "https://instagram.com/p/DQl6SzsjT9o"
+    },
     "ig_days_since_latest": 112,
     "ig_median_gap_days": 5,
     "ig_screenshot_path": "screenshots/flezpay_instagram.png",
