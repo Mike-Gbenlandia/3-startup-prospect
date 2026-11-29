@@ -1,0 +1,90 @@
+{
+  "ok": true,
+  "blocked": false,
+  "blockReason": "",
+  "evidencePaths": [
+    "evidence/phase4/useazza_manual_ig_scrape.json",
+    "evidence/phase4/useazza_manual_ig_scrape.md",
+    "evidence/phase4/useazza_manual_ig_interact.json",
+    "evidence/phase4/useazza_manual_ig_stop.json"
+  ],
+  "screenshotPath": "screenshots/useazza_instagram.png",
+  "mdText": "# AZZA (@useazza.hq)\n\nYour Ai Agent on WhatsApp for Fast , Secure and Effortless Crypto Trading.\n\n10 followers · 4 following\n\n## Recent posts\n\n- [Your money should always be available to you whenever and wherever you want it. Azza makes spending easy and the SNAP T…](https://instagram.com/p/DgM9dDWocHh) · 2026-11-26 · 19 likes · 2 comments · 386 views\n- [Catch us on X Come with you notepad 🗒️ and pen 🖊️ tomorrow 8.pm with @useazza.hq let’s all cook together 💯🔥 Make su…](https://instagram.com/p/DgLN-2ft8ZR) · 2026-11-25 · 34 likes · 1 comments\n- [Black Friday is almost here and slow transactions will not be the reason you miss out. You Can SNAP AND PAY on Azza Or…](https://instagram.com/p/DgIG1OwIdb6) · 2026-11-24 · 11 likes · 0 comments · 161 views\n- [It's a new week, and one thing we are so sure of is that you don't want any wahala, Especially with payment. So step ou…](https://instagram.com/p/DgFNnImiCVa) · 2026-11-23 · 8 likes · 0 comments\n- [Got cNGN? We’ve got naira. Cash out your cNGN on Azza, any amount, any time with : ✅ Reliable access to naira ✅ Smooth…](https://instagram.com/p/Df9XsHxoeLW) · 2026-11-20 · 5 likes · 0 comments\n- [Azza Makes moving money as easy as a simple text Our snap to pay option saves you time and the stress of making mistake…](https://instagram.com/p/Df69Mb2IoE7) · 2026-11-19 · 10 likes · 1 comments · 200 views\n- [Sending money can be as easy as a WhatsApp text, And yes it is. Move money across 7+ countries 🌍 7 Blockchains, 25 ass…](https://instagram.com/p/Df4VZKlIGIF) · 2026-11-18 · 8 likes · 0 comments · 4,319 views\n",
+  "interactParsed": {
+    "title": "AZZA (@useazza.hq) • Instagram photos and videos",
+    "url": "https://www.instagram.com/useazza.hq/",
+    "bodyText": "Log In\nSign Up\nuseazza.hq\n10 followers\n4 following\nAZZA\nYour Ai Agent on WhatsApp for Fast , Secure and Effortless Crypto Trading.\nShow more posts from useazza.hq\nMeta\nAbout\nBlog\nJobs\nHelp\nAPI\nPrivacy\nTerms\nLocations\nPopular\nInstagram Lite\nMeta AI\nMuse\nThreads\nContact Uploading & Non-Users\nMeta Verified\nEnglish\nAfrikaans\nالعربية\nČeština\nDansk\nDeutsch\nΕλληνικά\nEnglish\nEnglish (UK)\nEspañol (España)\nEspañol\nفارسی\nSuomi\nFrançais\nעברית\nBahasa Indonesia\nItaliano\n日本語\n한국어\nBahasa Melayu\nNorsk\nNederlands\nPolski\nPortuguês (Brasil)\nPortuguês (Portugal)\nРусский\nSvenska\nภาษาไทย\nFilipino\nTürkçe\n中文(简体)\n中文(台灣)\nবাংলা\nગુજરાતી\nहिन्दी\nHrvatski\nMagyar\nಕನ್ನಡ\nമലയാളം\nमराठी\nनेपाली\nਪੰਜਾਬੀ\nසිංහල\nSlovenčina\nதமிழ்\nతెలుగు\nاردو\nTiếng Việt\n中文(香港)\nБългарски\nFrançais (Canada)\nRomână\nСрпски\nУкраїнська\n© 2026 Instagram from Meta\nSee photos, videos and more from useazza.hq\nSign up and never miss a post from useazza.hq.\nBy continuing, you agree to Instagram's Terms of Use and Privacy Policy.\nSign up\nLog in",
+    "domData": {
+      "posts": [
+        {
+          "href": "/useazza.hq/reel/DgM9dDWocHh/",
+          "imgAlt": "Video by AZZA on November 26, 2026. May be an image of one or more people, people smiling, activewear, tights and text.",
+          "svgs": [
+            "Clip"
+          ],
+          "isPinned": false,
+          "isReel": true,
+          "isCarousel": false
+        },
+        {
+          "href": "/crossda_boss/p/DgLN-2ft8ZR/",
+          "imgAlt": "Photo by Cross Okonkwo on November 25, 2026. May be a Twitter screenshot of phone, magazine, poster and text.",
+          "svgs": [],
+          "isPinned": false,
+          "isReel": false,
+          "isCarousel": false
+        },
+        {
+          "href": "/useazza.hq/reel/DgIG1OwIdb6/",
+          "imgAlt": "Video by AZZA on November 24, 2026. May be an image of text.",
+          "svgs": [
+            "Clip"
+          ],
+          "isPinned": false,
+          "isReel": true,
+          "isCarousel": false
+        },
+        {
+          "href": "/useazza.hq/p/DgFNnImiCVa/",
+          "imgAlt": "Photo by AZZA on November 23, 2026.",
+          "svgs": [
+            "Carousel"
+          ],
+          "isPinned": false,
+          "isReel": false,
+          "isCarousel": true
+        },
+        {
+          "href": "/useazza.hq/p/Df9XsHxoeLW/",
+          "imgAlt": "Photo by AZZA on November 20, 2026. May be a graphic of money, poster and text.",
+          "svgs": [],
+          "isPinned": false,
+          "isReel": false,
+          "isCarousel": false
+        },
+        {
+          "href": "/useazza.hq/reel/Df69Mb2IoE7/",
+          "imgAlt": "Video by AZZA on November 19, 2026. May be a selfie of one or more people, braids, people smiling and text.",
+          "svgs": [
+            "Clip"
+          ],
+          "isPinned": false,
+          "isReel": true,
+          "isCarousel": false
+        },
+        {
+          "href": "/useazza.hq/reel/Df4VZKlIGIF/",
+          "imgAlt": "Video by AZZA on November 18, 2026. May be an illustration of poster, magazine and text.",
+          "svgs": [
+            "Clip"
+          ],
+          "isPinned": false,
+          "isReel": true,
+          "isCarousel": false
+        }
+      ],
+      "extLinks": [],
+      "loginWall": false
+    }
+  }
+}

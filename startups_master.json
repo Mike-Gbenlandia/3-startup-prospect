@@ -1871,24 +1871,49 @@
     "funding_sources": "https://blog.google/intl/en-africa/company-news/outreach-and-initiatives/applied-ai-lab-cohort-2026/ | https://au-startups.com/news/google-africa-applied-ai-lab-nigerian-startups",
     "funding_confidence": "CONFIRMED_2_SOURCES",
     "founder_or_marketing_contact": "Kayode Disu (Co-Founder & CEO) | Peter Ekunkoya (Co-Founder & Chief Growth Officer)",
-    "instagram_url": "https://www.instagram.com/paywithvendy/ (HTTP 404 THIRD_PARTY_DATA_NOT_FOUND)",
-    "ig_status": "NO_IG_FOUND",
-    "ig_followers": "NOT_FOUND",
-    "ig_post_1": "NOT_FOUND",
-    "ig_post_2": "NOT_FOUND",
-    "ig_post_3": "NOT_FOUND",
-    "ig_post_4": "NOT_FOUND",
-    "ig_post_5": "NOT_FOUND",
-    "ig_days_since_latest": "NOT_FOUND",
-    "ig_median_gap_days": "NOT_FOUND",
-    "ig_screenshot_path": "NOT_FOUND",
+    "instagram_url": "https://www.instagram.com/usevendyhq/ (source: manual (consultant))",
+    "ig_status": "OK (manual (consultant))",
+    "ig_followers": 1241,
+    "ig_post_1": {
+      "raw_timestamp_text": "2026-11-17 (November 17, 2026; after 1 pinned reel 2024-12-01)",
+      "absolute_date": "2026-11-17",
+      "type": "Photo",
+      "url": "https://instagram.com/p/Df150soOp83"
+    },
+    "ig_post_2": {
+      "raw_timestamp_text": "2026-10-01 (October 01, 2026)",
+      "absolute_date": "2026-10-01",
+      "type": "Photo",
+      "url": "https://instagram.com/p/Dd8iil3ub80"
+    },
+    "ig_post_3": {
+      "raw_timestamp_text": "2026-08-17 (August 17, 2026)",
+      "absolute_date": "2026-08-17",
+      "type": "Photo",
+      "url": "https://instagram.com/p/DcJnb68u8Oi"
+    },
+    "ig_post_4": {
+      "raw_timestamp_text": "2026-08-15 (August 15, 2026)",
+      "absolute_date": "2026-08-15",
+      "type": "Photo",
+      "url": "https://instagram.com/p/DcD4ah6sp_k"
+    },
+    "ig_post_5": {
+      "raw_timestamp_text": "2026-05-27 (May 27, 2026)",
+      "absolute_date": "2026-05-27",
+      "type": "Photo",
+      "url": "https://instagram.com/p/DY2AQlEshx5"
+    },
+    "ig_days_since_latest": 12,
+    "ig_median_gap_days": 46,
+    "ig_screenshot_path": "screenshots/vendy_instagram.png",
     "blog_url": "NOT_FOUND",
     "blog_last_post_date": "NOT_FOUND",
     "blog_posts_last_90_days": "NOT_FOUND",
     "marketing_titles_found": "Peter Ekunkoya (Co-Founder & Chief Growth Officer per F6S/Crunchbase; myvendy.com/company has no team directory)",
     "hiring_marketing_role": "YES (Product Marketer — Hybrid Full-time, plus Graphic Designer — Brand & Comms, https://myvendy.com/career)",
-    "need_score": 5,
-    "score_flags": "NO_IG_FOUND (+2) | NO_OR_STALE_BLOG_90D (+2) | HIRING_MARKETING_ROLE (+1)",
+    "need_score": 6,
+    "score_flags": "IG_MEDIAN_GAP_14D (+2) | IG_IRREGULAR_GAP (+1) | NO_OR_STALE_BLOG_90D (+2) | HIRING_MARKETING_ROLE (+1)",
     "qualified": true,
     "signal_categories": [
       "Instagram",
@@ -1897,8 +1922,8 @@
     ],
     "unique_offer": "CBN-licensed and Meta-approved agentic payments infrastructure (UPA, Virtual Terminal, Sync) enabling zero-app-download in-chat checkouts across WhatsApp, Instagram, Telegram, and AI assistants.",
     "closest_overlap": "TBD_PHASE_5",
-    "pitch_hook": "Vendy joined Google's Africa Applied AI Lab and rebranded around agentic payments, yet its footer Instagram link (@paywithvendy) returns HTTP 404, its site has no blog (and Help Centre/WhatsApp community links point to #), and it is actively hiring a Product Marketer and Graphic Designer.",
-    "evidence_paths": "evidence/phase2/intron_3c3eae2a41.md | evidence/phase2/google_lab_au_e0217b3baa.md | evidence/phase4/vendy_yespress.md | evidence/phase4/vendy_domain_search.json | evidence/phase4/vendy_myvendy_home.md | evidence/phase4/vendy_company.md | evidence/phase4/vendy_career.md | evidence/phase4/vendy_ig_scrape.json"
+    "pitch_hook": "Vendy joined Google Africa Applied AI Lab and rebranded around agentic payments, yet posts irregularly on Instagram (@usevendyhq, 46-day median gap with an 80-day drought), lacks a blog, and is hiring a Product Marketer and Brand Designer.",
+    "evidence_paths": "evidence/phase2/intron_3c3eae2a41.md | evidence/phase2/google_lab_au_e0217b3baa.md | evidence/phase4/vendy_yespress.md | evidence/phase4/vendy_domain_search.json | evidence/phase4/vendy_myvendy_home.md | evidence/phase4/vendy_company.md | evidence/phase4/vendy_career.md | evidence/phase4/vendy_ig_scrape.json | evidence/phase4/vendy_manual_ig_scrape.json | evidence/phase4/vendy_manual_ig_scrape.md | evidence/phase4/vendy_manual_ig_interact.json | evidence/phase4/vendy_manual_ig_stop.json | screenshots/vendy_instagram.png"
   },
   {
     "slug": "sparklean-station-nigeria",
@@ -4949,34 +4974,58 @@
     "funding_sources": "https://www.startuplist.africa/funding/useazza-grant-89k-usd-b17cb26 | https://dealroom.co/news/145916-six-nigerian-startups-win-521-700-in-stellar-grants-led-by-yolats-110k",
     "funding_confidence": "CONFIRMED_2_SOURCES",
     "founder_or_marketing_contact": "Victor (WhatsApp support contact); info@blocverse.com (Use Azza LTD, RC 7810789)",
-    "instagram_url": "https://www.instagram.com/azza.hq/",
-    "ig_status": "HTTP_404 (Exchange record not found on website Instagram URL)",
-    "ig_followers": "NOT_FOUND",
-    "ig_post_1": "NOT_FOUND",
-    "ig_post_2": "NOT_FOUND",
-    "ig_post_3": "NOT_FOUND",
-    "ig_post_4": "NOT_FOUND",
-    "ig_post_5": "NOT_FOUND",
-    "ig_days_since_latest": "NOT_FOUND",
-    "ig_median_gap_days": "NOT_FOUND",
-    "ig_screenshot_path": "NOT_FOUND",
+    "instagram_url": "https://www.instagram.com/useazza.hq/ (source: manual (consultant))",
+    "ig_status": "OK (manual (consultant))",
+    "ig_followers": 10,
+    "ig_post_1": {
+      "raw_timestamp_text": "2026-11-26 (November 26, 2026)",
+      "absolute_date": "2026-11-26",
+      "type": "Reel",
+      "url": "https://instagram.com/p/DgM9dDWocHh"
+    },
+    "ig_post_2": {
+      "raw_timestamp_text": "2026-11-25 (November 25, 2026)",
+      "absolute_date": "2026-11-25",
+      "type": "Photo",
+      "url": "https://instagram.com/p/DgLN-2ft8ZR"
+    },
+    "ig_post_3": {
+      "raw_timestamp_text": "2026-11-24 (November 24, 2026)",
+      "absolute_date": "2026-11-24",
+      "type": "Reel",
+      "url": "https://instagram.com/p/DgIG1OwIdb6"
+    },
+    "ig_post_4": {
+      "raw_timestamp_text": "2026-11-23 (November 23, 2026)",
+      "absolute_date": "2026-11-23",
+      "type": "Carousel",
+      "url": "https://instagram.com/p/DgFNnImiCVa"
+    },
+    "ig_post_5": {
+      "raw_timestamp_text": "2026-11-20 (November 20, 2026)",
+      "absolute_date": "2026-11-20",
+      "type": "Photo",
+      "url": "https://instagram.com/p/Df9XsHxoeLW"
+    },
+    "ig_days_since_latest": 3,
+    "ig_median_gap_days": 1,
+    "ig_screenshot_path": "screenshots/useazza_instagram.png",
     "blog_url": "https://useazza.com/blog",
     "blog_last_post_date": "2025-05-12",
     "blog_posts_last_90_days": 0,
     "marketing_titles_found": "NONE_FOUND (useazza.com has no public team, about, or leadership page listing any marketing or growth title)",
     "hiring_marketing_role": "NO (no public careers or jobs page on useazza.com)",
-    "need_score": 6,
-    "score_flags": "NO_IG_FOUND (+2) | NO_OR_STALE_BLOG_90D (+2) | NO_MARKETING_TITLE_ON_TEAM (+2)",
+    "need_score": 4,
+    "score_flags": "NO_OR_STALE_BLOG_90D (+2) | NO_MARKETING_TITLE_ON_TEAM (+2)",
     "qualified": true,
     "signal_categories": [
-      "instagram",
       "blog",
       "team"
     ],
     "unique_offer": "WhatsApp-native AI crypto agent and cross-border off-ramp supporting NGN, KES, GHS, and ZAR across 11 blockchains.",
     "closest_overlap": "TBD_PHASE_5",
-    "pitch_hook": "Azza won an $89K Stellar Community Fund grant in July 2026 to scale across Africa, yet its website Instagram handle (@azza.hq) returns HTTP 404, its blog has been silent since May 2025, and no public marketing lead or careers page exists.",
-    "evidence_paths": "evidence/phase2/useazza_d6a81effaf.md | evidence/phase2/scf44_dealroom_8584237347.md | evidence/phase2/web_b7_scf.json | evidence/phase4/useazza_home.json | evidence/phase4/useazza_home.md | evidence/phase4/useazza_blog.json | evidence/phase4/useazza_blog.md | evidence/phase4/useazza_ig_scrape.json"
+    "pitch_hook": "Azza won an 9K Stellar Community Fund grant in July 2026 and posts daily on @useazza.hq yet has only 10 followers, a blog dormant since May 2025, and no visible marketing lead or careers page.",
+    "evidence_paths": "evidence/phase2/useazza_d6a81effaf.md | evidence/phase2/scf44_dealroom_8584237347.md | evidence/phase2/web_b7_scf.json | evidence/phase4/useazza_home.json | evidence/phase4/useazza_home.md | evidence/phase4/useazza_blog.json | evidence/phase4/useazza_blog.md | evidence/phase4/useazza_ig_scrape.json | evidence/phase4/useazza_manual_ig_scrape.json | evidence/phase4/useazza_manual_ig_scrape.md | evidence/phase4/useazza_manual_ig_interact.json | evidence/phase4/useazza_manual_ig_stop.json | screenshots/useazza_instagram.png"
   },
   {
     "slug": "paycashless",
