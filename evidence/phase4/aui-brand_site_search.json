@@ -1,0 +1,38 @@
+{
+  "httpStatus": 200,
+  "success": true,
+  "data": {
+    "web": [
+      {
+        "url": "https://aui.ma/hubfs/Annual%20Report%20EN%2021-22.pdf?hsLang=en",
+        "title": "2021-2022 Annual Report - English",
+        "description": "of promotional materials that raise awareness and increase the visibility of AUI brand. The University has focused on social media channels. These channels ...",
+        "position": 1
+      },
+      {
+        "url": "https://www.facebook.com/BeyondLimitsGlobal/videos/and-we-have-our-winners-congratulations-to-team-solo-winners-of-the-innovation-h/1816689296012118/",
+        "title": "Zenith Bank Zecathon 6.0 Winners: 35 Million Grand Prize Innovation ...",
+        "position": 2
+      },
+      {
+        "url": "https://www.facebook.com/DevBankNG/posts/your-dbn-techpreneur-summit-50-pitch-competition-winners-brydgeafrica-10000000-g/1325631419670276/",
+        "title": "Your DBN Techpreneur Summit 5.0 Pitch Competition winners ...",
+        "description": "4th AUI BRAND - ₦10 MILLION! 5th ProDevs - ₦10 MILLION! FUTURE INNOVATORS CHALLENGE (Secondary Schools!) Caleb British ...",
+        "position": 3
+      },
+      {
+        "url": "https://www.instagram.com/reel/De1_y1vNrpU/",
+        "title": "Yesterday, the PachiPanda Challenge finalists took the stage to ...",
+        "position": 4
+      },
+      {
+        "url": "https://apanews.net/zenith-bank-deepens-investment-in-africas-technology-ecosystem/",
+        "title": "Zenith Bank deepens investment in Africa's technology ecosystem",
+        "description": "PharmaRun secured third place with ₦15 million, while AUI BRAND and ProDevs completed the top five, receiving ₦10 million each. The Future ...",
+        "position": 5
+      }
+    ]
+  },
+  "id": "01a22797-8d78-7424-9ea7-fdf834e26e3a",
+  "creditsUsed": 2
+}

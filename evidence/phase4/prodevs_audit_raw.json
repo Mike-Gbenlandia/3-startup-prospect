@@ -1,0 +1,96 @@
+{
+  "retrievalDate": "2026-11-27",
+  "slug": "prodevs",
+  "poolEntry": {
+    "name": "ProDevs",
+    "website": "https://www.prodevs.io/",
+    "tier": "C",
+    "status": "VERIFIED",
+    "round_type_exact": "Non-equity Grant / Pitch Competition (Zenith Bank Zecathon 6.0)",
+    "amount": "NGN 10M",
+    "announced_date": "2026-11-19",
+    "investors": "Zenith Bank / Beyond Limits Global",
+    "hq_location": "Nigeria",
+    "funding_confidence": "CONFIRMED_2_SOURCES",
+    "source_urls": [
+      "https://www.thisdaylive.com/2026/11/19/zenith-bank-unveils-n190m-zecathon-6-0-winners/",
+      "https://www.facebook.com/BeyondLimitsGlobal/posts/great-businesses-begin-with-bold-ideas-but-the-real-magic-is-in-building-them-to/1168698205558235/"
+    ],
+    "evidence_paths": [
+      "evidence/phase2/zecathon_thisday_c99da60436.md",
+      "evidence/phase2/search_zecathon_2nd.json",
+      "evidence/phase2/search_zecathon_winners.json"
+    ],
+    "batch_number": 18
+  },
+  "resolvedWebsite": "https://www.prodevs.io/",
+  "searchCandidates": [],
+  "scrapedPages": {
+    "home": {
+      "url": "https://www.prodevs.io/",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/prodevs_home.md",
+      "jsonPath": "evidence/phase4/prodevs_home.json"
+    },
+    "team": {
+      "url": "https://www.prodevs.io/en/managed-teams",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/prodevs_team.md",
+      "jsonPath": "evidence/phase4/prodevs_team.json"
+    },
+    "blog": {
+      "url": "https://www.prodevs.io/blog",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/prodevs_blog.md",
+      "jsonPath": "evidence/phase4/prodevs_blog.json"
+    }
+  },
+  "socialLinksFoundOnSite": {
+    "instagram": [
+      "https://www.instagram.com/prodevs_io/"
+    ],
+    "linkedin": [
+      "https://www.linkedin.com/company/prodevs-global/mycompany/?viewAsMember=true"
+    ],
+    "twitter": [
+      "https://x.com/Prodevs_io"
+    ]
+  },
+  "instagramAudit": {
+    "status": "OK",
+    "url": "https://www.instagram.com/prodevs_io/",
+    "screenshotPath": "screenshots/prodevs_instagram.png",
+    "mdText": "# Prodevs (@prodevs_io) ✓\n\nAI-powered hiring infrastructure for the future of work 🌍\nHire vetted, AI-enabled global talent\n16,000+ professionals\nHire or join 👇\n\n2,847 followers · 208 following\n\nLinks: https://www.linktr.ee/prodevs\n\n## Recent posts\n\n- [Hiring a Product Manager shouldn’t take weeks of back and forth, endless CVs, and second guessing. Dr Tunde, CEO of Had…](https://instagram.com/p/DXrkHhVDDpP) · 2026-04-28 · 34 likes · 2 comments · 582 views\n- [You know those moments when you bump into someone and the conversation reminds you why you do what you do? That was us…](https://instagram.com/p/DObNo_rjIsc) · 2025-09-10 · 59 likes · 3 comments · 1,552 views\n- [We firmly believe that behind every great company is an exceptional team. Our mission is to ensure that companies and s…](https://instagram.com/p/DAoXuMLOwRN) · 2024-10-02 · 137 likes · 0 comments · 6,325 views\n- [Is your developer always getting on your last nerve? 😭 The deadlines are slipping, the bugs keep piling up, and someho…](https://instagram.com/p/DgR0hTojQPX) · 2026-11-28 · 13 likes · 0 comments\n- [Talent goes beyond what you can do; it’s also about how well you’re positioned to grow and access the right opportuniti…](https://instagram.com/p/DgH1s_vDQCI) · 2026-11-24 · 12 likes · 0 comments\n- [Men are more than the roles they occupy. They are dreamers, builders, problem-solvers, leaders and enablers of change.…](https://instagram.com/p/Df7xlLqtjX2) · 2026-11-19 · 28 likes · 4 comments\n- [Yesterday, we were at the Lagos Employment Summit, connecting with industry leaders, engaging in meaningful conversatio…](https://instagram.com/p/Df4vWQAtr3_) · 2026-11-18 · 12 likes · 1 comments · 248 views\n- [There’s nothing better than hearing that we’ve exceeded a client’s expectations! At ProDevs, we take pride in connectin…](https://instagram.com/p/DfrGqO4NDCg) · 2026-11-13 · 7 likes · 0 comments · 280 views\n- [Breaking into product design takes more than learning how to use design tools. It takes the right skills, practical exp…](https://instagram.com/p/DfmF32INGxf) · 2026-11-11 · 31 likes · 0 comments\n- [Great businesses begin with bold ideas, but the real magic is in building them to scale. At the Zenith Bank Zecathon 6.…](https://instagram.com/p/DfkgLNhDYDL) · 2026-11-10 · 3 comments\n- [Need extra hands for your next project? You can hire skilled freelancers and pay by the hour, giving you the flexibilit…](https://instagram.com/p/DfWqL5_Ng31) · 2026-11-05 · 9 likes · 0 comments · 74 views\n- [Not every project requires a full-time hire. Sometimes, you just need an extra pair of hands, a specialist for a specif…](https://instagram.com/p/DfR0Jt0Nx_z) · 2026-11-03 · 8 likes · 0 comments · 93 views\n",
+    "interactParsed": {
+      "title": "Prodevs (@prodevs_io) • Instagram photos and videos",
+      "url": "https://www.instagram.com/prodevs_io/",
+      "bodyText": "Log In\nSign Up\nRestricted profile\nYou must be 15 years old or over to see this profile. Log in to continue.\nLog in\nSign up\nMeta\nAbout\nBlog\nJobs\nHelp\nAPI\nPrivacy\nConsumer Health Privacy\nTerms\nLocations\nPopular\nInstagram Lite\nMeta AI\nMuse\nThreads\nContact Uploading & Non-Users\nMeta Verified\nEnglish\nAfrikaans\nالعربية\nČeština\nDansk\nDeutsch\nΕλληνικά\nEnglish\nEnglish (UK)\nEspañol (España)\nEspañol\nفارسی\nSuomi\nFrançais\nעברית\nBahasa Indonesia\nItaliano\n日本語\n한국어\nBahasa Melayu\nNorsk\nNederlands\nPolski\nPortuguês (Brasil)\nPortuguês (Portugal)\nРусский\nSvenska\nภาษาไทย\nFilipino\nTürkçe\n中文(简体)\n中文(台灣)\nবাংলা\nગુજરાતી\nहिन्दी\nHrvatski\nMagyar\nಕನ್ನಡ\nമലയാളം\nमराठी\nनेपाली\nਪੰਜਾਬੀ\nසිංහල\nSlovenčina\nதமிழ்\nతెలుగు\nاردو\nTiếng Việt\n中文(香港)\nБългарски\nFrançais (Canada)\nRomână\nСрпски\nУкраїнська\n© 2026 Instagram from Meta",
+      "domData": {
+        "posts": [],
+        "extLinks": [],
+        "loginWall": false
+      }
+    },
+    "allIgLinksFound": [
+      "https://www.instagram.com/prodevs_io/"
+    ]
+  },
+  "evidencePaths": [
+    "evidence/phase2/zecathon_thisday_c99da60436.md",
+    "evidence/phase2/search_zecathon_2nd.json",
+    "evidence/phase2/search_zecathon_winners.json",
+    "evidence/phase4/prodevs_home.json",
+    "evidence/phase4/prodevs_home.md",
+    "evidence/phase4/prodevs_team.json",
+    "evidence/phase4/prodevs_team.md",
+    "evidence/phase4/prodevs_blog.json",
+    "evidence/phase4/prodevs_blog.md",
+    "evidence/phase4/prodevs_ig_scrape.json",
+    "evidence/phase4/prodevs_ig_scrape.md",
+    "evidence/phase4/prodevs_ig_interact.json",
+    "evidence/phase4/prodevs_ig_stop.json"
+  ]
+}

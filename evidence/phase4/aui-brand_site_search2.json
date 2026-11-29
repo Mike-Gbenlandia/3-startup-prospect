@@ -1,0 +1,37 @@
+{
+  "httpStatus": 200,
+  "success": true,
+  "data": {
+    "web": [
+      {
+        "url": "https://www.facebook.com/BeyondLimitsGlobal/posts/great-businesses-begin-with-bold-ideas-but-the-real-magic-is-in-building-them-to/1168698205558235/",
+        "title": "Zenith Bank Zecathon 6.0 top 5 startups 2026",
+        "description": "Sproutly followed in second place (₦20 million), PharmaRun in third place (₦15 million), AUI BRAND in fourth place (₦10 million), and ...",
+        "position": 1
+      },
+      {
+        "url": "https://www.instagram.com/reel/DgNEVj2IgL5/",
+        "title": "Zecathon 6.0: The Ideas, The Talent, The Possibilities. ​ From 114 ...",
+        "position": 2
+      },
+      {
+        "url": "https://www.instagram.com/p/DfkgLNhDYDL/",
+        "title": "Great businesses begin with bold ideas, but the real magic is in building ...",
+        "description": "Great businesses begin with bold ideas, but the real magic is in building them to scale. At the Zenith Bank Zecathon ... AUI BRAND in fourth place ...",
+        "position": 3
+      },
+      {
+        "url": "https://www.facebook.com/BeyondLimitsGlobal/videos/and-we-have-our-winners-congratulations-to-team-solo-winners-of-the-innovation-h/1816689296012118/",
+        "title": "Zenith Bank Zecathon 6.0 Winners: 35 Million Grand Prize Innovation ...",
+        "position": 4
+      },
+      {
+        "url": "https://www.instagram.com/reel/DeuHYdvN9ze/",
+        "title": "The Zecathon 6.0 Hackathon is in full swing! The work has begun, and ...",
+        "position": 5
+      }
+    ]
+  },
+  "id": "01a2279a-3ae9-7219-8767-4b0e492bbb8b",
+  "creditsUsed": 2
+}

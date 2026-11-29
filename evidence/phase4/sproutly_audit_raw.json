@@ -1,0 +1,102 @@
+{
+  "retrievalDate": "2026-11-27",
+  "slug": "sproutly",
+  "poolEntry": {
+    "name": "Sproutly",
+    "website": "https://sproutly.africa/",
+    "tier": "C",
+    "status": "VERIFIED",
+    "round_type_exact": "Non-equity Grant / Pitch Competition (Zenith Bank Zecathon 6.0)",
+    "amount": "NGN 20M",
+    "announced_date": "2026-11-19",
+    "investors": "Zenith Bank / Beyond Limits Global",
+    "hq_location": "Lekki, Lagos, Nigeria",
+    "funding_confidence": "CONFIRMED_2_SOURCES",
+    "source_urls": [
+      "https://www.thisdaylive.com/2026/11/19/zenith-bank-unveils-n190m-zecathon-6-0-winners/",
+      "https://www.facebook.com/BeyondLimitsGlobal/posts/great-businesses-begin-with-bold-ideas-but-the-real-magic-is-in-building-them-to/1168698205558235/"
+    ],
+    "evidence_paths": [
+      "evidence/phase2/zecathon_thisday_c99da60436.md",
+      "evidence/phase2/search_zecathon_2nd.json",
+      "evidence/phase2/search_zecathon_winners.json"
+    ],
+    "batch_number": 18
+  },
+  "resolvedWebsite": "https://sproutly.africa/",
+  "searchCandidates": [],
+  "scrapedPages": {
+    "home": {
+      "url": "https://sproutly.africa/",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/sproutly_home.md",
+      "jsonPath": "evidence/phase4/sproutly_home.json"
+    },
+    "about": {
+      "url": "https://sproutly.africa/about-us",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/sproutly_about.md",
+      "jsonPath": "evidence/phase4/sproutly_about.json"
+    },
+    "blog": {
+      "url": "https://sproutly.africa/blog",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/sproutly_blog.md",
+      "jsonPath": "evidence/phase4/sproutly_blog.json"
+    },
+    "careers": {
+      "url": "https://sproutly.africa/company/careers",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/sproutly_careers.md",
+      "jsonPath": "evidence/phase4/sproutly_careers.json"
+    }
+  },
+  "socialLinksFoundOnSite": {
+    "instagram": [
+      "https://www.instagram.com/sproutlytribe/"
+    ],
+    "linkedin": [
+      "https://www.linkedin.com/company/sproutly-africa/",
+      "https://www.linkedin.com/in/pierrenwoke",
+      "https://www.linkedin.com/in/princeakachi/",
+      "https://www.linkedin.com/in/maxwell-agu-75009018b/",
+      "https://www.linkedin.com/in/kelvinossai",
+      "https://www.linkedin.com/in/afeez-wojuade/",
+      "https://www.linkedin.com/in/uzoma-damian-2b2b22278/",
+      "https://www.linkedin.com/in/akinwekomi-folakemi-95363b227",
+      "https://www.linkedin.com/in/benitaalasa/",
+      "https://www.linkedin.com/in/ayeni-oluwasheyi-891b94269/"
+    ],
+    "twitter": [
+      "https://x.com/sproutlyafrica"
+    ]
+  },
+  "instagramAudit": {
+    "status": "IG scrape failed HTTP 404: The requested Exchange record was not found.",
+    "url": "https://www.instagram.com/sproutlytribe/",
+    "screenshotPath": null,
+    "mdText": "",
+    "interactParsed": null,
+    "allIgLinksFound": [
+      "https://www.instagram.com/sproutlytribe/"
+    ]
+  },
+  "evidencePaths": [
+    "evidence/phase2/zecathon_thisday_c99da60436.md",
+    "evidence/phase2/search_zecathon_2nd.json",
+    "evidence/phase2/search_zecathon_winners.json",
+    "evidence/phase4/sproutly_home.json",
+    "evidence/phase4/sproutly_home.md",
+    "evidence/phase4/sproutly_about.json",
+    "evidence/phase4/sproutly_about.md",
+    "evidence/phase4/sproutly_blog.json",
+    "evidence/phase4/sproutly_blog.md",
+    "evidence/phase4/sproutly_careers.json",
+    "evidence/phase4/sproutly_careers.md",
+    "evidence/phase4/sproutly_ig_scrape.json"
+  ]
+}

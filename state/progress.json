@@ -8,17 +8,17 @@
     },
     "audit": {
       "DROPPED": 270,
-      "DONE": 115,
+      "DONE": 120,
       "BLOCKED": 1,
-      "PENDING": 6
+      "IN_PROGRESS": 1
     },
     "total_candidates": 392
   },
   "current": {
-    "slug": null,
-    "step": null,
+    "slug": "electrify-microgrid-limited",
+    "step": "3a_site_scrape",
     "open_session_ids": []
   },
-  "next_action": "Audit Batch 23 (cutstruct-technology-limited, sproutly, aui-brand, prodevs, magnificent-catalytic-inclusions-limited)",
-  "last_updated": "2026-11-29T13:54:16.668Z"
+  "next_action": "Finish auditing electrify-microgrid-limited and inspect evidence/screenshot before marking DONE.",
+  "last_updated": "2026-11-29T14:01:51.707Z"
 }

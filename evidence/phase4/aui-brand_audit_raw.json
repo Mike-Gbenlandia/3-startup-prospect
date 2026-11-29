@@ -1,0 +1,76 @@
+{
+  "retrievalDate": "2026-11-27",
+  "slug": "aui-brand",
+  "poolEntry": {
+    "name": "AUI BRAND",
+    "website": "NOT_FOUND",
+    "tier": "C",
+    "status": "VERIFIED",
+    "round_type_exact": "Non-equity Grant / Pitch Competition (Zenith Bank Zecathon 6.0)",
+    "amount": "NGN 10M",
+    "announced_date": "2026-11-19",
+    "investors": "Zenith Bank / Beyond Limits Global",
+    "hq_location": "Nigeria",
+    "funding_confidence": "CONFIRMED_2_SOURCES",
+    "source_urls": [
+      "https://www.thisdaylive.com/2026/11/19/zenith-bank-unveils-n190m-zecathon-6-0-winners/",
+      "https://www.facebook.com/BeyondLimitsGlobal/posts/great-businesses-begin-with-bold-ideas-but-the-real-magic-is-in-building-them-to/1168698205558235/"
+    ],
+    "evidence_paths": [
+      "evidence/phase2/zecathon_thisday_c99da60436.md",
+      "evidence/phase2/search_zecathon_2nd.json"
+    ],
+    "batch_number": 18
+  },
+  "resolvedWebsite": "https://aui.ma/hubfs/Annual%20Report%20EN%2021-22.pdf?hsLang=en",
+  "searchCandidates": [
+    {
+      "url": "https://aui.ma/hubfs/Annual%20Report%20EN%2021-22.pdf?hsLang=en",
+      "title": "2021-2022 Annual Report - English",
+      "description": "of promotional materials that raise awareness and increase the visibility of AUI brand. The University has focused on social media channels. These channels ..."
+    },
+    {
+      "url": "https://www.facebook.com/BeyondLimitsGlobal/videos/and-we-have-our-winners-congratulations-to-team-solo-winners-of-the-innovation-h/1816689296012118/",
+      "title": "Zenith Bank Zecathon 6.0 Winners: 35 Million Grand Prize Innovation ..."
+    },
+    {
+      "url": "https://www.facebook.com/DevBankNG/posts/your-dbn-techpreneur-summit-50-pitch-competition-winners-brydgeafrica-10000000-g/1325631419670276/",
+      "title": "Your DBN Techpreneur Summit 5.0 Pitch Competition winners ...",
+      "description": "4th AUI BRAND - ₦10 MILLION! 5th ProDevs - ₦10 MILLION! FUTURE INNOVATORS CHALLENGE (Secondary Schools!) Caleb British ..."
+    },
+    {
+      "url": "https://www.instagram.com/reel/De1_y1vNrpU/",
+      "title": "Yesterday, the PachiPanda Challenge finalists took the stage to ..."
+    },
+    {
+      "url": "https://apanews.net/zenith-bank-deepens-investment-in-africas-technology-ecosystem/",
+      "title": "Zenith Bank deepens investment in Africa's technology ecosystem",
+      "description": "PharmaRun secured third place with ₦15 million, while AUI BRAND and ProDevs completed the top five, receiving ₦10 million each. The Future ..."
+    }
+  ],
+  "scrapedPages": {
+    "home": {
+      "url": "https://aui.ma/hubfs/Annual%20Report%20EN%2021-22.pdf?hsLang=en",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/aui-brand_home.md",
+      "jsonPath": "evidence/phase4/aui-brand_home.json"
+    }
+  },
+  "socialLinksFoundOnSite": {
+    "instagram": [],
+    "linkedin": [],
+    "twitter": []
+  },
+  "instagramAudit": {
+    "status": "NO_IG_FOUND",
+    "url": "NOT_FOUND"
+  },
+  "evidencePaths": [
+    "evidence/phase2/zecathon_thisday_c99da60436.md",
+    "evidence/phase2/search_zecathon_2nd.json",
+    "evidence/phase4/aui-brand_site_search.json",
+    "evidence/phase4/aui-brand_home.json",
+    "evidence/phase4/aui-brand_home.md"
+  ]
+}

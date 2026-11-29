@@ -1,0 +1,87 @@
+{
+  "retrievalDate": "2026-11-27",
+  "slug": "cutstruct-technology-limited",
+  "poolEntry": {
+    "name": "Cutstruct Technology Limited",
+    "website": "https://cutstruct.com/",
+    "tier": "C",
+    "status": "VERIFIED",
+    "round_type_exact": "Non-equity Grant / Pitch Competition (Zenith Bank Zecathon 6.0)",
+    "amount": "NGN 35M",
+    "announced_date": "2026-11-19",
+    "investors": "Zenith Bank / Beyond Limits Global",
+    "hq_location": "Lekki, Lagos, Nigeria",
+    "funding_confidence": "CONFIRMED_2_SOURCES",
+    "source_urls": [
+      "https://www.thisdaylive.com/2026/11/19/zenith-bank-unveils-n190m-zecathon-6-0-winners/",
+      "https://www.instagram.com/p/DfkgLNhDYDL/"
+    ],
+    "evidence_paths": [
+      "evidence/phase2/zecathon_thisday_c99da60436.md",
+      "evidence/phase2/search_zecathon_2nd.json",
+      "evidence/phase2/search_zecathon_winners.json",
+      "evidence/phase2/web_zecathon_sites.json"
+    ],
+    "notes": "1st place winner at Zenith Bank Zecathon 6.0 (NGN 35M non-equity); prior $600K pre-seed + $1.5M seed.",
+    "batch_number": 18
+  },
+  "resolvedWebsite": "https://cutstruct.com/",
+  "searchCandidates": [],
+  "scrapedPages": {
+    "home": {
+      "url": "https://cutstruct.com/",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/cutstruct-technology-limited_home.md",
+      "jsonPath": "evidence/phase4/cutstruct-technology-limited_home.json"
+    },
+    "about": {
+      "url": "https://cutstruct.com/about",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/cutstruct-technology-limited_about.md",
+      "jsonPath": "evidence/phase4/cutstruct-technology-limited_about.json"
+    },
+    "blog": {
+      "url": "https://cutstruct.com/blog",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/cutstruct-technology-limited_blog.md",
+      "jsonPath": "evidence/phase4/cutstruct-technology-limited_blog.json"
+    },
+    "careers": {
+      "url": "https://cutstruct.com/career",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/cutstruct-technology-limited_careers.md",
+      "jsonPath": "evidence/phase4/cutstruct-technology-limited_careers.json"
+    }
+  },
+  "socialLinksFoundOnSite": {
+    "instagram": [],
+    "linkedin": [
+      "https://www.linkedin.com/company/cutstruct-technology-limited"
+    ],
+    "twitter": [
+      "https://x.com/CutStruct?t=ufLf0NmZNYSx8K6C2DVbZg&s=09"
+    ]
+  },
+  "instagramAudit": {
+    "status": "NO_IG_FOUND",
+    "url": "NOT_FOUND"
+  },
+  "evidencePaths": [
+    "evidence/phase2/zecathon_thisday_c99da60436.md",
+    "evidence/phase2/search_zecathon_2nd.json",
+    "evidence/phase2/search_zecathon_winners.json",
+    "evidence/phase2/web_zecathon_sites.json",
+    "evidence/phase4/cutstruct-technology-limited_home.json",
+    "evidence/phase4/cutstruct-technology-limited_home.md",
+    "evidence/phase4/cutstruct-technology-limited_about.json",
+    "evidence/phase4/cutstruct-technology-limited_about.md",
+    "evidence/phase4/cutstruct-technology-limited_blog.json",
+    "evidence/phase4/cutstruct-technology-limited_blog.md",
+    "evidence/phase4/cutstruct-technology-limited_careers.json",
+    "evidence/phase4/cutstruct-technology-limited_careers.md"
+  ]
+}
