@@ -1,5 +1,5 @@
 {
-  "phase": "PHASE_4",
+  "phase": "PHASE_5",
   "phase_status": "COMPLETED",
   "counts": {
     "funding": {
@@ -11,13 +11,16 @@
       "DONE": 121,
       "BLOCKED": 1
     },
-    "total_candidates": 392
+    "total_candidates": 392,
+    "qualified": 100,
+    "final_selected": 82,
+    "phase5_excluded": 18
   },
   "current": {
     "slug": null,
     "step": null,
     "open_session_ids": []
   },
-  "next_action": "Proceed to Phase 5: rank and select final 100-120 qualified startups",
-  "last_updated": "2026-11-29T14:04:17.737Z"
+  "next_action": "Proceed to Phase 6: 15-row random verification sample, script-computed run_log.jsonl tool receipt, and FINAL_REPORT.md",
+  "last_updated": "2026-11-29T14:10:37.534212Z"
 }
