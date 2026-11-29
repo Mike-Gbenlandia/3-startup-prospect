@@ -1,0 +1,68 @@
+{
+  "retrievalDate": "2026-11-27",
+  "slug": "zummey-technologies",
+  "poolEntry": {
+    "name": "Zummey Technologies",
+    "website": "NOT_FOUND",
+    "tier": "C",
+    "status": "VERIFIED",
+    "round_type_exact": "Grant (Edo Youth Impact Forum 2.0)",
+    "amount": "Not disclosed",
+    "announced_date": "2026-08-18",
+    "investors": "Edo State Government",
+    "hq_location": "Benin City, Nigeria",
+    "funding_confidence": "CONFIRMED_2_SOURCES",
+    "source_urls": [
+      "https://www.startuplist.africa/funding/zummey-technologies-grant-undisclosed-1513653",
+      "https://msmeafricaonline.com/edo-state-awards-%E2%82%A640m-grants-to-10-youth-led-ventures-to-support-business-growth",
+      "https://www.startuplist.africa/startups/zummey-technologies"
+    ],
+    "evidence_paths": [
+      "evidence/phase2/zummey_sl_b11.md",
+      "evidence/phase2/q_zummey_b11.json"
+    ],
+    "batch_number": 11
+  },
+  "resolvedWebsite": "NOT_FOUND",
+  "searchCandidates": [
+    {
+      "url": "https://www.startuplist.africa/startups/zummey-technologies",
+      "title": "Zummey Technologies: Company Profile, Funding & Investors",
+      "description": "Zummey Technologies is a Logistics, Delivery and Electric Mobility company based in Benin City, Nigeria. Investors include Edo State ..."
+    },
+    {
+      "url": "https://www.f6s.com/company/zummey-technologies",
+      "title": "Zummey Technologies",
+      "description": "Zummey Technologies is an inclusive, clean-tech last-mile delivery service designed to improve food security, empower smallholder farmers and SMEs, ..."
+    },
+    {
+      "url": "https://www.instagram.com/reel/DLjyOq1oAcB/",
+      "title": "Let Zummey handle your logistics while you focus on growing ..."
+    },
+    {
+      "url": "https://b2bhint.com/en/company/ng/zummey-technologies-limited--RC-7512237",
+      "title": "ZUMMEY TECHNOLOGIES limited - Nigeria company - RC-7512237",
+      "description": "ZUMMEY TECHNOLOGIES limited Nigeria company. Company number: RC-7512237, Officers: Aghedo Precious Osama. See directors, owners, financials & registration ..."
+    },
+    {
+      "url": "https://www.facebook.com/officialzummey/",
+      "title": "Zummey | Bénin",
+      "description": "Zummey is in Benin City, Edo State, Nigeria, West Africa. Nov 4. Have you ever had a ... Happy Customer Service Week from all of us at Zummey Technologies."
+    }
+  ],
+  "scrapedPages": {},
+  "socialLinksFoundOnSite": {
+    "instagram": [],
+    "linkedin": [],
+    "twitter": []
+  },
+  "instagramAudit": {
+    "status": "NO_IG_FOUND",
+    "url": "NOT_FOUND"
+  },
+  "evidencePaths": [
+    "evidence/phase2/zummey_sl_b11.md",
+    "evidence/phase2/q_zummey_b11.json",
+    "evidence/phase4/zummey-technologies_site_search.json"
+  ]
+}

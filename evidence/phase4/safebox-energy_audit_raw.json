@@ -1,0 +1,203 @@
+{
+  "retrievalDate": "2026-11-27",
+  "slug": "safebox-energy",
+  "poolEntry": {
+    "name": "Safebox Energy",
+    "website": "https://www.safeboxenergy.com/",
+    "tier": "C",
+    "status": "VERIFIED",
+    "round_type_exact": "Grant (Edo Youth Impact Forum 2.0)",
+    "amount": "Not disclosed",
+    "announced_date": "2026-08-18",
+    "investors": "Edo State Government",
+    "hq_location": "Benin City, Nigeria",
+    "funding_confidence": "CONFIRMED_2_SOURCES",
+    "source_urls": [
+      "https://www.startuplist.africa/funding/safebox-energy-grant-undisclosed-4ad7402",
+      "https://msmeafricaonline.com/edo-state-awards-%E2%82%A640m-grants-to-10-youth-led-ventures-to-support-business-growth",
+      "https://www.safeboxenergy.com/"
+    ],
+    "evidence_paths": [
+      "evidence/phase2/q_safebox_b11.json",
+      "evidence/phase1/hy_sl_ng_renew_2026.md"
+    ],
+    "batch_number": 11
+  },
+  "resolvedWebsite": "https://www.safeboxenergy.com/",
+  "searchCandidates": [],
+  "scrapedPages": {
+    "home": {
+      "url": "https://www.safeboxenergy.com/",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/safebox-energy_home.md",
+      "jsonPath": "evidence/phase4/safebox-energy_home.json"
+    },
+    "about": {
+      "url": "https://www.safeboxenergy.com/about-us",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/safebox-energy_about.md",
+      "jsonPath": "evidence/phase4/safebox-energy_about.json"
+    }
+  },
+  "socialLinksFoundOnSite": {
+    "instagram": [
+      "https://www.instagram.com/safeboxenergy/"
+    ],
+    "linkedin": [],
+    "twitter": [
+      "https://x.com/SafeboxEnergy"
+    ]
+  },
+  "instagramAudit": {
+    "status": "OK",
+    "url": "https://www.instagram.com/safeboxenergy/",
+    "screenshotPath": "screenshots/safebox-energy_instagram.png",
+    "mdText": "# Safebox Energy | Energy Solutions (@safeboxenergy)\n\nReliable power for homes & businesses \nSolar | Energy-as-a-Service | Repairs\nWe design, install & manage your power needs.\n\n410 followers · 31 following\n\nLinks: https://www.wa.link/li1jgu\n\n## Recent posts\n\n- [Every project is designed to match our customer’s unique energy needs, ensuring maximum efficiency, long-term savings a…](https://instagram.com/p/Dbp9SRpgnBr) · 2026-08-05 · 13 likes · 0 comments\n- [Your business deserves power you can depend on. Meet Green Band, a managed energy infrastructure built for businesses.…](https://instagram.com/p/DfUDzhUMFze) · 2026-11-04 · 17 likes · 0 comments · 189 views\n- [August was not just a month. It was a month of transformation. Homes upgraded. Businesses stabilized. Fuel stress reduc…](https://instagram.com/p/Dcs19iei2kr) · 2026-08-31 · 19 likes · 0 comments · 250 views\n- [Get 20% off all solar systems this festive season. Don’t wait to be told, send us a DM now!](https://instagram.com/p/DgPM3cHBLzp) · 2026-11-27 · 10 likes · 2 comments · 436 views\n- [You started a business to make money, but your generator has become another staff member on the payroll. 🥲 let’s talk…](https://instagram.com/p/DgHpsVeA4Jm) · 2026-11-24 · 28 likes · 0 comments · 871 views\n- [Just like mama Ivie, you too can enjoy uninterrupted power without worrying about buying a solar system. Send us a DM f…](https://instagram.com/p/Df4bvR4AOsP) · 2026-11-18 · 9 likes · 0 comments\n- [Are you a business owner struggling with an unstable power supply, or do you simply want to go off-grid? Green Band by…](https://instagram.com/p/Dfy-SKXP9oO) · 2026-11-16 · 7 likes · 0 comments · 86 views\n- [The only people we’re fanboys of are our clients. They’re our very own Idolos. 🤭 Would you love to be one too? Let’s m…](https://instagram.com/p/DfrWwj-AT5S) · 2026-11-13 · 53 likes · 2 comments · 2,067 views\n- [Omo! Hot fight at the office today 👀 See what content have caused.😭](https://instagram.com/p/DfoknfbBgQC) · 2026-11-12 · 25 likes · 15 comments · 242 views\n- [Imagine a life where you don’t have to worry about electricity? That is the kind of happiness Safebox Energy gives you.…](https://instagram.com/p/Dfg6B11gGle) · 2026-11-09 · 53 likes · 0 comments · 1,523 views\n- [If we could read our colleagues minds. 😂](https://instagram.com/p/DfZLPP3Mmkq) · 2026-11-06 · 27 likes · 2 comments · 544 views\n- [Welcome to November! 🌞 A new month means another opportunity to grow, create, serve your customers and work towards yo…](https://instagram.com/p/DfPS-oZCIRB) · 2026-11-02 · 6 likes · 0 comments\n",
+    "interactParsed": {
+      "title": "Safebox Energy | Energy Solutions (@safeboxenergy) • Instagram photos and videos",
+      "url": "https://www.instagram.com/safeboxenergy/",
+      "bodyText": "Log In\nSign Up\nsafeboxenergy\n410 followers\n31 following\nSafebox Energy | Energy Solutions\nReliable power for homes & businesses\nSolar | Energy-as-a-Service | Repairs\nWe design, install & manage your power... \nmore\nwa.link/li1jgu and 1 more\nGreen Band\nProjects\nFAQs\nPRODUCTS\nTestimonial\nShow more posts from safeboxenergy\nMeta\nAbout\nBlog\nJobs\nHelp\nAPI\nPrivacy\nConsumer Health Privacy\nTerms\nLocations\nPopular\nInstagram Lite\nMeta AI\nMuse\nThreads\nContact Uploading & Non-Users\nMeta Verified\nEnglish\nAfrikaans\nالعربية\nČeština\nDansk\nDeutsch\nΕλληνικά\nEnglish\nEnglish (UK)\nEspañol (España)\nEspañol\nفارسی\nSuomi\nFrançais\nעברית\nBahasa Indonesia\nItaliano\n日本語\n한국어\nBahasa Melayu\nNorsk\nNederlands\nPolski\nPortuguês (Brasil)\nPortuguês (Portugal)\nРусский\nSvenska\nภาษาไทย\nFilipino\nTürkçe\n中文(简体)\n中文(台灣)\nবাংলা\nગુજરાતી\nहिन्दी\nHrvatski\nMagyar\nಕನ್ನಡ\nമലയാളം\nमराठी\nनेपाली\nਪੰਜਾਬੀ\nසිංහල\nSlovenčina\nதமிழ்\nతెలుగు\nاردو\nTiếng Việt\n中文(香港)\nБългарски\nFrançais (Canada)\nRomână\nСрпски\nУкраїнська\n© 2026 Instagram from Meta\nSee photos, videos and more from safeboxenergy\nSign up and never miss a post from safeboxenergy.\nSign up\nLog in",
+      "domData": {
+        "posts": [
+          {
+            "href": "/safeboxenergy/p/Dbp9SRpgnBr/",
+            "imgAlt": "Photo by Safebox Energy | Energy Solutions on August 05, 2026.",
+            "svgs": [
+              "Carousel"
+            ],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": true
+          },
+          {
+            "href": "/safeboxenergy/reel/DfUDzhUMFze/",
+            "imgAlt": "Video by Safebox Energy | Energy Solutions on November 04, 2026. May be an image of generator and text.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/safeboxenergy/reel/Dcs19iei2kr/",
+            "imgAlt": "Video by Safebox Energy | Energy Solutions on August 31, 2026. May be an image of battery and generator.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/safeboxenergy/reel/DgPM3cHBLzp/",
+            "imgAlt": "Video by Safebox Energy | Energy Solutions on November 27, 2026. May be a meme of one or more people and text.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/safeboxenergy/reel/DgHpsVeA4Jm/",
+            "imgAlt": "Video by Safebox Energy | Energy Solutions on November 24, 2026. May be an image of water filter, jug and text.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/safeboxenergy/p/Df4bvR4AOsP/",
+            "imgAlt": "Photo by Safebox Energy | Energy Solutions on November 18, 2026.",
+            "svgs": [
+              "Carousel"
+            ],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": true
+          },
+          {
+            "href": "/safeboxenergy/reel/Dfy-SKXP9oO/",
+            "imgAlt": "Video by Safebox Energy | Energy Solutions on November 16, 2026. May be an image of card, poster and text.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/safeboxenergy/reel/DfrWwj-AT5S/",
+            "imgAlt": "Video by Safebox Energy | Energy Solutions on November 13, 2026. May be an image of text.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/safeboxenergy/reel/DfoknfbBgQC/",
+            "imgAlt": "Video by Safebox Energy | Energy Solutions on November 12, 2026. May be an image of one or more people, people smiling, people standing and text.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/safeboxenergy/reel/Dfg6B11gGle/",
+            "imgAlt": "Video by Safebox Energy | Energy Solutions on November 09, 2026. May be an image of one or more people, beard and text.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/safeboxenergy/reel/DfZLPP3Mmkq/",
+            "imgAlt": "Video by Safebox Energy | Energy Solutions on November 06, 2026. May be a meme of studying, screen, laptop, desk, office and text.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/safeboxenergy/p/DfPS-oZCIRB/",
+            "imgAlt": "Photo by Safebox Energy | Energy Solutions on November 02, 2026. May be an image of text.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          }
+        ],
+        "extLinks": [],
+        "loginWall": false
+      }
+    },
+    "allIgLinksFound": [
+      "https://www.instagram.com/safeboxenergy/"
+    ]
+  },
+  "evidencePaths": [
+    "evidence/phase2/q_safebox_b11.json",
+    "evidence/phase1/hy_sl_ng_renew_2026.md",
+    "evidence/phase4/safebox-energy_home.json",
+    "evidence/phase4/safebox-energy_home.md",
+    "evidence/phase4/safebox-energy_about.json",
+    "evidence/phase4/safebox-energy_about.md",
+    "evidence/phase4/safebox-energy_ig_scrape.json",
+    "evidence/phase4/safebox-energy_ig_scrape.md",
+    "evidence/phase4/safebox-energy_ig_interact.json",
+    "evidence/phase4/safebox-energy_ig_stop.json"
+  ]
+}

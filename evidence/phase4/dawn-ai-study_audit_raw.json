@@ -1,0 +1,205 @@
+{
+  "retrievalDate": "2026-11-27",
+  "slug": "dawn-ai-study",
+  "poolEntry": {
+    "name": "DAWN AI Study",
+    "website": "https://dawnaistudy.com/",
+    "tier": "C",
+    "status": "VERIFIED",
+    "round_type_exact": "Equity-free Grant (Mastercard Foundation EdTech Fellowship Cohort 4)",
+    "amount": "Up to $100K",
+    "announced_date": "2026-08-04",
+    "investors": "CcHUB, Mastercard Foundation",
+    "hq_location": "Nigeria",
+    "funding_confidence": "CONFIRMED_2_SOURCES",
+    "source_urls": [
+      "https://www.startuplist.africa/funding/dawn-ai-study-grant-100k-usd-326a51e",
+      "https://cchub.africa/the-mastercard-foundation-edtech-fellowship-backs-12-early-stage-nigerian-startups-advancing-inclusive-education-through-innovation-and-evidence/"
+    ],
+    "evidence_paths": [
+      "evidence/phase2/dawn_ai_study_665af4b7c4.md",
+      "evidence/phase1/hy_cchub_edtech_12.md",
+      "evidence/phase2/web_b5_edtech.json"
+    ],
+    "batch_number": 12
+  },
+  "resolvedWebsite": "https://dawnaistudy.com/",
+  "searchCandidates": [],
+  "scrapedPages": {
+    "home": {
+      "url": "https://dawnaistudy.com/",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/dawn-ai-study_home.md",
+      "jsonPath": "evidence/phase4/dawn-ai-study_home.json"
+    },
+    "team": {
+      "url": "https://dawnaistudy.com/youth-leadership",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/dawn-ai-study_team.md",
+      "jsonPath": "evidence/phase4/dawn-ai-study_team.json"
+    },
+    "blog": {
+      "url": "https://dawnaistudy.com/resources",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/dawn-ai-study_blog.md",
+      "jsonPath": "evidence/phase4/dawn-ai-study_blog.json"
+    }
+  },
+  "socialLinksFoundOnSite": {
+    "instagram": [
+      "https://www.instagram.com/dawnaistudy/"
+    ],
+    "linkedin": [
+      "https://linkedin.com/company/dawn-ai-study"
+    ],
+    "twitter": [
+      "https://twitter.com/dawnaistudy"
+    ]
+  },
+  "instagramAudit": {
+    "status": "OK",
+    "url": "https://www.instagram.com/dawnaistudy/",
+    "screenshotPath": "screenshots/dawn-ai-study_instagram.png",
+    "mdText": "# DAWN (@dawnaistudy)\n\nEmpowering Minds, Transforming Futures: \nDiscover the Future Of Personalized Learning.\n\n213 followers · 67 following\n\nLinks: https://www.dawnaistudy.com/\n\n## Recent posts\n\n- [Some children in every classroom struggle quietly with reading, focus, sounds or routines. #GetIncluded helps your scho…](https://instagram.com/p/DfmrWnOo-0B) · 2026-11-11 · 20 likes · 1 comments\n- [Our #GetIncluded project has begun! 🚀 More than 500 schools across Lagos State are waiting to be included and today, o…](https://instagram.com/p/DfjV6EriE4F) · 2026-11-10 · 8 likes · 0 comments\n- [I’ve joined the DAWN AI STUDY Inclusive Fellowship — Track A: Digital Parent-Coaches. Partnering with families to under…](https://instagram.com/p/Dfebf1Zu49O) · 2026-11-08 · 11 likes · 0 comments\n- [Every child learns differently, but knowing exactly what support a child needs isn’t always easy. DAWN AI STUDY is Afri…](https://instagram.com/p/DeuUhyoKDJs) · 2026-10-20 · 33 likes · 0 comments · 536 views\n- [Become a Certified NeuroEdTech Specialist | $1,200 Scholarship 🚀 Over 80% of neurodivergent children in Africa living…](https://instagram.com/p/DegfWDeiPqP) · 2026-10-15 · 13 likes · 0 comments\n- [Meet Victor, Founder of DawnAI. Victor introduces DawnAI and gives us a glimpse into the idea and technology behind the…](https://instagram.com/p/DdC5IjvsEtR) · 2026-09-08 · 39 likes · 6 comments · 551 views\n- [From the MarkHack stage to the global stage. Dawn AI Study @dawnaistudy pitched at MarkHack 4.0, emerging as one of the…](https://instagram.com/p/Dc_U5n6OzcX) · 2026-09-07 · 25 likes · 0 comments · 358 views\n- [Something powerful just happened. GenesUp and DAWN AI STUDY have officially partnered, and this is bigger than both of…](https://instagram.com/p/DZk71FlNHhN) · 2026-06-14 · 36 likes · 1 comments\n- [On Saturday, Bright Minds Festival 2025 came alive an inspiring blend of puppetry, therapy, creativity, learning, and i…](https://instagram.com/p/DSDQnjRiklW) · 2025-12-09 · 9 likes · 0 comments\n- [🎉 On Saturday, we hosted the BIGGEST Neuro-Inclusive Children’s Event in Africa! Bright Minds Festival 2025 made histo…](https://instagram.com/p/DSAAIj8iHrN) · 2025-12-08 · 14 likes · 0 comments\n- [🎉 1 DAY TO GO! ✨ Bright Minds Festival 2025 — Christmas Came Early! ✨ Tomorrow, Lagos experiences the most inclusive,…](https://instagram.com/p/DR31IbGCFn7) · 2025-12-05 · 13 likes · 0 comments\n- [🎉 2 DAYS TO GO! Lagos, get ready — the most inclusive children’s festival of the year is almost here! Bright Minds Fes…](https://instagram.com/p/DR1c0v_CGze) · 2025-12-04 · 6 likes · 2 comments\n",
+    "interactParsed": {
+      "title": "DAWN (@dawnaistudy) • Instagram photos and videos",
+      "url": "https://www.instagram.com/dawnaistudy/",
+      "bodyText": "Log In\nSign Up\ndawnaistudy\n213 followers\n67 following\nDAWN\nEmpowering Minds, Transforming Futures:\nDiscover the Future Of Personalized Learning.\nwww.dawnaistudy.com and 1 more\nShow more posts from dawnaistudy\nMeta\nAbout\nBlog\nJobs\nHelp\nAPI\nPrivacy\nConsumer Health Privacy\nTerms\nLocations\nPopular\nInstagram Lite\nMeta AI\nMuse\nThreads\nContact Uploading & Non-Users\nMeta Verified\nEnglish\nAfrikaans\nالعربية\nČeština\nDansk\nDeutsch\nΕλληνικά\nEnglish\nEnglish (UK)\nEspañol (España)\nEspañol\nفارسی\nSuomi\nFrançais\nעברית\nBahasa Indonesia\nItaliano\n日本語\n한국어\nBahasa Melayu\nNorsk\nNederlands\nPolski\nPortuguês (Brasil)\nPortuguês (Portugal)\nРусский\nSvenska\nภาษาไทย\nFilipino\nTürkçe\n中文(简体)\n中文(台灣)\nবাংলা\nગુજરાતી\nहिन्दी\nHrvatski\nMagyar\nಕನ್ನಡ\nമലയാളം\nमराठी\nनेपाली\nਪੰਜਾਬੀ\nසිංහල\nSlovenčina\nதமிழ்\nతెలుగు\nاردو\nTiếng Việt\n中文(香港)\nБългарски\nFrançais (Canada)\nRomână\nСрпски\nУкраїнська\n© 2026 Instagram from Meta\nSee photos, videos and more from dawnaistudy\nSign up and never miss a post from dawnaistudy.\nSign up\nLog in",
+      "domData": {
+        "posts": [
+          {
+            "href": "/dawnaistudy/p/DfmrWnOo-0B/",
+            "imgAlt": "Photo by DAWN on November 11, 2026. May be a doodle of child, magazine, tablet, poster and text.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          },
+          {
+            "href": "/dawnaistudy/p/DfjV6EriE4F/",
+            "imgAlt": "Photo by DAWN on November 09, 2026.",
+            "svgs": [
+              "Carousel"
+            ],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": true
+          },
+          {
+            "href": "/sabinannyofficial/p/Dfebf1Zu49O/",
+            "imgAlt": "Photo by Sabi Nanny | The Caregiver's Caregiver on November 08, 2026. May be a graphic of one or more people, screen, poster, magazine and text.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          },
+          {
+            "href": "/cchubafrica/reel/DeuUhyoKDJs/",
+            "imgAlt": "Video by Co-creation HUB (CcHUB) Limited on October 20, 2026. May be an image of one or more people, beard, newsroom, office and text.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/dawnaistudy/p/DegfWDeiPqP/",
+            "imgAlt": "Photo by DAWN on October 15, 2026.",
+            "svgs": [
+              "Carousel"
+            ],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": true
+          },
+          {
+            "href": "/lasgmist/reel/DdC5IjvsEtR/",
+            "imgAlt": "Video by Min of Innovation, Science and Technology on September 08, 2026. May be an image of poster.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/themarkhack/reel/Dc_U5n6OzcX/",
+            "imgAlt": "Video by MARKHACK | Marketing & Tech Conference on September 07, 2026.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/genesup_com/p/DZk71FlNHhN/",
+            "imgAlt": "Photo by GenesUp on June 14, 2026.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          },
+          {
+            "href": "/handsonfoundation/p/DSDQnjRiklW/",
+            "imgAlt": "Photo by Handson_Foundation on December 09, 2025.",
+            "svgs": [
+              "Carousel"
+            ],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": true
+          },
+          {
+            "href": "/unbox_edd/p/DSAAIj8iHrN/",
+            "imgAlt": "Photo by UNBOXED on December 08, 2025.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          },
+          {
+            "href": "/unbox_edd/p/DR31IbGCFn7/",
+            "imgAlt": "Photo by UNBOXED on December 04, 2025.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          },
+          {
+            "href": "/unbox_edd/p/DR1c0v_CGze/",
+            "imgAlt": "Photo by UNBOXED on December 04, 2025.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          }
+        ],
+        "extLinks": [],
+        "loginWall": false
+      }
+    },
+    "allIgLinksFound": [
+      "https://www.instagram.com/dawnaistudy/"
+    ]
+  },
+  "evidencePaths": [
+    "evidence/phase2/dawn_ai_study_665af4b7c4.md",
+    "evidence/phase1/hy_cchub_edtech_12.md",
+    "evidence/phase2/web_b5_edtech.json",
+    "evidence/phase4/dawn-ai-study_home.json",
+    "evidence/phase4/dawn-ai-study_home.md",
+    "evidence/phase4/dawn-ai-study_team.json",
+    "evidence/phase4/dawn-ai-study_team.md",
+    "evidence/phase4/dawn-ai-study_blog.json",
+    "evidence/phase4/dawn-ai-study_blog.md",
+    "evidence/phase4/dawn-ai-study_ig_scrape.json",
+    "evidence/phase4/dawn-ai-study_ig_scrape.md",
+    "evidence/phase4/dawn-ai-study_ig_interact.json",
+    "evidence/phase4/dawn-ai-study_ig_stop.json"
+  ]
+}

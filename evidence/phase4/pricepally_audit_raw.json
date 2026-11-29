@@ -1,0 +1,56 @@
+{
+  "retrievalDate": "2026-11-27",
+  "slug": "pricepally",
+  "poolEntry": {
+    "name": "PricePally",
+    "website": "https://www.pricepally.com/",
+    "tier": "C",
+    "status": "VERIFIED",
+    "round_type_exact": "Follow-on Equity Investment (round stage unspecified)",
+    "amount": "Not disclosed",
+    "announced_date": "2026-08-19",
+    "investors": "Five35 Ventures (lead)",
+    "hq_location": "Nigeria",
+    "funding_confidence": "CONFIRMED_2_SOURCES",
+    "source_urls": [
+      "https://www.startuplist.africa/funding/pricepally-funding-round-undisclosed-4d74597",
+      "https://launchbaseafrica.com/2026/08/19/five35-ventures"
+    ],
+    "evidence_paths": [
+      "evidence/phase2/pricepally_83d969846f.md",
+      "evidence/phase2/q_pricepally_b11.json",
+      "evidence/phase2/q_pricepally_stage_b11.json",
+      "evidence/phase2/web_b4_misc.json"
+    ],
+    "notes": "Prior $1.3M Seed in Nov 2023; Aug 2026 follow-on equity investment from Five35 Ventures (no Series A closed).",
+    "batch_number": 11
+  },
+  "resolvedWebsite": "https://www.pricepally.com/",
+  "searchCandidates": [],
+  "scrapedPages": {
+    "home": {
+      "url": "https://www.pricepally.com/",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/pricepally_home.md",
+      "jsonPath": "evidence/phase4/pricepally_home.json"
+    }
+  },
+  "socialLinksFoundOnSite": {
+    "instagram": [],
+    "linkedin": [],
+    "twitter": []
+  },
+  "instagramAudit": {
+    "status": "NO_IG_FOUND",
+    "url": "NOT_FOUND"
+  },
+  "evidencePaths": [
+    "evidence/phase2/pricepally_83d969846f.md",
+    "evidence/phase2/q_pricepally_b11.json",
+    "evidence/phase2/q_pricepally_stage_b11.json",
+    "evidence/phase2/web_b4_misc.json",
+    "evidence/phase4/pricepally_home.json",
+    "evidence/phase4/pricepally_home.md"
+  ]
+}

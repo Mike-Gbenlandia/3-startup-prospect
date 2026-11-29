@@ -1,0 +1,30 @@
+{
+  "httpStatus": 200,
+  "success": true,
+  "data": {
+    "markdown": "## Something went wrong\n\nWe're sorry for the inconvenience. Please try refreshing the page.\n\nRefresh Page\n\nAt PricePally Nigeria Limited (PricePally) we use cookies on our website to help us provide the best browsing experience for you and to enable it function properly. By continuing to use our website you are deemed to have agreed to the use of cookies. To learn more, read our [Cookie's Policy](https://www.pricepally.com/cookie-policy) and [Privacy Policy/Notice](https://www.pricepally.com/privacy-policy).\n\nUnderstood",
+    "metadata": {
+      "viewport": "width=device-width, initial-scale=1",
+      "next-size-adjust": "",
+      "language": "en",
+      "title": "PricePally - Online grocery store",
+      "description": "Shop from Nigeria's top-rated online grocery store and enjoy farm-fresh foodstuff delivered to your doorstep. Order from a variety of groceries online at affordable prices and experience seamless delivery service anywhere in Lagos, Abuja, Ibadan, and Port Harcourt.",
+      "favicon": "https://www.pricepally.com/logo.svg",
+      "scrapeId": "01a22694-1303-7211-8803-216223a584a8",
+      "sourceURL": "https://www.pricepally.com/",
+      "url": "https://www.pricepally.com/",
+      "statusCode": 200,
+      "contentType": "text/html; charset=utf-8",
+      "timezone": "America/New_York",
+      "proxyUsed": "basic",
+      "cacheState": "miss",
+      "indexId": "24aec143-22da-41da-8f60-b2d7b6863ecc",
+      "creditsUsed": 1,
+      "concurrencyLimited": false
+    },
+    "links": [
+      "https://www.pricepally.com/cookie-policy",
+      "https://www.pricepally.com/privacy-policy"
+    ]
+  }
+}
