@@ -1,0 +1,189 @@
+{
+  "retrievalDate": "2026-11-27",
+  "slug": "tradevu",
+  "poolEntry": {
+    "name": "Tradevu",
+    "website": "https://www.tradevu.co/",
+    "tier": "C",
+    "status": "VERIFIED",
+    "round_type_exact": "Accelerator / Investment Candidacy (Renew Venture Lab: EmFi Series top 15)",
+    "amount": "Undisclosed (part of $250K venture-building package for 47 finalists; investment consideration)",
+    "announced_date": "2026-07-09",
+    "investors": "Renew Capital",
+    "hq_location": "Nigeria",
+    "funding_confidence": "CONFIRMED_2_SOURCES",
+    "source_urls": [
+      "https://www.renewcapital.com/newsroom/renew-capital-narrows-500-african-companies-to-15-embedded-finance-investment-candidates",
+      "https://thecondia.com/renew-capital-15-shiprazor-oze-regxta/"
+    ],
+    "evidence_paths": [
+      "evidence/phase2/renew_capital_emfi.md",
+      "evidence/phase2/regxta_condia_9b411c5f3a.md",
+      "evidence/phase2/search_tradevu.json"
+    ],
+    "notes": "Founded 2024 by Nkiru Amadi-Emina; selected among top 15 from 500+ applicants for Renew Venture Lab EmFi Series.",
+    "batch_number": 17
+  },
+  "resolvedWebsite": "https://www.tradevu.co/",
+  "searchCandidates": [],
+  "scrapedPages": {
+    "home": {
+      "url": "https://www.tradevu.co/",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/tradevu_home.md",
+      "jsonPath": "evidence/phase4/tradevu_home.json"
+    },
+    "about": {
+      "url": "https://www.tradevu.co/about",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/tradevu_about.md",
+      "jsonPath": "evidence/phase4/tradevu_about.json"
+    }
+  },
+  "socialLinksFoundOnSite": {
+    "instagram": [
+      "https://www.instagram.com/tradevu_co/"
+    ],
+    "linkedin": [
+      "https://www.linkedin.com/company/tradevu-technology/"
+    ],
+    "twitter": [
+      "https://x.com/tradevu_co"
+    ]
+  },
+  "instagramAudit": {
+    "status": "OK",
+    "url": "https://www.instagram.com/tradevu_co/",
+    "screenshotPath": "screenshots/tradevu_instagram.png",
+    "mdText": "# Tradevu (@tradevu_co)\n\nCredit and Finance Infrastructure for Global Trade.\n\n655 followers · 9 following\n\nLinks: https://www.tradevu.co\n\n## Recent posts\n\n- [Paying a supplier this week? Do it with confidence 💜 Send your international supplier payments with Tradevu and keep y…](https://instagram.com/p/DgH1s4piGYI) · 2026-11-24 · 4 likes · 0 comments\n- [At Lagos Transport Fest 2026, the panel ‘Mobility & Trade: Building the Corridors That Connect Nigeria to the World’ wi…](https://instagram.com/p/DgFB3LlNzAh) · 2026-11-23 · 11 likes · 2 comments\n- [Goods ready. Supplier waiting. Bank still “processing.” 😩 With Tradevu Pay, your business pays suppliers abroad fast,…](https://instagram.com/p/DfEkCSKpoHK) · 2026-10-29 · 5 likes · 1 comments · 75 views\n- [You buy. You sell. You import. You export. In the middle of it all, you need a partner that keeps things moving. From s…](https://instagram.com/p/DewI3OXNxZ3) · 2026-10-21 · 5 likes · 2 comments · 274 views\n- [Delivered the goods but still waiting on the invoice to clear? 📦 Tradevu advances you cash against that invoice, so yo…](https://instagram.com/p/DejRjmViJxP) · 2026-10-16 · 3 likes · 0 comments\n- [Your next big order shouldn’t be held up by a cash flow gap. Tradevu helps businesses access financing for eligible tra…](https://instagram.com/p/Debp02kiE4I) · 2026-10-13 · 4 likes · 0 comments\n- [Importing goods from China? Tradevu helps businesses make cross-border payments and access financing for eligible trade…](https://instagram.com/p/DeRm4RMiNLM) · 2026-10-09 · 5 likes · 0 comments\n- [Waiting to get paid? Keep moving anyway. Unlock working capital against eligible invoices with Tradevu and stay ready f…](https://instagram.com/p/DeJhBwjCAMR) · 2026-10-06 · 5 likes · 1 comments\n- [A new month brings new opportunities to move your business forward. From paying suppliers and bringing in inventory to…](https://instagram.com/p/Dd_DKKvCNd8) · 2026-10-02 · 4 likes · 0 comments\n- [Access financing for eligible supplier payments and get the working capital you need to keep your orders, inventory and…](https://instagram.com/p/Dd6Jza-iM-s) · 2026-09-30 · 7 likes · 1 comments\n- [When the opportunity comes, don’t let funding be the reason you have to pass. Access financing for eligible trade trans…](https://instagram.com/p/Dd01SAKCMEd) · 2026-09-28 · 4 likes · 0 comments\n- [Get the funding you need to fulfil eligible purchase orders, pay suppliers and keep your business moving. Ready to take…](https://instagram.com/p/Ddqk-OGCOAm) · 2026-09-24 · 5 likes · 0 comments\n",
+    "interactParsed": {
+      "title": "Tradevu (@tradevu_co) • Instagram photos and videos",
+      "url": "https://www.instagram.com/tradevu_co/",
+      "bodyText": "Log In\nSign Up\ntradevu_co\n655 followers\n9 following\nTradevu\nCredit and Finance Infrastructure for Global Trade.\nwww.tradevu.co and 1 more\nShow more posts from tradevu_co\nMeta\nAbout\nBlog\nJobs\nHelp\nAPI\nPrivacy\nConsumer Health Privacy\nTerms\nLocations\nPopular\nInstagram Lite\nMeta AI\nMuse\nThreads\nContact Uploading & Non-Users\nMeta Verified\nEnglish\nAfrikaans\nالعربية\nČeština\nDansk\nDeutsch\nΕλληνικά\nEnglish\nEnglish (UK)\nEspañol (España)\nEspañol\nفارسی\nSuomi\nFrançais\nעברית\nBahasa Indonesia\nItaliano\n日本語\n한국어\nBahasa Melayu\nNorsk\nNederlands\nPolski\nPortuguês (Brasil)\nPortuguês (Portugal)\nРусский\nSvenska\nภาษาไทย\nFilipino\nTürkçe\n中文(简体)\n中文(台灣)\nবাংলা\nગુજરાતી\nहिन्दी\nHrvatski\nMagyar\nಕನ್ನಡ\nമലയാളം\nमराठी\nनेपाली\nਪੰਜਾਬੀ\nසිංහල\nSlovenčina\nதமிழ்\nతెలుగు\nاردو\nTiếng Việt\n中文(香港)\nБългарски\nFrançais (Canada)\nRomână\nСрпски\nУкраїнська\n© 2026 Instagram from Meta\nSee photos, videos and more from tradevu_co\nSign up and never miss a post from tradevu_co.\nSign up\nLog in",
+      "domData": {
+        "posts": [
+          {
+            "href": "/tradevu_co/p/DgH1s4piGYI/",
+            "imgAlt": "Photo by Tradevu on November 24, 2026. May be a graphic of phone, poster, card and text.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          },
+          {
+            "href": "/lagtranspofest/p/DgFB3LlNzAh/",
+            "imgAlt": "Photo by Lagos Transport Fest on November 23, 2026. May be a graphic of one or more people, magazine, poster and text.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          },
+          {
+            "href": "/tradevu_co/reel/DfEkCSKpoHK/",
+            "imgAlt": "Video by Tradevu on October 29, 2026. May be an image of money, poster, card and text.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/tradevu_co/reel/DewI3OXNxZ3/",
+            "imgAlt": "Video by Tradevu on October 21, 2026. May be a graphic of standing, car, magazine, office and text.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/tradevu_co/p/DejRjmViJxP/",
+            "imgAlt": "Photo by Tradevu on October 16, 2026. May be a graphic of screen, card, poster and text.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          },
+          {
+            "href": "/tradevu_co/p/Debp02kiE4I/",
+            "imgAlt": "Photo by Tradevu on October 13, 2026. May be an image of poster and text.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          },
+          {
+            "href": "/tradevu_co/p/DeRm4RMiNLM/",
+            "imgAlt": "Photo by Tradevu on October 09, 2026. May be a graphic of poster, magazine and text.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          },
+          {
+            "href": "/tradevu_co/p/DeJhBwjCAMR/",
+            "imgAlt": "Photo by Tradevu on October 06, 2026. May be a graphic of money, card, poster, magazine and text.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          },
+          {
+            "href": "/tradevu_co/p/Dd_DKKvCNd8/",
+            "imgAlt": "Photo by Tradevu on October 02, 2026. May be an image of poster, magazine and text.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          },
+          {
+            "href": "/tradevu_co/p/Dd6Jza-iM-s/",
+            "imgAlt": "Photo by Tradevu on September 30, 2026. May be a graphic of magazine, poster and text.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          },
+          {
+            "href": "/tradevu_co/p/Dd01SAKCMEd/",
+            "imgAlt": "Photo by Tradevu on September 28, 2026. May be a graphic of money, poster, screen, card and text.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          },
+          {
+            "href": "/tradevu_co/p/Ddqk-OGCOAm/",
+            "imgAlt": "Photo by Tradevu on September 24, 2026. May be a graphic of box, card, magazine, poster and text.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          }
+        ],
+        "extLinks": [],
+        "loginWall": false
+      }
+    },
+    "allIgLinksFound": [
+      "https://www.instagram.com/tradevu_co/"
+    ]
+  },
+  "evidencePaths": [
+    "evidence/phase2/renew_capital_emfi.md",
+    "evidence/phase2/regxta_condia_9b411c5f3a.md",
+    "evidence/phase2/search_tradevu.json",
+    "evidence/phase4/tradevu_home.json",
+    "evidence/phase4/tradevu_home.md",
+    "evidence/phase4/tradevu_about.json",
+    "evidence/phase4/tradevu_about.md",
+    "evidence/phase4/tradevu_ig_scrape.json",
+    "evidence/phase4/tradevu_ig_scrape.md",
+    "evidence/phase4/tradevu_ig_interact.json",
+    "evidence/phase4/tradevu_ig_stop.json"
+  ]
+}

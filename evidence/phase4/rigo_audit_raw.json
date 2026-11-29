@@ -1,0 +1,209 @@
+{
+  "retrievalDate": "2026-11-27",
+  "slug": "rigo",
+  "poolEntry": {
+    "name": "Rigo",
+    "website": "https://www.rigohq.com/",
+    "tier": "C",
+    "status": "VERIFIED",
+    "round_type_exact": "Accelerator / Investment Candidacy (Renew Venture Lab: EmFi Series top 15)",
+    "amount": "Undisclosed (part of $250K venture-building package for 47 finalists; investment consideration)",
+    "announced_date": "2026-07-09",
+    "investors": "Renew Capital",
+    "hq_location": "Lagos, Nigeria",
+    "funding_confidence": "CONFIRMED_2_SOURCES",
+    "source_urls": [
+      "https://www.renewcapital.com/newsroom/renew-capital-narrows-500-african-companies-to-15-embedded-finance-investment-candidates",
+      "https://thecondia.com/renew-capital-15-shiprazor-oze-regxta/"
+    ],
+    "evidence_paths": [
+      "evidence/phase2/renew_capital_emfi.md",
+      "evidence/phase2/regxta_condia_9b411c5f3a.md",
+      "evidence/phase2/search_rigo.json"
+    ],
+    "notes": "Rigo Incorporated (formerly NucleusIS Africa); founder Olukayode Odeyinde; selected among top 15 for Renew Venture Lab EmFi Series.",
+    "batch_number": 17
+  },
+  "resolvedWebsite": "https://www.rigohq.com/",
+  "searchCandidates": [],
+  "scrapedPages": {
+    "home": {
+      "url": "https://www.rigohq.com/",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/rigo_home.md",
+      "jsonPath": "evidence/phase4/rigo_home.json"
+    },
+    "about": {
+      "url": "https://www.rigohq.com/about-us",
+      "status": 404,
+      "ok": true,
+      "mdPath": "evidence/phase4/rigo_about.md",
+      "jsonPath": "evidence/phase4/rigo_about.json"
+    }
+  },
+  "socialLinksFoundOnSite": {
+    "instagram": [
+      "https://www.instagram.com/therigohq/"
+    ],
+    "linkedin": [
+      "https://www.linkedin.com/company/rigoinc/"
+    ],
+    "twitter": [
+      "https://x.com/therigohq"
+    ]
+  },
+  "instagramAudit": {
+    "status": "OK",
+    "url": "https://www.instagram.com/therigohq/",
+    "screenshotPath": "screenshots/rigo_instagram.png",
+    "mdText": "# Rigo (@therigohq)\n\nHelping African healthcare providers grow with access to financing and technology\n\n5,778 followers · 205 following\n\nLinks: https://www.rigohq.com\n\n## Recent posts\n\n- [If you’re a new pharmacy owner, don’t miss this!📣 Starting a pharmacy is one thing. Building a business that can grow…](https://instagram.com/p/DdYnqg-q0OZ) · 2026-09-17 · 35 likes · 0 comments · 2,288 views\n- [Are you still wondering whether a Rigo account is a good idea for your healthcare business? Let’s solve that problem fo…](https://instagram.com/p/DZxi_ZgsVSq) · 2026-06-19 · 34 likes · 2 comments\n- [Growing a healthcare business takes more than getting people through the door. It also takes paying attention to the li…](https://instagram.com/p/DgNUKaSiMHO) · 2026-11-26 · 2 likes · 0 comments\n- [You can have a great pharmacy business plan, but without the right standards, ethical practices, and regulatory complia…](https://instagram.com/p/DgFwXtWCFo9) · 2026-11-23 · 10 likes · 0 comments\n- [The way people access medicines is changing, and technology is playing a bigger role in shaping the future of pharmacy.…](https://instagram.com/p/DgFAq52FYzf) · 2026-11-23 · 15 likes · 0 comments\n- [The IMD celebration doesn’t have to end in a day, right?😁 A little extra appreciation for the men of Rigo, the ones sh…](https://instagram.com/p/Df-BrUFDMCO) · 2026-11-20 · 23 likes · 2 comments\n- [This Fraud Awareness Week, we’re highlighting 12 common fraudulent scams that people still fall for and how to avoid th…](https://instagram.com/p/Df9z85_jIQg) · 2026-11-20 · 23 likes · 0 comments\n- [The future is everyone, and building it takes all of us!🤝 This International Men’s Day, we celebrate the men who keep…](https://instagram.com/p/Df6i_-Fhup9) · 2026-11-19 · 19 likes · 1 comments · 365 views\n- [A glimpse of Rigo at the Guild of Optometric Directors of Nigeria (GOODON) 2026 conference. From introducing Rigo Finan…](https://instagram.com/p/Df48ek3DFUn) · 2026-11-18 · 20 likes · 0 comments\n- [If your HMO is growing but your processes still depend majorly on manual work, multiple platforms and month-end reporti…](https://instagram.com/p/Df4tCp_DKmV) · 2026-11-18 · 6 likes · 0 comments\n- [We’ll be LIVE at the GOODON Annual Conference next week, and we’re looking forward to meeting optometrists, business le…](https://instagram.com/p/Dfr7ZwIs4vZ) · 2026-11-13 · 14 likes · 0 comments\n- [Healthcare connects us all! Behind every individual’s healthcare experience is a healthcare business owner working to p…](https://instagram.com/p/DfrGAAOCxLY) · 2026-11-13 · 6 likes · 0 comments · 98 views\n",
+    "interactParsed": {
+      "title": "Rigo (@therigohq) • Instagram photos and videos",
+      "url": "https://www.instagram.com/therigohq/",
+      "bodyText": "Log In\nSign Up\ntherigohq\n5,778 followers\n205 following\nRigo\ntherigohq\nHelping African healthcare providers grow with access to financing and technology\nwww.rigohq.com and 4 more\nShow more posts from therigohq\nMeta\nAbout\nBlog\nJobs\nHelp\nAPI\nPrivacy\nConsumer Health Privacy\nTerms\nLocations\nPopular\nInstagram Lite\nMeta AI\nMuse\nThreads\nContact Uploading & Non-Users\nMeta Verified\nEnglish\nAfrikaans\nالعربية\nČeština\nDansk\nDeutsch\nΕλληνικά\nEnglish\nEnglish (UK)\nEspañol (España)\nEspañol\nفارسی\nSuomi\nFrançais\nעברית\nBahasa Indonesia\nItaliano\n日本語\n한국어\nBahasa Melayu\nNorsk\nNederlands\nPolski\nPortuguês (Brasil)\nPortuguês (Portugal)\nРусский\nSvenska\nภาษาไทย\nFilipino\nTürkçe\n中文(简体)\n中文(台灣)\nবাংলা\nગુજરાતી\nहिन्दी\nHrvatski\nMagyar\nಕನ್ನಡ\nമലയാളം\nमराठी\nनेपाली\nਪੰਜਾਬੀ\nසිංහල\nSlovenčina\nதமிழ்\nతెలుగు\nاردو\nTiếng Việt\n中文(香港)\nБългарски\nFrançais (Canada)\nRomână\nСрпски\nУкраїнська\n© 2026 Instagram from Meta\nSee photos, videos and more from therigohq\nSign up and never miss a post from therigohq.\nSign up\nLog in",
+      "domData": {
+        "posts": [
+          {
+            "href": "/therigohq/reel/DdYnqg-q0OZ/",
+            "imgAlt": "Video by Rigo on September 17, 2026. May be an image of one or more people and hospital.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/therigohq/reel/DZxi_ZgsVSq/",
+            "imgAlt": "Video by Rigo on June 19, 2026.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/therigohq/p/DgNUKaSiMHO/",
+            "imgAlt": "Photo by Rigo on November 26, 2026.",
+            "svgs": [
+              "Carousel"
+            ],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": true
+          },
+          {
+            "href": "/therigohq/p/DgFwXtWCFo9/",
+            "imgAlt": "Photo by Rigo on November 23, 2026.",
+            "svgs": [
+              "Carousel"
+            ],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": true
+          },
+          {
+            "href": "/therigohq/p/DgFAq52FYzf/",
+            "imgAlt": "Photo by Rigo on November 23, 2026. May be an image of text.",
+            "svgs": [
+              "Carousel"
+            ],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": true
+          },
+          {
+            "href": "/therigohq/p/Df-BrUFDMCO/",
+            "imgAlt": "Photo by Rigo on November 20, 2026.",
+            "svgs": [
+              "Carousel"
+            ],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": true
+          },
+          {
+            "href": "/therigohq/p/Df9z85_jIQg/",
+            "imgAlt": "Photo by Rigo on November 20, 2026.",
+            "svgs": [
+              "Carousel"
+            ],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": true
+          },
+          {
+            "href": "/therigohq/reel/Df6i_-Fhup9/",
+            "imgAlt": "Video by Rigo on November 18, 2026. May be a graphic of screen, poster and text.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/therigohq/p/Df48ek3DFUn/",
+            "imgAlt": "Photo by Rigo on November 18, 2026. May be an image of text.",
+            "svgs": [
+              "Carousel"
+            ],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": true
+          },
+          {
+            "href": "/therigohq/p/Df4tCp_DKmV/",
+            "imgAlt": "Photo by Rigo on November 18, 2026.",
+            "svgs": [
+              "Carousel"
+            ],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": true
+          },
+          {
+            "href": "/therigohq/p/Dfr7ZwIs4vZ/",
+            "imgAlt": "Photo by Rigo on November 13, 2026. May be an image of poster, magazine and text.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          },
+          {
+            "href": "/therigohq/reel/DfrGAAOCxLY/",
+            "imgAlt": "Video by Rigo on November 12, 2026. May be an image of card and text.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          }
+        ],
+        "extLinks": [
+          "https://www.threads.com/@therigohq?xmt=AQG08boPRjAxAxEg-FuM5J5t1DDOqVpCbP2bob8q5q0MIcI"
+        ],
+        "loginWall": false
+      }
+    },
+    "allIgLinksFound": [
+      "https://www.instagram.com/therigohq/"
+    ]
+  },
+  "evidencePaths": [
+    "evidence/phase2/renew_capital_emfi.md",
+    "evidence/phase2/regxta_condia_9b411c5f3a.md",
+    "evidence/phase2/search_rigo.json",
+    "evidence/phase4/rigo_home.json",
+    "evidence/phase4/rigo_home.md",
+    "evidence/phase4/rigo_about.json",
+    "evidence/phase4/rigo_about.md",
+    "evidence/phase4/rigo_ig_scrape.json",
+    "evidence/phase4/rigo_ig_scrape.md",
+    "evidence/phase4/rigo_ig_interact.json",
+    "evidence/phase4/rigo_ig_stop.json"
+  ]
+}

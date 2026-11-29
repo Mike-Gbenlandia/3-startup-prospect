@@ -1,0 +1,60 @@
+{
+  "retrievalDate": "2026-11-27",
+  "slug": "african-intelligence-cloud",
+  "poolEntry": {
+    "name": "African Intelligence Cloud",
+    "website": "https://aic.hyrin.org/",
+    "tier": "D",
+    "status": "VERIFIED",
+    "round_type_exact": "Commercial Revenue (Tier D)",
+    "amount": "NOT_FOUND",
+    "announced_date": "2026-11-01",
+    "investors": "Bootstrapped (Luqman Afolabi)",
+    "hq_location": "Lagos, Nigeria",
+    "funding_confidence": "TIER_D_REVENUE",
+    "source_urls": [
+      "https://www.f6s.com/company/african-intelligence-cloud"
+    ],
+    "evidence_paths": [
+      "evidence/phase2/f6s_161_african_intelligence_cloud.md"
+    ],
+    "notes": "Founded 2026 in Lagos; F6S profile explicitly states \"$1,200 MRR\" via API & web dashboard.",
+    "batch_number": 18
+  },
+  "resolvedWebsite": "https://aic.hyrin.org/",
+  "searchCandidates": [],
+  "scrapedPages": {
+    "home": {
+      "url": "https://aic.hyrin.org/",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/african-intelligence-cloud_home.md",
+      "jsonPath": "evidence/phase4/african-intelligence-cloud_home.json"
+    },
+    "about": {
+      "url": "https://aic.hyrin.org/about",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/african-intelligence-cloud_about.md",
+      "jsonPath": "evidence/phase4/african-intelligence-cloud_about.json"
+    }
+  },
+  "socialLinksFoundOnSite": {
+    "instagram": [],
+    "linkedin": [
+      "https://www.linkedin.com/company/144600077/?utm_source=aic_website&utm_medium=referral&utm_campaign=linkedin_follow"
+    ],
+    "twitter": []
+  },
+  "instagramAudit": {
+    "status": "NO_IG_FOUND",
+    "url": "NOT_FOUND"
+  },
+  "evidencePaths": [
+    "evidence/phase2/f6s_161_african_intelligence_cloud.md",
+    "evidence/phase4/african-intelligence-cloud_home.json",
+    "evidence/phase4/african-intelligence-cloud_home.md",
+    "evidence/phase4/african-intelligence-cloud_about.json",
+    "evidence/phase4/african-intelligence-cloud_about.md"
+  ]
+}

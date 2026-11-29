@@ -1,0 +1,53 @@
+{
+  "retrievalDate": "2026-11-27",
+  "slug": "data-entry-academy",
+  "poolEntry": {
+    "name": "Data Entry Academy",
+    "website": "https://accountinghub.ng/dataentryacademy/",
+    "tier": "C",
+    "status": "VERIFIED",
+    "round_type_exact": "Grant (1st Place UNDP Get Ready 4 timbuktoo EdTech)",
+    "amount": "$10K",
+    "announced_date": "2026-07-01",
+    "investors": "UNDP timbuktoo",
+    "hq_location": "Nigeria",
+    "funding_confidence": "CONFIRMED_2_SOURCES",
+    "source_urls": [
+      "https://www.startuplist.africa/funding/data-entry-academy-grant-10k-usd-ba0ba12",
+      "https://cchub.africa/nigerias-data-entry-academy-wins-first-place-at-undps-timbuktoo-edtech-competition"
+    ],
+    "evidence_paths": [
+      "evidence/phase2/data_entry_academy_98e49c8607.md",
+      "evidence/phase2/data_entry_cchub_8b18c7e9d9.md",
+      "evidence/phase2/web_b8_last.json"
+    ],
+    "batch_number": 14
+  },
+  "resolvedWebsite": "https://accountinghub.ng/dataentryacademy/",
+  "searchCandidates": [],
+  "scrapedPages": {
+    "home": {
+      "url": "https://accountinghub.ng/dataentryacademy/",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/data-entry-academy_home.md",
+      "jsonPath": "evidence/phase4/data-entry-academy_home.json"
+    }
+  },
+  "socialLinksFoundOnSite": {
+    "instagram": [],
+    "linkedin": [],
+    "twitter": []
+  },
+  "instagramAudit": {
+    "status": "NO_IG_FOUND",
+    "url": "NOT_FOUND"
+  },
+  "evidencePaths": [
+    "evidence/phase2/data_entry_academy_98e49c8607.md",
+    "evidence/phase2/data_entry_cchub_8b18c7e9d9.md",
+    "evidence/phase2/web_b8_last.json",
+    "evidence/phase4/data-entry-academy_home.json",
+    "evidence/phase4/data-entry-academy_home.md"
+  ]
+}

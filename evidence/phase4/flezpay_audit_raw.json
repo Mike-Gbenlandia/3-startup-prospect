@@ -1,0 +1,215 @@
+{
+  "retrievalDate": "2026-11-27",
+  "slug": "flezpay",
+  "poolEntry": {
+    "name": "FLEZPAY",
+    "website": "https://flezpay.com/",
+    "tier": "D",
+    "status": "VERIFIED",
+    "round_type_exact": "Commercial Revenue (Tier D; prior TEF & Mar 2026 Circle Grant)",
+    "amount": "NOT_FOUND",
+    "announced_date": "2026-07-13",
+    "investors": "The Tony Elumelu Foundation (TEF), Circle Developer Grant (Mar 2026 cohort)",
+    "hq_location": "Lagos, Nigeria",
+    "funding_confidence": "TIER_D_REVENUE",
+    "source_urls": [
+      "https://www.arc.io/blog/arc-as-a-catalyst-for-circle-grant-recipients-in-africa-and-the-global-south",
+      "https://www.f6s.com/company/flezpay"
+    ],
+    "evidence_paths": [
+      "evidence/phase2/flezpay_arc.md",
+      "evidence/phase2/f6s_169_flezpay.md"
+    ],
+    "notes": "Arc spotlight (2026-07-13) reports 1,613 retail stores onboarded and $31K+ MRR.",
+    "batch_number": 18
+  },
+  "resolvedWebsite": "https://flezpay.com/",
+  "searchCandidates": [],
+  "scrapedPages": {
+    "home": {
+      "url": "https://flezpay.com/",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/flezpay_home.md",
+      "jsonPath": "evidence/phase4/flezpay_home.json"
+    },
+    "about": {
+      "url": "https://flezpay.com/public/about-us",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/flezpay_about.md",
+      "jsonPath": "evidence/phase4/flezpay_about.json"
+    },
+    "blog": {
+      "url": "https://flezpay.com/blog",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/flezpay_blog.md",
+      "jsonPath": "evidence/phase4/flezpay_blog.json"
+    },
+    "careers": {
+      "url": "https://flezpay.com/public/careers",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/flezpay_careers.md",
+      "jsonPath": "evidence/phase4/flezpay_careers.json"
+    }
+  },
+  "socialLinksFoundOnSite": {
+    "instagram": [
+      "https://www.instagram.com/flezpay/"
+    ],
+    "linkedin": [
+      "https://www.linkedin.com/company/flez-pay"
+    ],
+    "twitter": [
+      "https://x.com/flezpay"
+    ]
+  },
+  "instagramAudit": {
+    "status": "OK",
+    "url": "https://www.instagram.com/flezpay/",
+    "screenshotPath": "screenshots/flezpay_instagram.png",
+    "mdText": "# FlezPay (@flezpay)\n\nFlezpay is transforming retail businesses in Africa by optimizing operations with AI and Automation\n\n1,755 followers · 47 following\n\nLinks: https://www.linktr.ee/FlezPay\n\n## Recent posts\n\n- [Online vendors, don’t let your business depend entirely on Instagram or TikTok. Yes, social media is great to showcase…](https://instagram.com/p/Db1LudvEkdp) · 2026-08-09 · 11 likes · 0 comments · 102 views\n- [Online vendors, don’t let your business depend entirely on Instagram or TikTok. Yes, social media is great to showcase…](https://instagram.com/p/Db1LssEjGv6) · 2026-08-09 · 13 likes · 0 comments\n- [Online vendors, this one is for YOU! 🛒 If you sell clothes, skincare, perfumes, food, shoes, gadgets, accessories or a…](https://instagram.com/p/Db1LejJCj7z) · 2026-08-09 · 13 likes · 1 comments · 281 views\n- [By introducing our AI campaign engine, with just two clicks, FlezPay can draft a marketing campaign for your business a…](https://instagram.com/p/Dbbw02GN_w9) · 2026-07-30 · 14 likes · 0 comments · 266 views\n- [If you run a supermarket, mini-mart, wholesale store, or even a boutique listen up If you are tired of guessing how to…](https://instagram.com/p/DQl6SzsjT9o) · 2025-11-03 · 9 likes · 1 comments · 156 views\n- [Run your retail business like a pro. Flezpay has everything you need to run your business, make more profit, scale fast…](https://instagram.com/p/DOVaI-lDasQ) · 2025-09-08 · 40 likes · 6 comments · 184 views\n- [If you run a supermarket, mini-mart, wholesale store, or even a boutique listen up If you are tired of guessing how to…](https://instagram.com/p/DOIxZwXDUCV) · 2025-09-03 · 76 likes · 10 comments\n- [Sell in-store with total control, even when you’re not there - FlezPay automates pricing, payments, inventory, and payr…](https://instagram.com/p/DNkZb2rty7A) · 2025-08-20 · 34 likes · 3 comments\n- [Every slide tells a story every business owner already knows. This is a new week, don’t stress out, run your business w…](https://instagram.com/p/DNfXSTVtE9O) · 2025-08-18 · 40 likes · 4 comments\n- [We just love our customers too much that all 😁 Visit www.flezpay.com to book a demo and find out how you can scale you…](https://instagram.com/p/DNXp3Q7tryo) · 2025-08-15 · 15 likes · 8 comments · 155 views\n- [Even when you step away, your business stays sharp. FlezPay keeps you in control. Visit www.flezpay.com to book a demo…](https://instagram.com/p/DNSfZcFtGkE) · 2025-08-13 · 9 likes · 0 comments\n- [Take full control of your retail business - inventory, payments, pricing, and staff collections - all from your phone w…](https://instagram.com/p/DNNPnJZt0Ph) · 2025-08-11 · 9 likes · 8 comments\n",
+    "interactParsed": {
+      "title": "FlezPay (@flezpay) • Instagram photos and videos",
+      "url": "https://www.instagram.com/flezpay/",
+      "bodyText": "Log In\nSign Up\nflezpay\n1,755 followers\n47 following\nFlezPay\nFlezpay is transforming retail businesses in Africa by optimizing operations with AI and Automation\nlinktr.ee/FlezPay and 2 more\nSupport\nLearnings\nOur product\nFAQs\nReviews\nShow more posts from flezpay\nMeta\nAbout\nBlog\nJobs\nHelp\nAPI\nPrivacy\nConsumer Health Privacy\nTerms\nLocations\nPopular\nInstagram Lite\nMeta AI\nMuse\nThreads\nContact Uploading & Non-Users\nMeta Verified\nEnglish\nAfrikaans\nالعربية\nČeština\nDansk\nDeutsch\nΕλληνικά\nEnglish\nEnglish (UK)\nEspañol (España)\nEspañol\nفارسی\nSuomi\nFrançais\nעברית\nBahasa Indonesia\nItaliano\n日本語\n한국어\nBahasa Melayu\nNorsk\nNederlands\nPolski\nPortuguês (Brasil)\nPortuguês (Portugal)\nРусский\nSvenska\nภาษาไทย\nFilipino\nTürkçe\n中文(简体)\n中文(台灣)\nবাংলা\nગુજરાતી\nहिन्दी\nHrvatski\nMagyar\nಕನ್ನಡ\nമലയാളം\nमराठी\nनेपाली\nਪੰਜਾਬੀ\nසිංහල\nSlovenčina\nதமிழ்\nతెలుగు\nاردو\nTiếng Việt\n中文(香港)\nБългарски\nFrançais (Canada)\nRomână\nСрпски\nУкраїнська\n© 2026 Instagram from Meta\nSee photos, videos and more from flezpay\nSign up and never miss a post from flezpay.\nSign up\nLog in",
+      "domData": {
+        "posts": [
+          {
+            "href": "/flezpay/reel/Db1LudvEkdp/",
+            "imgAlt": "Video by FlezPay on August 09, 2026.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/flezpay/p/Db1LssEjGv6/",
+            "imgAlt": "Photo by FlezPay on August 09, 2026.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          },
+          {
+            "href": "/flezpay/reel/Db1LejJCj7z/",
+            "imgAlt": "Video by FlezPay on August 09, 2026.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/flezpay/reel/Dbbw02GN_w9/",
+            "imgAlt": "Video by FlezPay on July 30, 2026.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/flezpay/reel/DQl6SzsjT9o/",
+            "imgAlt": "Video by FlezPay on November 03, 2025.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/flezpay/reel/DOVaI-lDasQ/",
+            "imgAlt": "Video by FlezPay on September 08, 2025.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/flezpay/p/DOIxZwXDUCV/",
+            "imgAlt": "Photo by FlezPay on September 03, 2025.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          },
+          {
+            "href": "/flezpay/p/DNkZb2rty7A/",
+            "imgAlt": "Photo by FlezPay on August 20, 2025.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          },
+          {
+            "href": "/flezpay/p/DNfXSTVtE9O/",
+            "imgAlt": "Photo by FlezPay on August 18, 2025.",
+            "svgs": [
+              "Carousel"
+            ],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": true
+          },
+          {
+            "href": "/flezpay/reel/DNXp3Q7tryo/",
+            "imgAlt": "Video by FlezPay on August 15, 2025.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/flezpay/p/DNSfZcFtGkE/",
+            "imgAlt": "Photo by FlezPay on August 13, 2025.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          },
+          {
+            "href": "/flezpay/p/DNNPnJZt0Ph/",
+            "imgAlt": "Photo by FlezPay on August 11, 2025.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          }
+        ],
+        "extLinks": [],
+        "loginWall": false
+      }
+    },
+    "allIgLinksFound": [
+      "https://www.instagram.com/flezpay/"
+    ]
+  },
+  "evidencePaths": [
+    "evidence/phase2/flezpay_arc.md",
+    "evidence/phase2/f6s_169_flezpay.md",
+    "evidence/phase4/flezpay_home.json",
+    "evidence/phase4/flezpay_home.md",
+    "evidence/phase4/flezpay_about.json",
+    "evidence/phase4/flezpay_about.md",
+    "evidence/phase4/flezpay_blog.json",
+    "evidence/phase4/flezpay_blog.md",
+    "evidence/phase4/flezpay_careers.json",
+    "evidence/phase4/flezpay_careers.md",
+    "evidence/phase4/flezpay_ig_scrape.json",
+    "evidence/phase4/flezpay_ig_scrape.md",
+    "evidence/phase4/flezpay_ig_interact.json",
+    "evidence/phase4/flezpay_ig_stop.json"
+  ]
+}
