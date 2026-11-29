@@ -1,0 +1,39 @@
+{
+  "httpStatus": 200,
+  "success": true,
+  "data": {
+    "web": [
+      {
+        "url": "https://blog.talk2luke.com/tag/neural-forge-ai/",
+        "title": "Neural Forge AI | T2L BLOG",
+        "description": "Home/Neural Forge AI. Neural Forge AI. Digital skills Illustration of a young Nigerian innovator holding a ₦30 million cheque for Neural Forge,. Luke Iheme2 ...",
+        "position": 1
+      },
+      {
+        "url": "https://www.gamedeveloper.com/game-platforms/neural-forge-mmo-developer-closes-doors",
+        "title": "Neural Forge MMO Developer Closes Doors",
+        "description": "A notice on the company's website indicates that developer Neural Forge have gone on an 'indefinite hiatus' after working for over a year without funding.",
+        "position": 2
+      },
+      {
+        "url": "https://ng.linkedin.com/in/kelvin-nnadi-14a3622a5",
+        "title": "KELVIN NNADI - AI ENGINEER |SYSTEM ENGINEER",
+        "description": "KELVIN NNADI. AI ENGINEER |SYSTEM ENGINEER| MLOPS ENGINEER |SYSTEMS ARCHITECT | AI AND ROBOTICS IN HEALTHCARE | FOUNDER OF NEURAL FORGE. DeepLearning.",
+        "position": 3
+      },
+      {
+        "url": "https://www.instagram.com/p/DfhaqcptH9h/",
+        "title": "Innovation meets excellence! A FUTA student takes home the grand prize at ...",
+        "description": "Nnadi secured the grand prize with his innovation, Neural Forge, after impressing the judges with his presentation and project, which reportedly ...",
+        "position": 4
+      },
+      {
+        "url": "https://www.facebook.com/wemabankplc/videos/2353068015507530/",
+        "title": "Wema Bank Plc on Reels",
+        "position": 5
+      }
+    ]
+  },
+  "id": "01a22790-5324-713d-a6d9-b06de9810638",
+  "creditsUsed": 2
+}

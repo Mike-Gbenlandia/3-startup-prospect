@@ -1,0 +1,39 @@
+{
+  "httpStatus": 200,
+  "success": true,
+  "data": {
+    "web": [
+      {
+        "url": "https://ng.linkedin.com/in/richardvhorde",
+        "title": "Richard Enegbuma - Mechatronics Engineer in view | CTO & Co-Founder ...",
+        "description": "Mechatronics student and Vhorde Technologies CTO building high-impact robotics, assistive tech, and power hardware in Nigeria.",
+        "position": 1
+      },
+      {
+        "url": "https://www.facebook.com/ruthceoegware/posts/-starting-august-with-another-successful-approved-company-registrationcongratula/1078383621399386/",
+        "title": "Vhorde Technologies Limited registered with Corporate Affairs ...",
+        "description": "Vhorde Technologies Limited registered with Corporate Affairs Commission in Nigeria ... You can check for name availability on the CAC website.",
+        "position": 2
+      },
+      {
+        "url": "https://prezi.com/p/587aud4qi5fi/vhorde-technologies-iris-presentation/",
+        "title": "Vhorde Technologies: IRIS Presentation",
+        "description": "# Vhorde Technologies: IRIS Presentation\n## Transcript\n[www.vhorde.com](http://www.vhorde.com)",
+        "position": 3
+      },
+      {
+        "url": "https://www.instagram.com/reel/DfwuDymRaP_/",
+        "title": "Meet Uti Henry of Vhorde, the Nigerian innovator behind IRIS ...",
+        "description": "Meet Uti Henry of Vhorde, the Nigerian innovator behind IRIS, an AI-enabled smart glasses solution designed to help visually impaired people navigate their ...",
+        "position": 4
+      },
+      {
+        "url": "https://www.facebook.com/EcobankNGR/posts/selling-a-product-even-without-it-existing-yetecobank-innovatex-2026-winner-team/1607089768128958/",
+        "title": "“Selling a product, even without it existing yet” Ecobank InnovateX ...",
+        "position": 5
+      }
+    ]
+  },
+  "id": "01a22792-8dfc-728b-9427-0c9174df6be6",
+  "creditsUsed": 2
+}

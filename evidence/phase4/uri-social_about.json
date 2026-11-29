@@ -1,0 +1,42 @@
+{
+  "httpStatus": 200,
+  "success": true,
+  "data": {
+    "markdown": "[![URI Social](https://urisocial.com/images/urilogo-nobg.png)\\\\\nsocial](https://urisocial.com/)\n\n[How It Works](https://urisocial.com/how-she-works/) [Pricing](https://urisocial.com/pricing/) [About](https://urisocial.com/about/) [Contact](https://urisocial.com/contact/) [Developers](https://urisocial.com/api-docs/) [Sign In](https://urisocial.com/login/) [Get Started Free](https://urisocial.com/login/?tab=signup)\n\n# We Built Jane Because We Needed Her\n\nUruzi Insights started as a social media agency. We know the pain. We built the solution.\n\nWe're Uruzi Insights — a creative agency based in Lagos, Nigeria. For years, we managed social media for dozens of clients. We wrote the captions. We designed the graphics. We scheduled the posts. We tracked the analytics. We did the reporting.\n\nAnd we noticed something: **80% of what we did was repeatable.** The same workflow, every day, for every client. The creative part was 20%. The operational grind was 80%.\n\nSo we asked: what if we could automate the 80% and give every business — not just the ones who could afford an agency — access to consistent, on-brand social media management?\n\nThat's how Jane was born.\n\nJane isn't a chatbot. She isn't a template generator. She's the distillation of everything we learned running a social media agency — packaged into an AI teammate that works 24/7 for a fraction of the cost.\n\nWe built Jane for the African market first because that's home. We understand the WhatsApp-first workflow. We know that Naira pricing isn't a \"nice to have\" — it's a dealbreaker. And we believe African businesses deserve the same quality tools that Silicon Valley startups take for granted.\n\n## The Humans Behind Jane\n\nC\n\n### Chidi\n\nFounder & CEO\n\n\"I built Jane so I could stop working weekends. It worked.\"\n\nA\n\n### Amara\n\nHead of Product\n\n\"If it takes more than 5 minutes to learn, we've failed.\"\n\nT\n\n### Tunde\n\nLead Engineer\n\n\"I write code so Jane can write captions.\"\n\nN\n\n### Ngozi\n\nHead of Design\n\n\"Making AI feel human is an art. I take it seriously.\"\n\n### Africa first, always\n\nWe price in Naira. We design for WhatsApp. We optimize for African timezones. Every product decision starts with: does this work for a business owner in Lagos?\n\n### Simple beats clever\n\nIf it takes more than 5 minutes to learn, we've failed. Jane should feel like talking to a teammate, not configuring software.\n\n### Your brand, not ours\n\nJane adapts to you. She doesn't impose a style or a voice. She learns yours and amplifies it. Your customers should never know an AI wrote that post.\n\n## Want to join the team?\n\nWe're hiring.\n\n[See Open Roles →](https://urisocial.com/careers/)\n\n[![URI Social](https://urisocial.com/images/urilogo-nobg.png)\\\\\nURISocial](https://urisocial.com/)\n\nYour AI social media manager\n\nInstagramXLinkedIn\n\n#### Product\n\n- [Workspace](https://urisocial.com/workspace/)\n- [Pricing](https://urisocial.com/pricing/)\n- [Changelog](https://urisocial.com/changelog/)\n- [API Docs](https://urisocial.com/api-docs/)\n\n#### Company\n\n- [About URI](https://urisocial.com/about/)\n- [Blog](https://urisocial.com/blog/)\n- [Careers](https://urisocial.com/careers/)\n- [Contact](https://urisocial.com/contact/)\n\n#### Legal\n\n- [Privacy Policy](https://urisocial.com/privacy/)\n- [Terms of Service](https://urisocial.com/terms/)\n- [Cookie Policy](https://urisocial.com/cookies/)\n\n* * *\n\nMade with ❤️ and jollof rice in Lagos, Nigeria© 2026 Uruzi Insights Ltd",
+    "metadata": {
+      "title": "URI Social - AI-Powered Social Media Manager",
+      "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+      "next-size-adjust": "",
+      "language": "en",
+      "description": "Meet Jane, your AI social media manager who creates posts, publishes on time, and delivers results 24/7.",
+      "favicon": "https://urisocial.com/favicon.ico?favicon.0x3dzn~oxb6tn.ico",
+      "scrapeId": "01a22792-409c-7729-9e60-a454c51bc443",
+      "sourceURL": "https://urisocial.com/about",
+      "url": "https://urisocial.com/about/",
+      "statusCode": 200,
+      "contentType": "text/html",
+      "proxyUsed": "basic",
+      "cacheState": "hit",
+      "cachedAt": "2026-11-29T12:59:26.595Z",
+      "creditsUsed": 1,
+      "concurrencyLimited": false
+    },
+    "links": [
+      "https://urisocial.com/",
+      "https://urisocial.com/how-she-works/",
+      "https://urisocial.com/pricing/",
+      "https://urisocial.com/about/",
+      "https://urisocial.com/contact/",
+      "https://urisocial.com/api-docs/",
+      "https://urisocial.com/login/",
+      "https://urisocial.com/login/?tab=signup",
+      "https://urisocial.com/careers/",
+      "https://urisocial.com/workspace/",
+      "https://urisocial.com/changelog/",
+      "https://urisocial.com/blog/",
+      "https://urisocial.com/privacy/",
+      "https://urisocial.com/terms/",
+      "https://urisocial.com/cookies/"
+    ]
+  }
+}

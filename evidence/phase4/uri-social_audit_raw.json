@@ -1,0 +1,80 @@
+{
+  "retrievalDate": "2026-11-27",
+  "slug": "uri-social",
+  "poolEntry": {
+    "name": "URI Social",
+    "website": "https://urisocial.com/",
+    "tier": "C",
+    "status": "VERIFIED",
+    "round_type_exact": "Grant / Innovation Prize (Wema Bank Hackaholics 7.0)",
+    "amount": "NGN 10M",
+    "announced_date": "2026-11-06",
+    "investors": "Wema Bank",
+    "hq_location": "Nigeria",
+    "funding_confidence": "CONFIRMED_2_SOURCES",
+    "source_urls": [
+      "https://www.startuplist.africa/funding/uri-social-grant-10m-ngn-ec50f2a",
+      "https://guardian.ng/technology/tech/wema-bank-awards-n300m-to-11-innovators-at-hackaholics-7-0/"
+    ],
+    "evidence_paths": [
+      "evidence/phase2/sl_uri_social.md",
+      "evidence/phase2/guardian_hackaholics7.md",
+      "evidence/phase2/wema_hackaholics7.md"
+    ],
+    "batch_number": 18
+  },
+  "resolvedWebsite": "https://urisocial.com/",
+  "searchCandidates": [],
+  "scrapedPages": {
+    "home": {
+      "url": "https://urisocial.com/",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/uri-social_home.md",
+      "jsonPath": "evidence/phase4/uri-social_home.json"
+    },
+    "about": {
+      "url": "https://urisocial.com/about",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/uri-social_about.md",
+      "jsonPath": "evidence/phase4/uri-social_about.json"
+    },
+    "blog": {
+      "url": "https://urisocial.com/blog",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/uri-social_blog.md",
+      "jsonPath": "evidence/phase4/uri-social_blog.json"
+    },
+    "careers": {
+      "url": "https://urisocial.com/careers",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/uri-social_careers.md",
+      "jsonPath": "evidence/phase4/uri-social_careers.json"
+    }
+  },
+  "socialLinksFoundOnSite": {
+    "instagram": [],
+    "linkedin": [],
+    "twitter": []
+  },
+  "instagramAudit": {
+    "status": "NO_IG_FOUND",
+    "url": "NOT_FOUND"
+  },
+  "evidencePaths": [
+    "evidence/phase2/sl_uri_social.md",
+    "evidence/phase2/guardian_hackaholics7.md",
+    "evidence/phase2/wema_hackaholics7.md",
+    "evidence/phase4/uri-social_home.json",
+    "evidence/phase4/uri-social_home.md",
+    "evidence/phase4/uri-social_about.json",
+    "evidence/phase4/uri-social_about.md",
+    "evidence/phase4/uri-social_blog.json",
+    "evidence/phase4/uri-social_blog.md",
+    "evidence/phase4/uri-social_careers.json",
+    "evidence/phase4/uri-social_careers.md"
+  ]
+}

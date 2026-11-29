@@ -1,0 +1,201 @@
+{
+  "retrievalDate": "2026-11-27",
+  "slug": "nexa-ai",
+  "poolEntry": {
+    "name": "Nexa AI",
+    "website": "https://nexaai.ng/",
+    "tier": "C",
+    "status": "VERIFIED",
+    "round_type_exact": "Grant / Innovation Prize (Wema Bank Hackaholics 7.0)",
+    "amount": "NGN 20M",
+    "announced_date": "2026-11-06",
+    "investors": "Wema Bank",
+    "hq_location": "Nigeria",
+    "funding_confidence": "CONFIRMED_2_SOURCES",
+    "source_urls": [
+      "https://guardian.ng/technology/tech/wema-bank-awards-n300m-to-11-innovators-at-hackaholics-7-0/",
+      "https://techbuild.africa/wema-%e2%82%a6300m-11-nigerian-startups-hackaholics-7/"
+    ],
+    "evidence_paths": [
+      "evidence/phase2/guardian_hackaholics7.md",
+      "evidence/phase2/wema_hackaholics7.md",
+      "evidence/phase2/web_rem_2_hackaholics.json"
+    ],
+    "batch_number": 18
+  },
+  "resolvedWebsite": "https://nexaai.ng/",
+  "searchCandidates": [],
+  "scrapedPages": {
+    "home": {
+      "url": "https://nexaai.ng/",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/nexa-ai_home.md",
+      "jsonPath": "evidence/phase4/nexa-ai_home.json"
+    },
+    "about": {
+      "url": "https://nexaai.ng/about",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/nexa-ai_about.md",
+      "jsonPath": "evidence/phase4/nexa-ai_about.json"
+    },
+    "careers": {
+      "url": "https://nexaai.ng/careers",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/nexa-ai_careers.md",
+      "jsonPath": "evidence/phase4/nexa-ai_careers.json"
+    }
+  },
+  "socialLinksFoundOnSite": {
+    "instagram": [
+      "https://www.instagram.com/nexa_artificialintelligence/"
+    ],
+    "linkedin": [],
+    "twitter": []
+  },
+  "instagramAudit": {
+    "status": "OK",
+    "url": "https://www.instagram.com/nexa_artificialintelligence/",
+    "screenshotPath": "screenshots/nexa-ai_instagram.png",
+    "mdText": "# Nexa AI (@nexa_artificialintelligence)\n\nWe build websites that generate leads and turn visitors into paying customers.\nNFC cards for more customers reviews & social follows | 3D hand poster\n\n611 followers · 0 following\n\nLinks: https://www.nexaai.ng/\n\n## Recent posts\n\n- [A simple tap can make it easier for happy customers to share their experience. ⭐⭐️⭐️⭐️⭐️ Our NFC LINK Google Review car…](https://instagram.com/p/Dd4odhIEnx8) · 2026-09-29 · 3 likes · 0 comments\n- [Fresh cuts, easier reviews. NFC LINK is now at Royal Touch Barbering Services and Salon! Customers can tap their phone…](https://instagram.com/p/Df6CuXAjqe8) · 2026-11-19 · 7 likes · 0 comments\n- [Your business deserves to be seen! 🚀 Boost your online presence, increase visibility and turn everyday customers into…](https://instagram.com/p/DgMdF-oNSBa) · 2026-11-26 · 21 likes · 3 comments · 2,808 views\n- [My Spice House, powered by Nexa AI 🎉 📍 1875 Pembina, Winnipeg We’re excited to support our newest client with NFC LIN…](https://instagram.com/p/Dd7oSDhCYxV) · 2026-10-01 · 1 likes · 0 comments\n- [Introducing NFC LINK by Nexa AI ✨ Your happy customers can help more people discover your business. Make it easy for th…](https://instagram.com/p/Dd4cKDfB_m9) · 2026-09-29 · 1 likes · 0 comments\n- [🚀 Scale Your Business with a Professional Website! Your customers are online. The question is can they find you? For a…](https://instagram.com/p/DZPGcP2OATj) · 2026-06-06 · 19 likes · 1 comments\n- [Most businesses are still losing customers because they rely only on DMs, flyers, or word of mouth. Meanwhile, smart bu…](https://instagram.com/p/DYSv7LuypP3) · 2026-05-13 · 4 likes · 0 comments\n- [The future of business is intelligent. Why do everything yourself when AI can do the heavy lifting? 🚀 Automate your bu…](https://instagram.com/p/DVjTmkejrnH) · 2026-03-06 · 3 likes · 0 comments\n- [The future of business isn’t harder work it’s smarter systems. With AI, your brand can: ✔ Automate daily operations ✔ S…](https://instagram.com/p/DVQ2uGIjs-5) · 2026-02-27 · 3 likes · 0 comments\n- [Most businesses don’t need more employees, they need smarter systems. At Nexa AI, we integrate AI directly into your co…](https://instagram.com/p/DVLnyH0jq8I) · 2026-02-25 · 1 likes · 0 comments\n- [The future belongs to those who adapt, innovate, and embrace change.Artificial Intelligence isn’t here to replace us, i…](https://instagram.com/p/DVDBzgPjtUp) · 2026-02-22 · 1 likes · 0 comments\n- [The future isn’t coming, it’s being built. At Nexa AI, we help businesses automate smarter, move faster, and scale with…](https://instagram.com/p/DVC_oD8Dsh2) · 2026-02-22 · 2 likes · 0 comments · 74 views\n",
+    "interactParsed": {
+      "title": "Nexa AI (@nexa_artificialintelligence) • Instagram photos and videos",
+      "url": "https://www.instagram.com/nexa_artificialintelligence/",
+      "bodyText": "Log In\nSign Up\nnexa_artificialintelligence\n611 followers\n0 following\nNexa AI\nnexa_artificialintelligence\nWe build websites that generate leads and turn visitors into paying customers.\nNFC cards for more customers reviews &... \nmore\nnexaai.ng\nReviews\nProducts\nShow more posts from nexa_artificialintelligence\nMeta\nAbout\nBlog\nJobs\nHelp\nAPI\nPrivacy\nConsumer Health Privacy\nTerms\nLocations\nPopular\nInstagram Lite\nMeta AI\nMuse\nThreads\nContact Uploading & Non-Users\nMeta Verified\nEnglish\nAfrikaans\nالعربية\nČeština\nDansk\nDeutsch\nΕλληνικά\nEnglish\nEnglish (UK)\nEspañol (España)\nEspañol\nفارسی\nSuomi\nFrançais\nעברית\nBahasa Indonesia\nItaliano\n日本語\n한국어\nBahasa Melayu\nNorsk\nNederlands\nPolski\nPortuguês (Brasil)\nPortuguês (Portugal)\nРусский\nSvenska\nภาษาไทย\nFilipino\nTürkçe\n中文(简体)\n中文(台灣)\nবাংলা\nગુજરાતી\nहिन्दी\nHrvatski\nMagyar\nಕನ್ನಡ\nമലയാളം\nमराठी\nनेपाली\nਪੰਜਾਬੀ\nසිංහල\nSlovenčina\nதமிழ்\nతెలుగు\nاردو\nTiếng Việt\n中文(香港)\nБългарски\nFrançais (Canada)\nRomână\nСрпски\nУкраїнська\n© 2026 Instagram from Meta\nSee photos, videos and more from nexa_artificialintelligence\nSign up and never miss a post from nexa_artificialintelligence.\nSign up\nLog in",
+      "domData": {
+        "posts": [
+          {
+            "href": "/nexa_artificialintelligence/p/Dd4odhIEnx8/",
+            "imgAlt": "Photo by Nexa AI on September 29, 2026.",
+            "svgs": [
+              "Carousel"
+            ],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": true
+          },
+          {
+            "href": "/nexa_artificialintelligence/p/Df6CuXAjqe8/",
+            "imgAlt": "Photo by Nexa AI on November 18, 2026.",
+            "svgs": [
+              "Carousel"
+            ],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": true
+          },
+          {
+            "href": "/nexa_artificialintelligence/reel/DgMdF-oNSBa/",
+            "imgAlt": "Video by Nexa AI on November 25, 2026. May be an image of hand cream, card, placemat, cornflower, indoors, office and text.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/nexa_artificialintelligence/p/Dd7oSDhCYxV/",
+            "imgAlt": "Photo by Nexa AI on September 30, 2026.",
+            "svgs": [
+              "Carousel"
+            ],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": true
+          },
+          {
+            "href": "/nexa_artificialintelligence/p/Dd4cKDfB_m9/",
+            "imgAlt": "Photo by Nexa AI on September 29, 2026. May be a graphic of phone, poster, card, magazine and text.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          },
+          {
+            "href": "/nexa_artificialintelligence/p/DZPGcP2OATj/",
+            "imgAlt": "Photo by Nexa AI on June 06, 2026.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          },
+          {
+            "href": "/nexa_artificialintelligence/p/DYSv7LuypP3/",
+            "imgAlt": "Photo by Nexa AI on May 13, 2026.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          },
+          {
+            "href": "/nexa_artificialintelligence/p/DVjTmkejrnH/",
+            "imgAlt": "Photo by Nexa AI on March 06, 2026.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          },
+          {
+            "href": "/nexa_artificialintelligence/p/DVQ2uGIjs-5/",
+            "imgAlt": "Photo by Nexa AI on February 27, 2026.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          },
+          {
+            "href": "/nexa_artificialintelligence/p/DVLnyH0jq8I/",
+            "imgAlt": "Photo by Nexa AI on February 25, 2026.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          },
+          {
+            "href": "/nexa_artificialintelligence/p/DVDBzgPjtUp/",
+            "imgAlt": "Photo by Nexa AI on February 21, 2026.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          },
+          {
+            "href": "/nexa_artificialintelligence/reel/DVC_oD8Dsh2/",
+            "imgAlt": "Video by Nexa AI on February 21, 2026.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          }
+        ],
+        "extLinks": [
+          "https://www.threads.com/@nexa_artificialintelligence?xmt=AQG0mTHu7l4Yn1j-wYfjaoNng0S3OjUKcKfxg4cEL2EFQaM"
+        ],
+        "loginWall": false
+      }
+    },
+    "allIgLinksFound": [
+      "https://www.instagram.com/nexa_artificialintelligence/"
+    ]
+  },
+  "evidencePaths": [
+    "evidence/phase2/guardian_hackaholics7.md",
+    "evidence/phase2/wema_hackaholics7.md",
+    "evidence/phase2/web_rem_2_hackaholics.json",
+    "evidence/phase4/nexa-ai_home.json",
+    "evidence/phase4/nexa-ai_home.md",
+    "evidence/phase4/nexa-ai_about.json",
+    "evidence/phase4/nexa-ai_about.md",
+    "evidence/phase4/nexa-ai_careers.json",
+    "evidence/phase4/nexa-ai_careers.md",
+    "evidence/phase4/nexa-ai_ig_scrape.json",
+    "evidence/phase4/nexa-ai_ig_scrape.md",
+    "evidence/phase4/nexa-ai_ig_interact.json",
+    "evidence/phase4/nexa-ai_ig_stop.json"
+  ]
+}

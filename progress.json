@@ -8,9 +8,9 @@
     },
     "audit": {
       "DROPPED": 270,
-      "DONE": 110,
+      "DONE": 115,
       "BLOCKED": 1,
-      "PENDING": 11
+      "PENDING": 6
     },
     "total_candidates": 392
   },
@@ -19,6 +19,6 @@
     "step": null,
     "open_session_ids": []
   },
-  "next_action": "Audit Batch 22 (neural-forge, nexa-ai, mamaalert, uri-social, vhorde)",
-  "last_updated": "2026-11-29T12:56:55.612Z"
+  "next_action": "Audit Batch 23 (cutstruct-technology-limited, sproutly, aui-brand, prodevs, magnificent-catalytic-inclusions-limited)",
+  "last_updated": "2026-11-29T13:54:16.668Z"
 }

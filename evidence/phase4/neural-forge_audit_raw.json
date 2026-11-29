@@ -1,0 +1,238 @@
+{
+  "retrievalDate": "2026-11-27",
+  "slug": "neural-forge",
+  "poolEntry": {
+    "name": "Neural Forge",
+    "website": "NOT_FOUND",
+    "tier": "C",
+    "status": "VERIFIED",
+    "round_type_exact": "Grant / Innovation Prize (Wema Bank Hackaholics 7.0)",
+    "amount": "NGN 30M",
+    "announced_date": "2026-11-06",
+    "investors": "Wema Bank",
+    "hq_location": "Nigeria",
+    "funding_confidence": "CONFIRMED_2_SOURCES",
+    "source_urls": [
+      "https://guardian.ng/technology/tech/wema-bank-awards-n300m-to-11-innovators-at-hackaholics-7-0/",
+      "https://techbuild.africa/wema-%e2%82%a6300m-11-nigerian-startups-hackaholics-7/"
+    ],
+    "evidence_paths": [
+      "evidence/phase2/guardian_hackaholics7.md",
+      "evidence/phase2/wema_hackaholics7.md"
+    ],
+    "batch_number": 18
+  },
+  "resolvedWebsite": "https://blog.talk2luke.com/tag/neural-forge-ai/",
+  "searchCandidates": [
+    {
+      "url": "https://blog.talk2luke.com/tag/neural-forge-ai/",
+      "title": "Neural Forge AI | T2L BLOG",
+      "description": "Home/Neural Forge AI. Neural Forge AI. Digital skills Illustration of a young Nigerian innovator holding a ₦30 million cheque for Neural Forge,. Luke Iheme2 ..."
+    },
+    {
+      "url": "https://www.gamedeveloper.com/game-platforms/neural-forge-mmo-developer-closes-doors",
+      "title": "Neural Forge MMO Developer Closes Doors",
+      "description": "A notice on the company's website indicates that developer Neural Forge have gone on an 'indefinite hiatus' after working for over a year without funding."
+    },
+    {
+      "url": "https://ng.linkedin.com/in/kelvin-nnadi-14a3622a5",
+      "title": "KELVIN NNADI - AI ENGINEER |SYSTEM ENGINEER",
+      "description": "KELVIN NNADI. AI ENGINEER |SYSTEM ENGINEER| MLOPS ENGINEER |SYSTEMS ARCHITECT | AI AND ROBOTICS IN HEALTHCARE | FOUNDER OF NEURAL FORGE. DeepLearning."
+    },
+    {
+      "url": "https://www.instagram.com/p/DfhaqcptH9h/",
+      "title": "Innovation meets excellence! A FUTA student takes home the grand prize at ...",
+      "description": "Nnadi secured the grand prize with his innovation, Neural Forge, after impressing the judges with his presentation and project, which reportedly ..."
+    },
+    {
+      "url": "https://www.facebook.com/wemabankplc/videos/2353068015507530/",
+      "title": "Wema Bank Plc on Reels"
+    }
+  ],
+  "scrapedPages": {
+    "home": {
+      "url": "https://blog.talk2luke.com/tag/neural-forge-ai/",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/neural-forge_home.md",
+      "jsonPath": "evidence/phase4/neural-forge_home.json"
+    },
+    "about": {
+      "url": "https://blog.talk2luke.com/about",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/neural-forge_about.md",
+      "jsonPath": "evidence/phase4/neural-forge_about.json"
+    },
+    "blog": {
+      "url": "https://blog.talk2luke.com/tag/talk2luke-blog",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/neural-forge_blog.md",
+      "jsonPath": "evidence/phase4/neural-forge_blog.json"
+    },
+    "careers": {
+      "url": "https://blog.talk2luke.com/category/career-and-jobs",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/neural-forge_careers.md",
+      "jsonPath": "evidence/phase4/neural-forge_careers.json"
+    }
+  },
+  "socialLinksFoundOnSite": {
+    "instagram": [
+      "https://www.instagram.com/official_talk2luke/"
+    ],
+    "linkedin": [
+      "https://www.linkedin.com/company/talk2luke"
+    ],
+    "twitter": [
+      "https://x.com/_talk2luke"
+    ]
+  },
+  "instagramAudit": {
+    "status": "OK",
+    "url": "https://www.instagram.com/official_talk2luke/",
+    "screenshotPath": "screenshots/neural-forge_instagram.png",
+    "mdText": "# Luke Iheme (@official_talk2luke) ✓\n\nI Teach Beginners Without Tech Background or Coding Skills How To Break Into Cybersecurity and Land Remote Works.\nAttend FREE Masterclass👇🏻\n📍 🇨🇦 Toronto\n\n46,468 followers · 51 following\n\nLinks: https://www.beacons.ai/talk2luke\n\n## Recent posts\n\n- [Join our practical cybersecurity program. We’ll teach you what you need to know to start your cybersecurity career, fro…](https://instagram.com/p/DdcCve8RA0u) · 2026-09-18 · 436 likes · 27 comments · 281,189 views\n- [Never pay a blackmailer a dime. Paying them is like pouring water into a leaking bucket. It doesn’t solve the problem;…](https://instagram.com/p/DgS9ARwKxv0) · 2026-11-28 · 5 likes · 1 comments\n- [Thank you all for the massive love, compliments and birthday wishes you showered on me yesterday. My DMs were literally…](https://instagram.com/p/DgQEaH7RU3x) · 2026-11-27 · 53 likes · 12 comments\n- [One thing life keeps teaching me is that nobody has everything figured out. Sometimes you make the right decisions, oth…](https://instagram.com/p/DgMYjgzkdEa) · 2026-11-26 · 132 likes · 85 comments\n- [You may have the skills, knowledge, and solution someone is desperately looking for, but if you never show what you can…](https://instagram.com/p/DgA9ELtqKkW) · 2026-11-21 · 7 likes · 0 comments · 428 views\n- [I had a consultation with a business owner yesterday. After conducting a vulnerability assessment, we identified securi…](https://instagram.com/p/Df6hPwPRwIO) · 2026-11-19 · 35 likes · 8 comments\n- [When a business gets hacked, the damage goes far beyond losing data. There could be huge financial penalties, legal cos…](https://instagram.com/p/Df2iBNeqcMf) · 2026-11-17 · 36 likes · 1 comments · 930 views\n- [Docker installation Screen](https://instagram.com/p/Df0FBFqCAaE) · 2026-11-16 · 9 likes · 0 comments · 408 views\n- [Learning by Doing! 💻🔍 Today, I'm exploring data recovery using PhotoRec, learning how deleted files can potentially b…](https://instagram.com/p/DfmNdC5CEsD) · 2026-11-11 · 7 likes · 0 comments · 236 views\n- [Whenever you are given an opportunity to do something, no matter how small, give it your very best. This mindset has op…](https://instagram.com/p/DfSiTsAK-bs) · 2026-11-03 · 68 likes · 9 comments\n- [So how did I move from not being able to offer my skills for free to closing almost 60% of the remote work I applied fo…](https://instagram.com/p/DexOV3RKyps) · 2026-10-21 · 48 likes · 9 comments\n- [Imagine someone logging into your account without knowing your password. Sounds impossible, right? Well, it’s not. It’s…](https://instagram.com/p/DfGjA8rRudR) · 2026-10-30 · 42 likes · 3 comments\n",
+    "interactParsed": {
+      "title": "Luke Iheme (@official_talk2luke) • Instagram photos and videos",
+      "url": "https://www.instagram.com/official_talk2luke/",
+      "bodyText": "Log In\nSign Up\nofficial_talk2luke\n46.4K followers\n51 following\nLuke Iheme\nI Teach Beginners Without Tech Background or Coding Skills How To Break Into Cybersecurity and Land Remote Works.\nAttend... \nmore\nbeacons.ai/talk2luke\nSpotlight☀️\nTestimonials\nUK 🇬🇧\nZanzibar\nTalk2Luke\nShow more posts from official_talk2luke\nMeta\nAbout\nBlog\nJobs\nHelp\nAPI\nPrivacy\nConsumer Health Privacy\nTerms\nLocations\nPopular\nInstagram Lite\nMeta AI\nMuse\nThreads\nContact Uploading & Non-Users\nMeta Verified\nEnglish\nAfrikaans\nالعربية\nČeština\nDansk\nDeutsch\nΕλληνικά\nEnglish\nEnglish (UK)\nEspañol (España)\nEspañol\nفارسی\nSuomi\nFrançais\nעברית\nBahasa Indonesia\nItaliano\n日本語\n한국어\nBahasa Melayu\nNorsk\nNederlands\nPolski\nPortuguês (Brasil)\nPortuguês (Portugal)\nРусский\nSvenska\nภาษาไทย\nFilipino\nTürkçe\n中文(简体)\n中文(台灣)\nবাংলা\nગુજરાતી\nहिन्दी\nHrvatski\nMagyar\nಕನ್ನಡ\nമലയാളം\nमराठी\nनेपाली\nਪੰਜਾਬੀ\nසිංහල\nSlovenčina\nதமிழ்\nతెలుగు\nاردو\nTiếng Việt\n中文(香港)\nБългарски\nFrançais (Canada)\nRomână\nСрпски\nУкраїнська\n© 2026 Instagram from Meta\nSee photos, videos and more from official_talk2luke\nSign up and never miss a post from official_talk2luke.\nSign up\nLog in",
+      "domData": {
+        "posts": [
+          {
+            "href": "/official_talk2luke/reel/DdcCve8RA0u/",
+            "imgAlt": "Video by Luke Iheme on September 18, 2026. May be a selfie of studying, magazine and book.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/official_talk2luke/p/DgS9ARwKxv0/",
+            "imgAlt": "Photo by Luke Iheme on November 28, 2026. May be an image of standing, money, card, poster and text.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          },
+          {
+            "href": "/official_talk2luke/p/DgQEaH7RU3x/",
+            "imgAlt": "Photo by Luke Iheme on November 27, 2026. May be a graphic of one or more people, magazine, poster and text.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          },
+          {
+            "href": "/official_talk2luke/p/DgMYjgzkdEa/",
+            "imgAlt": "Photo by Luke Iheme on November 25, 2026.",
+            "svgs": [
+              "Carousel"
+            ],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": true
+          },
+          {
+            "href": "/official_talk2luke/reel/DgA9ELtqKkW/",
+            "imgAlt": "Video by Luke Iheme on November 21, 2026. May be a selfie of one or more people, people smiling, fog and text.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/official_talk2luke/p/Df6hPwPRwIO/",
+            "imgAlt": "Photo by Luke Iheme on November 18, 2026. May be a selfie of turtleneck, park and text.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          },
+          {
+            "href": "/official_talk2luke/reel/Df2iBNeqcMf/",
+            "imgAlt": "Video by Luke Iheme on November 17, 2026. May be a selfie of one or more people, people smiling and text.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/atikusabo.yabo/reel/Df0FBFqCAaE/",
+            "imgAlt": "Video by Atiku sabo on November 16, 2026. May be an image of screen, laptop, capacitor and text.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/atikusabo.yabo/reel/DfmNdC5CEsD/",
+            "imgAlt": "Video by Atiku sabo on November 11, 2026. May be an image of studying, tablet, screen, laptop, desk, office and text.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/official_talk2luke/p/DfSiTsAK-bs/",
+            "imgAlt": "Photo by Luke Iheme on November 03, 2026. May be an image of studying, desk, bureau, laptop, screen, office and text.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          },
+          {
+            "href": "/official_talk2luke/p/DexOV3RKyps/",
+            "imgAlt": "Photo by Luke Iheme on October 21, 2026. May be an image of standing, wingtip shoes, eyewear, fishnet stockings, park and text.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          },
+          {
+            "href": "/official_talk2luke/p/DfGjA8rRudR/",
+            "imgAlt": "Photo by Luke Iheme on October 29, 2026. May be an image of hat, sweatpants, grass, park and text.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          }
+        ],
+        "extLinks": [],
+        "loginWall": false
+      }
+    },
+    "allIgLinksFound": [
+      "https://www.instagram.com/official_talk2luke/"
+    ]
+  },
+  "evidencePaths": [
+    "evidence/phase2/guardian_hackaholics7.md",
+    "evidence/phase2/wema_hackaholics7.md",
+    "evidence/phase4/neural-forge_site_search.json",
+    "evidence/phase4/neural-forge_home.json",
+    "evidence/phase4/neural-forge_home.md",
+    "evidence/phase4/neural-forge_about.json",
+    "evidence/phase4/neural-forge_about.md",
+    "evidence/phase4/neural-forge_blog.json",
+    "evidence/phase4/neural-forge_blog.md",
+    "evidence/phase4/neural-forge_careers.json",
+    "evidence/phase4/neural-forge_careers.md",
+    "evidence/phase4/neural-forge_ig_scrape.json",
+    "evidence/phase4/neural-forge_ig_scrape.md",
+    "evidence/phase4/neural-forge_ig_interact.json",
+    "evidence/phase4/neural-forge_ig_stop.json"
+  ]
+}

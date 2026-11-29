@@ -1,0 +1,40 @@
+{
+  "httpStatus": 200,
+  "success": true,
+  "data": {
+    "web": [
+      {
+        "url": "https://vhorde.com/",
+        "title": "Vhorde Technologies | Deep Tech at the Pace of Ambition",
+        "description": "Vhorde Technologies builds solutions for systemic infrastructure failures. Refusal to accept the limitations.",
+        "position": 1
+      },
+      {
+        "url": "https://www.crunchbase.com/organization/vhorde",
+        "title": "Vhorde Technologies - Crunchbase Company Profile & Funding",
+        "description": "Founded. obfuscated. obfuscation. Private 1-10 www.vhorde.com/ · Consumer Electronics · Hardware. Vhorde Technologies Logo Vhorde Technologies. Section: ...",
+        "position": 2
+      },
+      {
+        "url": "https://tracxn.com/d/companies/vhorde-technologies/__z1RmsaMhH2pvGeSvIDq0kqWGihVXIMsGU8TDaDDJBnw",
+        "title": "Vhorde Technologies - 2026 Company Profile",
+        "description": "Vhorde Technologies is a funded company, founded in 2026. It operates as a Manufacturer of hardware for energy storage and assistive ...",
+        "position": 3
+      },
+      {
+        "url": "https://www.instagram.com/_b/reel/DfwuDymRaP_/",
+        "title": "Meet Uti Henry of Vhorde, the Nigerian innovator behind IRIS, an AI- ...",
+        "description": "To everyone supporting VHORDE, thank you. ❤️ THIS IS VHORDE TECHNOLOGIES. THIS IS I.R.I.S. AND WE ARE JUST GETTING STARTED WE NEED UR ...",
+        "position": 4
+      },
+      {
+        "url": "https://www.facebook.com/uti.henry/",
+        "title": "Uti Henry",
+        "description": "Uti Henry. 2375 followers · 34 talking about this ... VHORDE TECHNOLOGIES. Honestly, I can't even fully explain how this feels ...",
+        "position": 5
+      }
+    ]
+  },
+  "id": "01a22793-f74e-7060-b88f-9cee3ea7ef04",
+  "creditsUsed": 2
+}

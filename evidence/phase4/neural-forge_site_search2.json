@@ -1,0 +1,40 @@
+{
+  "httpStatus": 200,
+  "success": true,
+  "data": {
+    "web": [
+      {
+        "url": "https://ng.linkedin.com/in/kelvin-nnadi-14a3622a5",
+        "title": "KELVIN NNADI - AI ENGINEER |SYSTEM ENGINEER",
+        "description": "KELVIN NNADI. AI ENGINEER |SYSTEM ENGINEER| MLOPS ENGINEER |SYSTEMS ARCHITECT | AI AND ROBOTICS IN HEALTHCARE | FOUNDER OF NEURAL FORGE. DeepLearning.",
+        "position": 1
+      },
+      {
+        "url": "https://www.instagram.com/p/DfhaqcptH9h/",
+        "title": "Innovation meets excellence! A FUTA student takes home the grand prize at ...",
+        "description": "... Neural Forge, after impressing the judges with his presentation and ... FUTA STUDENT, KELVIN NNADI WINS 2026 WEMA BANK HACKATHON CODING ...",
+        "position": 2
+      },
+      {
+        "url": "https://www.facebook.com/imaenyin.usoro/posts/futa-student-kelvin-nnadi-wins-2026-wema-bank-hackathon-coding-competition-grand/28723604174002961/",
+        "title": "Kelvin Nnadi wins 2026 Wema Bank hackathon with Neural Forge",
+        "description": "FUTA STUDENT, KELVIN NNADI WINS 2026 WEMA BANK HACKATHON CODING COMPETITION GRAND PRIZE A student of Biomedical Engineering at the Federal ...",
+        "position": 3
+      },
+      {
+        "url": "https://www.facebook.com/nutmng/videos/three-voices-one-transformational-tech-journey-meet-three-of-our-students-at-the/1970932973680987/",
+        "title": "Nigerian University of Technology and Management",
+        "description": "FUTA STUDENT, KELVIN NNADI WINS 2026 WEMA BA... 21 hours ago · 15K ... He won the $30 million prize with his product, Neural Forge. The ...",
+        "position": 4
+      },
+      {
+        "url": "https://www.facebook.com/HelloEduTimes/posts/-innovation-meets-excellence-a-futa-student-takes-home-the-grand-prize-at-the-we/1158141770406929/",
+        "title": "FUTA student wins Wema Bank 2026 national hackathon",
+        "description": "A Biomedical Engineering student at the Federal University of Technology, Akure (FUTA), Kelvin Nnadi, has emerged overall winner of the ...",
+        "position": 5
+      }
+    ]
+  },
+  "id": "01a22793-d13f-73ea-a8f2-b9953e818f29",
+  "creditsUsed": 2
+}
