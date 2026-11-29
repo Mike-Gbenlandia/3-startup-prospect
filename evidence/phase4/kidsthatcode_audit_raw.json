@@ -1,0 +1,76 @@
+{
+  "retrievalDate": "2026-11-27",
+  "slug": "kidsthatcode",
+  "poolEntry": {
+    "name": "KidsThatCode",
+    "website": "https://www.kidsthatcode.co/",
+    "tier": "C",
+    "status": "VERIFIED",
+    "round_type_exact": "Grant (Standard Chartered Foundation Women in Tech Accelerator Nigeria Cycle 7)",
+    "amount": "$10K",
+    "announced_date": "2026-10-03",
+    "investors": "Standard Chartered Foundation",
+    "hq_location": "Lagos, Nigeria",
+    "funding_confidence": "CONFIRMED_2_SOURCES",
+    "source_urls": [
+      "https://www.startuplist.africa/funding/kidsthatcode-grant-10k-usd-5504a50",
+      "https://techpoint.africa/brandpress/standard-chartered-foundation-women-in-tech-accelerator-winners-in-nigeria-announced/",
+      "https://www.kidsthatcode.co/"
+    ],
+    "evidence_paths": [
+      "evidence/phase2/kidsthatcode_12f00be026.md",
+      "evidence/phase2/q_kidsthatcode_b8.json"
+    ],
+    "batch_number": 8
+  },
+  "resolvedWebsite": "https://www.kidsthatcode.co/",
+  "searchCandidates": [],
+  "scrapedPages": {
+    "home": {
+      "url": "https://www.kidsthatcode.co/",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/kidsthatcode_home.md",
+      "jsonPath": "evidence/phase4/kidsthatcode_home.json"
+    },
+    "about": {
+      "url": "https://www.kidsthatcode.co/about",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/kidsthatcode_about.md",
+      "jsonPath": "evidence/phase4/kidsthatcode_about.json"
+    }
+  },
+  "socialLinksFoundOnSite": {
+    "instagram": [
+      "https://www.instagram.com/kidsthatcode_ng/",
+      "https://www.instagram.com/kidsthatcodeng/"
+    ],
+    "linkedin": [
+      "https://www.linkedin.com/company/kidsthatcode"
+    ],
+    "twitter": [
+      "https://twitter.com/kidsthatcodeng"
+    ]
+  },
+  "instagramAudit": {
+    "status": "IG scrape failed HTTP 404: The requested Exchange record was not found.",
+    "url": "https://www.instagram.com/kidsthatcode_ng/",
+    "screenshotPath": null,
+    "mdText": "",
+    "interactParsed": null,
+    "allIgLinksFound": [
+      "https://www.instagram.com/kidsthatcode_ng/",
+      "https://www.instagram.com/kidsthatcodeng/"
+    ]
+  },
+  "evidencePaths": [
+    "evidence/phase2/kidsthatcode_12f00be026.md",
+    "evidence/phase2/q_kidsthatcode_b8.json",
+    "evidence/phase4/kidsthatcode_home.json",
+    "evidence/phase4/kidsthatcode_home.md",
+    "evidence/phase4/kidsthatcode_about.json",
+    "evidence/phase4/kidsthatcode_about.md",
+    "evidence/phase4/kidsthatcode_ig_scrape.json"
+  ]
+}

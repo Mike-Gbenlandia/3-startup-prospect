@@ -1,0 +1,87 @@
+{
+  "retrievalDate": "2026-11-27",
+  "slug": "trade-lenda",
+  "poolEntry": {
+    "name": "Trade Lenda",
+    "website": "https://tradelenda.com/",
+    "tier": "C",
+    "status": "VERIFIED",
+    "round_type_exact": "Catalytic Early Financing (Village Capital Africa Ecosystem Catalysts Facility)",
+    "amount": "$300K",
+    "announced_date": "2026-09-03",
+    "investors": "Village Capital (Africa Ecosystem Catalysts Facility)",
+    "hq_location": "Lagos, Nigeria",
+    "funding_confidence": "CONFIRMED_2_SOURCES",
+    "source_urls": [
+      "https://www.startuplist.africa/funding/trade-lenda-funding-round-300k-usd-b683912",
+      "https://newsandviews.vilcap.com/press-releases/africa-ecosystem-catalysts-facility-expands-into-nigeria-with-usd-450k-in-first-investments",
+      "https://techcabal.com/2026/09/03/village-capital-nigeria-investments",
+      "https://tradelenda.com/"
+    ],
+    "evidence_paths": [
+      "evidence/phase2/trade_lenda_vc_b10.md",
+      "evidence/phase2/q_trade_lenda_stage_b10.json",
+      "evidence/phase2/q_tradelenda_site_b10.json"
+    ],
+    "notes": "Prior $520K Pre-seed (2023); $300K flexible catalytic financing from Village Capital on 2026-09-03 (separate $2M local debt facility excluded).",
+    "batch_number": 10
+  },
+  "resolvedWebsite": "https://tradelenda.com/",
+  "searchCandidates": [],
+  "scrapedPages": {
+    "home": {
+      "url": "https://tradelenda.com/",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/trade-lenda_home.md",
+      "jsonPath": "evidence/phase4/trade-lenda_home.json"
+    },
+    "about": {
+      "url": "https://tradelenda.com/about_us",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/trade-lenda_about.md",
+      "jsonPath": "evidence/phase4/trade-lenda_about.json"
+    },
+    "blog": {
+      "url": "https://tradelenda.com/blog",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/trade-lenda_blog.md",
+      "jsonPath": "evidence/phase4/trade-lenda_blog.json"
+    },
+    "careers": {
+      "url": "https://tradelenda.com/career",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/trade-lenda_careers.md",
+      "jsonPath": "evidence/phase4/trade-lenda_careers.json"
+    }
+  },
+  "socialLinksFoundOnSite": {
+    "instagram": [],
+    "linkedin": [
+      "https://www.linkedin.com/company/tradelenda/"
+    ],
+    "twitter": [
+      "https://x.com/tradelenda"
+    ]
+  },
+  "instagramAudit": {
+    "status": "NO_IG_FOUND",
+    "url": "NOT_FOUND"
+  },
+  "evidencePaths": [
+    "evidence/phase2/trade_lenda_vc_b10.md",
+    "evidence/phase2/q_trade_lenda_stage_b10.json",
+    "evidence/phase2/q_tradelenda_site_b10.json",
+    "evidence/phase4/trade-lenda_home.json",
+    "evidence/phase4/trade-lenda_home.md",
+    "evidence/phase4/trade-lenda_about.json",
+    "evidence/phase4/trade-lenda_about.md",
+    "evidence/phase4/trade-lenda_blog.json",
+    "evidence/phase4/trade-lenda_blog.md",
+    "evidence/phase4/trade-lenda_careers.json",
+    "evidence/phase4/trade-lenda_careers.md"
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "retrievalDate": "2026-11-27",
+  "slug": "airsmat",
+  "poolEntry": {
+    "name": "AirSmat",
+    "website": "https://airsmat.com/",
+    "tier": "C",
+    "status": "VERIFIED",
+    "round_type_exact": "Catalytic Early Financing (Village Capital Africa Ecosystem Catalysts Facility)",
+    "amount": "$150K",
+    "announced_date": "2026-09-03",
+    "investors": "Village Capital (Africa Ecosystem Catalysts Facility)",
+    "hq_location": "Ikoyi, Lagos, Nigeria",
+    "funding_confidence": "CONFIRMED_2_SOURCES",
+    "source_urls": [
+      "https://www.startuplist.africa/funding/airsmat-funding-round-150k-usd-c3fd5ed",
+      "https://disruptafrica.com/2026/09/07/2-nigerian-startups-secure-450k-from-africa-ecosystem-catalysts-facility",
+      "https://airsmat.com/"
+    ],
+    "evidence_paths": [
+      "evidence/phase2/airsmat_f4faa88065.md",
+      "evidence/phase2/q_airsmat_site_b10.json"
+    ],
+    "batch_number": 10
+  },
+  "resolvedWebsite": "https://airsmat.com/",
+  "searchCandidates": [],
+  "scrapedPages": {
+    "home": {
+      "url": "https://airsmat.com/",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/airsmat_home.md",
+      "jsonPath": "evidence/phase4/airsmat_home.json"
+    },
+    "about": {
+      "url": "https://airsmat.com/about",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/airsmat_about.md",
+      "jsonPath": "evidence/phase4/airsmat_about.json"
+    }
+  },
+  "socialLinksFoundOnSite": {
+    "instagram": [
+      "https://www.instagram.com/airsmat_inc/"
+    ],
+    "linkedin": [
+      "https://www.linkedin.com/company/airsmat/"
+    ],
+    "twitter": [
+      "https://x.com/airsmat"
+    ]
+  },
+  "instagramAudit": {
+    "status": "IG scrape failed HTTP 404: The requested Exchange record was not found.",
+    "url": "https://www.instagram.com/airsmat_inc/",
+    "screenshotPath": null,
+    "mdText": "",
+    "interactParsed": null,
+    "allIgLinksFound": [
+      "https://www.instagram.com/airsmat_inc/"
+    ]
+  },
+  "evidencePaths": [
+    "evidence/phase2/airsmat_f4faa88065.md",
+    "evidence/phase2/q_airsmat_site_b10.json",
+    "evidence/phase4/airsmat_home.json",
+    "evidence/phase4/airsmat_home.md",
+    "evidence/phase4/airsmat_about.json",
+    "evidence/phase4/airsmat_about.md",
+    "evidence/phase4/airsmat_ig_scrape.json"
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "slug": "mariam-grey-pharmacy",
+  "name": "Mariam Grey Pharmacy",
+  "website": "https://mariamgrey.com/",
+  "industry": "Healthtech / Digital Pharmacy",
+  "city": "Lagos",
+  "what_they_do": "Digital pharmacy and telehealth platform in Nigeria offering online medication ordering, virtual doctor consultations, and at-home lab test coordination across 13 states.",
+  "recent_activity": "2026-10-03: Awarded $10K grant in Standard Chartered Foundation Women in Tech Accelerator Nigeria Cycle 7 (https://techpoint.africa/brandpress/standard-chartered-foundation-women-in-tech-accelerator-winners-in-nigeria-announced/) | 2026-07-10: Published sleep deprivation health guide on company blog (https://mariamgrey.com/effects-of-lack-of-sleep-nigeria/) | 2026-07-09: Published reproductive health myths article (https://mariamgrey.com/reproductive-health-myths-nigeria/)",
+  "tier": "C",
+  "round_type": "Grant (Standard Chartered Foundation Women in Tech Accelerator Nigeria Cycle 7)",
+  "amount": "$10K",
+  "funding_date": "2026-10-03",
+  "investors": "Standard Chartered Foundation",
+  "funding_sources": "https://www.startuplist.africa/funding/mariam-grey-pharmacy-grant-10k-usd-dc37247 | https://techpoint.africa/brandpress/standard-chartered-foundation-women-in-tech-accelerator-winners-in-nigeria-announced/ | https://mariamgrey.com/",
+  "funding_confidence": "CONFIRMED_2_SOURCES",
+  "founder_or_marketing_contact": "Jennifer Esiaba (Founder); +2348091011160; https://www.linkedin.com/company/mariam-grey-pharmacy/",
+  "instagram_url": "https://www.instagram.com/mariamgreyrx/",
+  "ig_status": "OK",
+  "ig_followers": "7,187",
+  "ig_post_1": {
+    "raw_timestamp_text": "2026-11-25 (November 25, 2026 in DOM; skipped 3 pinned 2025-08-24 posts)",
+    "absolute_date": "2026-11-25",
+    "type": "Reel/Video",
+    "url": "https://www.instagram.com/mariamgreyrx/reel/DgLfXB9xaGd/"
+  },
+  "ig_post_2": {
+    "raw_timestamp_text": "2026-11-25 (November 25, 2026 in DOM)",
+    "absolute_date": "2026-11-25",
+    "type": "Photo",
+    "url": "https://www.instagram.com/mariamgreyrx/p/DgLewrwx1MZ/"
+  },
+  "ig_post_3": {
+    "raw_timestamp_text": "2026-11-24 (November 24, 2026 in DOM)",
+    "absolute_date": "2026-11-24",
+    "type": "Reel/Video",
+    "url": "https://www.instagram.com/mariamgreyrx/reel/DgI1nCGR-lr/"
+  },
+  "ig_post_4": {
+    "raw_timestamp_text": "2026-11-19 (November 19, 2026 in DOM)",
+    "absolute_date": "2026-11-19",
+    "type": "Photo",
+    "url": "https://www.instagram.com/mariamgreyrx/p/Df62qAxxtGk/"
+  },
+  "ig_post_5": {
+    "raw_timestamp_text": "2026-11-15 (November 15, 2026 in DOM)",
+    "absolute_date": "2026-11-15",
+    "type": "Reel/Video",
+    "url": "https://www.instagram.com/mariamgreyrx/reel/DfxoGGyRZc3/"
+  },
+  "ig_days_since_latest": 4,
+  "ig_median_gap_days": 2.5,
+  "ig_screenshot_path": "screenshots/mariam-grey-pharmacy_instagram.png",
+  "blog_url": "https://mariamgrey.com/blog/",
+  "blog_last_post_date": "2026-07-10",
+  "blog_posts_last_90_days": 0,
+  "marketing_titles_found": "NONE_FOUND (no public team page on mariamgrey.com; /about lists no team members or marketing/growth/content titles)",
+  "hiring_marketing_role": "NO (no careers page on mariamgrey.com)",
+  "need_score": 4,
+  "score_flags": "NO_OR_STALE_BLOG_90D (+2) | NO_MARKETING_TITLE_ON_TEAM (+2)",
+  "qualified": true,
+  "signal_categories": [
+    "blog",
+    "team"
+  ],
+  "unique_offer": "Nigerian online pharmacy pairing OTC/prescription delivery across 13 states with virtual doctor consults and home lab tests.",
+  "closest_overlap": "TBD_PHASE_5",
+  "pitch_hook": "Mariam Grey Pharmacy won a $10K Standard Chartered Women in Tech grant in October 2026, yet its blog has gone silent since 2026-07-10 (0 posts in 90 days) and its site lists no marketing or growth lead.",
+  "evidence_paths": "evidence/phase2/mariam_grey_pharmacy_0b87f46eba.md | evidence/phase2/q_mariam_grey_b8.json | evidence/phase4/mariam-grey-pharmacy_home.md | evidence/phase4/mariam-grey-pharmacy_about.md | evidence/phase4/mariam-grey-pharmacy_blog.md | evidence/phase4/mariam-grey-pharmacy_ig_scrape.md | evidence/phase4/mariam-grey-pharmacy_ig_interact.json | evidence/phase4/mariam-grey-pharmacy_ig_stop.json | screenshots/mariam-grey-pharmacy_instagram.png"
+}

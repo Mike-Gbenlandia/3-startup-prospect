@@ -1,0 +1,52 @@
+{
+  "retrievalDate": "2026-11-27",
+  "slug": "proc360",
+  "poolEntry": {
+    "name": "Proc360",
+    "website": "https://proc360.1879techhub.com/",
+    "tier": "C",
+    "status": "VERIFIED",
+    "round_type_exact": "Grant (Standard Chartered Foundation Women in Tech Accelerator Nigeria Cycle 7)",
+    "amount": "$10K",
+    "announced_date": "2026-10-02",
+    "investors": "Standard Chartered Foundation",
+    "hq_location": "Nigeria",
+    "funding_confidence": "CONFIRMED_2_SOURCES",
+    "source_urls": [
+      "https://www.startuplist.africa/funding/proc360-grant-10k-usd-ae59694",
+      "https://businessday.ng/brands-advertising/article/standard-chartered-foundation-women-in-tech-accelerator-winners-in-nigeria-announced/",
+      "https://herimpactafrica.com/five-nigerian-women-founders-receive-50000-to-scale-technology-businesses/"
+    ],
+    "evidence_paths": [
+      "evidence/phase2/proc360_9566ad2831.md",
+      "evidence/phase2/q_proc360_b8.json"
+    ],
+    "batch_number": 8
+  },
+  "resolvedWebsite": "https://proc360.1879techhub.com/",
+  "searchCandidates": [],
+  "scrapedPages": {
+    "home": {
+      "url": "https://proc360.1879techhub.com/",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/proc360_home.md",
+      "jsonPath": "evidence/phase4/proc360_home.json"
+    }
+  },
+  "socialLinksFoundOnSite": {
+    "instagram": [],
+    "linkedin": [],
+    "twitter": []
+  },
+  "instagramAudit": {
+    "status": "NO_IG_FOUND",
+    "url": "NOT_FOUND"
+  },
+  "evidencePaths": [
+    "evidence/phase2/proc360_9566ad2831.md",
+    "evidence/phase2/q_proc360_b8.json",
+    "evidence/phase4/proc360_home.json",
+    "evidence/phase4/proc360_home.md"
+  ]
+}

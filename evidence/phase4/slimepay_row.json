@@ -1,0 +1,70 @@
+{
+  "slug": "slimepay",
+  "name": "Slimepay",
+  "website": "https://slimepay.com/",
+  "industry": "Fintech / Cross-border & Crypto-to-Naira Payments",
+  "city": "Port Harcourt",
+  "what_they_do": "Cross-border and crypto-to-naira payment platform enabling Nigerian freelancers and merchants to receive international payments, PayPal, and 15+ crypto networks with instant NGN bank settlement.",
+  "recent_activity": "2026-09-30: Won $35K Stellar Community Fund SCF #45 Build Award (https://bitcoinke.io/2026/10/stellar-community-fund-45) | 2026-06-26: Published merchant international payments blog post (https://slimepay.com/blog/your-customer-has-money-your-business-just-can-t-accept-it) | 2026-04-29: Posted crypto-to-Naira conversion reel on Instagram (https://www.instagram.com/slimepayfinance/reel/DXth3sADUYu/)",
+  "tier": "C",
+  "round_type": "Grant (Stellar Community Fund SCF #45 Build Award)",
+  "amount": "$35K",
+  "funding_date": "2026-09-30",
+  "investors": "Stellar Community Fund",
+  "funding_sources": "https://www.startuplist.africa/funding/slimepay-grant-35k-usd-84f0d27 | https://bitcoinke.io/2026/10/stellar-community-fund-45 | https://slimepay.com/",
+  "funding_confidence": "CONFIRMED_2_SOURCES",
+  "founder_or_marketing_contact": "support@slimepay.com; https://www.linkedin.com/company/slimepay-finance",
+  "instagram_url": "https://www.instagram.com/slimepayfinance/",
+  "ig_status": "OK",
+  "ig_followers": "213",
+  "ig_post_1": {
+    "raw_timestamp_text": "2026-04-29 (April 29, 2026 in DOM; skipped 3 pinned posts 2026-04-24, 2026-03-17, 2026-04-23)",
+    "absolute_date": "2026-04-29",
+    "type": "Reel/Video",
+    "url": "https://www.instagram.com/slimepayfinance/reel/DXth3sADUYu/"
+  },
+  "ig_post_2": {
+    "raw_timestamp_text": "2026-04-15 (April 15, 2026 in DOM)",
+    "absolute_date": "2026-04-15",
+    "type": "Reel/Video",
+    "url": "https://www.instagram.com/slimepayfinance/reel/DXKdPdLDigN/"
+  },
+  "ig_post_3": {
+    "raw_timestamp_text": "2026-04-08 (April 08, 2026 in DOM)",
+    "absolute_date": "2026-04-08",
+    "type": "Reel/Video",
+    "url": "https://www.instagram.com/slimepayfinance/reel/DW4bvnyjt2W/"
+  },
+  "ig_post_4": {
+    "raw_timestamp_text": "2026-04-06 (April 05, 2026 in DOM)",
+    "absolute_date": "2026-04-06",
+    "type": "Reel/Video",
+    "url": "https://www.instagram.com/slimepayfinance/reel/DWx4avBDRzI/"
+  },
+  "ig_post_5": {
+    "raw_timestamp_text": "2026-04-02 (April 02, 2026 in DOM)",
+    "absolute_date": "2026-04-02",
+    "type": "Reel/Video",
+    "url": "https://www.instagram.com/slimepayfinance/reel/DWo6G_sDX0u/"
+  },
+  "ig_days_since_latest": 214,
+  "ig_median_gap_days": 5.5,
+  "ig_screenshot_path": "screenshots/slimepay_instagram.png",
+  "blog_url": "https://slimepay.com/blog",
+  "blog_last_post_date": "2026-06-26",
+  "blog_posts_last_90_days": 0,
+  "marketing_titles_found": "NONE_FOUND (no public team page on slimepay.com; IG reel captions reference an unnamed brand designer)",
+  "hiring_marketing_role": "NO (no careers page on slimepay.com)",
+  "need_score": 6,
+  "score_flags": "IG_STALE_30D (+2) | NO_OR_STALE_BLOG_90D (+2) | NO_MARKETING_TITLE_ON_TEAM (+2)",
+  "qualified": true,
+  "signal_categories": [
+    "Instagram",
+    "blog",
+    "team"
+  ],
+  "unique_offer": "Crypto-to-Naira and PayPal conversion platform with merchant checkout SDK built in Port Harcourt.",
+  "closest_overlap": "TBD_PHASE_5",
+  "pitch_hook": "Slimepay won a $35K Stellar Community Fund award on 2026-09-30, yet @slimepayfinance has been silent on Instagram since 2026-04-29 (214 days) and its blog has had no posts since 2026-06-26.",
+  "evidence_paths": "evidence/phase2/q_slimepay_b9.json | evidence/phase1/hy_sl_ng_blockchain_2026.md | evidence/phase4/slimepay_home.md | evidence/phase4/slimepay_blog.md | evidence/phase4/slimepay_ig_scrape.md | evidence/phase4/slimepay_ig_interact.json | evidence/phase4/slimepay_ig_stop.json | screenshots/slimepay_instagram.png"
+}

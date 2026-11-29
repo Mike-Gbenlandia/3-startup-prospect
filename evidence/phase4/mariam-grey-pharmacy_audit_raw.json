@@ -1,0 +1,200 @@
+{
+  "retrievalDate": "2026-11-27",
+  "slug": "mariam-grey-pharmacy",
+  "poolEntry": {
+    "name": "Mariam Grey Pharmacy",
+    "website": "https://mariamgrey.com/",
+    "tier": "C",
+    "status": "VERIFIED",
+    "round_type_exact": "Grant (Standard Chartered Foundation Women in Tech Accelerator Nigeria Cycle 7)",
+    "amount": "$10K",
+    "announced_date": "2026-10-03",
+    "investors": "Standard Chartered Foundation",
+    "hq_location": "Nigeria",
+    "funding_confidence": "CONFIRMED_2_SOURCES",
+    "source_urls": [
+      "https://www.startuplist.africa/funding/mariam-grey-pharmacy-grant-10k-usd-dc37247",
+      "https://techpoint.africa/brandpress/standard-chartered-foundation-women-in-tech-accelerator-winners-in-nigeria-announced/",
+      "https://mariamgrey.com/"
+    ],
+    "evidence_paths": [
+      "evidence/phase2/mariam_grey_pharmacy_0b87f46eba.md",
+      "evidence/phase2/q_mariam_grey_b8.json"
+    ],
+    "batch_number": 8
+  },
+  "resolvedWebsite": "https://mariamgrey.com/",
+  "searchCandidates": [],
+  "scrapedPages": {
+    "home": {
+      "url": "https://mariamgrey.com/",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/mariam-grey-pharmacy_home.md",
+      "jsonPath": "evidence/phase4/mariam-grey-pharmacy_home.json"
+    },
+    "about": {
+      "url": "https://mariamgrey.com/about",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/mariam-grey-pharmacy_about.md",
+      "jsonPath": "evidence/phase4/mariam-grey-pharmacy_about.json"
+    },
+    "blog": {
+      "url": "https://mariamgrey.com/blog",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/mariam-grey-pharmacy_blog.md",
+      "jsonPath": "evidence/phase4/mariam-grey-pharmacy_blog.json"
+    }
+  },
+  "socialLinksFoundOnSite": {
+    "instagram": [
+      "https://www.instagram.com/mariamgreyrx/"
+    ],
+    "linkedin": [
+      "https://www.linkedin.com/company/mariam-grey-pharmacy/"
+    ],
+    "twitter": [
+      "https://www.twitter.com/mariamgreyrx"
+    ]
+  },
+  "instagramAudit": {
+    "status": "OK",
+    "url": "https://www.instagram.com/mariamgreyrx/",
+    "screenshotPath": "screenshots/mariam-grey-pharmacy_instagram.png",
+    "mdText": "# mariamgrey (@mariamgreyrx)\n\n💊 your trusted digital pharmacy \n⏰ Open Daily: 9am-9pm \n📍 Q-mall shopping complex,beach gate road, lekki\n🔗Order & Consult:  linktr.ee/mariamgreypharm\n\n7,187 followers · 464 following\n\nLinks: https://www.linktr.ee/mariamgreypharm\n\n## Recent posts\n\n- [hydrated smarter, not harder. One stick = 2–3x more hydration than water alone. Perfect for busy days, workouts, travel…](https://instagram.com/p/DNwC9DPWJ2a) · 2025-08-24 · 3 likes · 0 comments\n- [hydrated smarter, not harder. One stick = 2–3x more hydration than water alone. Perfect for busy days, workouts, travel…](https://instagram.com/p/DNwC80aWAUU) · 2025-08-24 · 4 likes · 0 comments\n- [Stay hydrated smarter, not harder. One stick = 2–3x more hydration than water alone. Perfect for busy days, workouts, t…](https://instagram.com/p/DNwC6wQ2PqV) · 2025-08-24 · 4 likes · 0 comments\n- [Tired of checking one pharmacy after another for your medication? Let us help you find it. No need to keep trekking Tir…](https://instagram.com/p/DgLfXB9xaGd) · 2026-11-25 · 2 likes · 1 comments · 47 views\n- [Tired of checking one pharmacy after another for your medication? Let us help you find it. At @mariamgreyrx , you can c…](https://instagram.com/p/DgLewrwx1MZ) · 2026-11-25 · 1 likes · 0 comments\n- [Healthcare is stressful enough. Getting the care you need shouldn’t be. From medicines and doctor consultations to home…](https://instagram.com/p/DgI1nCGR-lr) · 2026-11-24 · 2 likes · 0 comments · 15 views\n- [MEN, YOU DESERVE TO BE CELEBRATED, NOT JUST COUNTED ON. Today, we celebrate you. Not just for what you provide, the pro…](https://instagram.com/p/Df62qAxxtGk) · 2026-11-19 · 2 likes · 0 comments\n- [Dear man, the bills can wait. But when did you last feel confident in the bedroom? 👀 Between rent, school fees, busine…](https://instagram.com/p/DfxoGGyRZc3) · 2026-11-15 · 2 likes · 0 comments · 18 views\n- [When last did you check your blood sugar? And no, feeling fine isn’t a reason to skip it. One of the tricky things abou…](https://instagram.com/p/DfuIwxgRQJc) · 2026-11-14 · 3 likes · 0 comments\n- [YOU CAN TAKE CARE OF EVERYONE AND STILL BE NEGLECTING YOURSELF. When was the last time you checked on your own health?…](https://instagram.com/p/DfriqEsRM9v) · 2026-11-13 · 2 likes · 0 comments\n- [He’s expected to provide. Protect. Perform. But who told him he’s not allowed to struggle? The pressure to make money.…](https://instagram.com/p/DfnVfECSF5J) · 2026-11-11 · 2 likes · 0 comments\n- [Want to see your medicine before you pay for it? Now you can. With Mariam Grey Pay on Pickup, you pay only the delivery…](https://instagram.com/p/DfUsHgxsgiS) · 2026-11-04 · 3 likes · 0 comments\n",
+    "interactParsed": {
+      "title": "mariamgrey (@mariamgreyrx) • Instagram photos and videos",
+      "url": "https://www.instagram.com/mariamgreyrx/",
+      "bodyText": "Log In\nSign Up\nmariamgreyrx\n7,187 followers\n464 following\nmariamgrey\nmariamgreyrx\n💊 your trusted digital pharmacy\n⏰ Open Daily: 9am-9pm\n📍 Q-mall shopping complex,beach gate road, lekki\n🔗Order &... \nmore\nlinktr.ee/mariamgreypharm and 1 more\nSkincare!\nJoin Community!\nBartholion Cyst\nCOVID-19\nSkin\nPromo\nTravel health\nVitamins\nDelivery\nHome\nShow more posts from mariamgreyrx\nMeta\nAbout\nBlog\nJobs\nHelp\nAPI\nPrivacy\nConsumer Health Privacy\nTerms\nLocations\nPopular\nInstagram Lite\nMeta AI\nMuse\nThreads\nContact Uploading & Non-Users\nMeta Verified\nEnglish\nAfrikaans\nالعربية\nČeština\nDansk\nDeutsch\nΕλληνικά\nEnglish\nEnglish (UK)\nEspañol (España)\nEspañol\nفارسی\nSuomi\nFrançais\nעברית\nBahasa Indonesia\nItaliano\n日本語\n한국어\nBahasa Melayu\nNorsk\nNederlands\nPolski\nPortuguês (Brasil)\nPortuguês (Portugal)\nРусский\nSvenska\nภาษาไทย\nFilipino\nTürkçe\n中文(简体)\n中文(台灣)\nবাংলা\nગુજરાતી\nहिन्दी\nHrvatski\nMagyar\nಕನ್ನಡ\nമലയാളം\nमराठी\nनेपाली\nਪੰਜਾਬੀ\nසිංහල\nSlovenčina\nதமிழ்\nతెలుగు\nاردو\nTiếng Việt\n中文(香港)\nБългарски\nFrançais (Canada)\nRomână\nСрпски\nУкраїнська\n© 2026 Instagram from Meta\nSee photos, videos and more from mariamgreyrx\nSign up and never miss a post from mariamgreyrx.\nSign up\nLog in",
+      "domData": {
+        "posts": [
+          {
+            "href": "/mariamgreyrx/p/DNwC9DPWJ2a/",
+            "imgAlt": "Photo by mariamgrey on August 24, 2025.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          },
+          {
+            "href": "/mariamgreyrx/p/DNwC80aWAUU/",
+            "imgAlt": "Photo by mariamgrey on August 24, 2025.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          },
+          {
+            "href": "/mariamgreyrx/p/DNwC6wQ2PqV/",
+            "imgAlt": "Photo by mariamgrey on August 24, 2025.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          },
+          {
+            "href": "/mariamgreyrx/reel/DgLfXB9xaGd/",
+            "imgAlt": "Video by mariamgrey on November 25, 2026. May be an image of one or more people, dress and text.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/mariamgreyrx/p/DgLewrwx1MZ/",
+            "imgAlt": "Photo by mariamgrey on November 25, 2026. May be an image of text.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          },
+          {
+            "href": "/mariamgreyrx/reel/DgI1nCGR-lr/",
+            "imgAlt": "Video by mariamgrey on November 24, 2026. May be an image of medicine and text.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/mariamgreyrx/p/Df62qAxxtGk/",
+            "imgAlt": "Photo by mariamgrey on November 19, 2026. May be a graphic of one or more people, beard, poster, magazine and text.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          },
+          {
+            "href": "/mariamgreyrx/reel/DfxoGGyRZc3/",
+            "imgAlt": "Video by mariamgrey on November 15, 2026. May be an image of thermostat and text.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/mariamgreyrx/p/DfuIwxgRQJc/",
+            "imgAlt": "Photo by mariamgrey on November 14, 2026. May be an image of poster and text.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          },
+          {
+            "href": "/mariamgreyrx/p/DfriqEsRM9v/",
+            "imgAlt": "Photo by mariamgrey on November 13, 2026. May be a graphic of one or more people, poster, card, magazine and text.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          },
+          {
+            "href": "/mariamgreyrx/p/DfnVfECSF5J/",
+            "imgAlt": "Photo by mariamgrey on November 11, 2026. May be an image of one or more people, beard, biceps, people bodybuilding, people standing and text.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          },
+          {
+            "href": "/mariamgreyrx/p/DfUsHgxsgiS/",
+            "imgAlt": "Photo by mariamgrey on November 04, 2026. May be an image of phone, car, card and text.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          }
+        ],
+        "extLinks": [
+          "https://www.threads.com/@mariamgreyrx?xmt=AQG0KqfSNTEIbDwfiuTf2WqiKrz6k8HorGY9N2uRIeAUILY"
+        ],
+        "loginWall": false
+      }
+    },
+    "allIgLinksFound": [
+      "https://www.instagram.com/mariamgreyrx/"
+    ]
+  },
+  "evidencePaths": [
+    "evidence/phase2/mariam_grey_pharmacy_0b87f46eba.md",
+    "evidence/phase2/q_mariam_grey_b8.json",
+    "evidence/phase4/mariam-grey-pharmacy_home.json",
+    "evidence/phase4/mariam-grey-pharmacy_home.md",
+    "evidence/phase4/mariam-grey-pharmacy_about.json",
+    "evidence/phase4/mariam-grey-pharmacy_about.md",
+    "evidence/phase4/mariam-grey-pharmacy_blog.json",
+    "evidence/phase4/mariam-grey-pharmacy_blog.md",
+    "evidence/phase4/mariam-grey-pharmacy_ig_scrape.json",
+    "evidence/phase4/mariam-grey-pharmacy_ig_scrape.md",
+    "evidence/phase4/mariam-grey-pharmacy_ig_interact.json",
+    "evidence/phase4/mariam-grey-pharmacy_ig_stop.json"
+  ]
+}

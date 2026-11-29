@@ -1,0 +1,227 @@
+{
+  "retrievalDate": "2026-11-27",
+  "slug": "eha-clinics",
+  "poolEntry": {
+    "name": "EHA Clinics",
+    "website": "https://www.eha.ng/",
+    "tier": "C",
+    "status": "VERIFIED",
+    "round_type_exact": "Capital Reinvestment / Pre-Series A Impact Investment",
+    "amount": "$1.25M",
+    "announced_date": "2026-07-28",
+    "investors": "EHA Impact Ventures (EIV)",
+    "hq_location": "Abuja, Nigeria",
+    "funding_confidence": "CONFIRMED_2_SOURCES",
+    "source_urls": [
+      "https://www.eha.ng/blog/eha-clinics-receives-1-25mllion-capital-reinvestment-from-eha-impact-ventures",
+      "https://www.eha.ventures/post/eiv-reinvests-in-eha-clinics-to-strengthen-maternal-care-and-expand-healthcare-access-in-nigeria",
+      "https://trustur.ai/news/ng/2026/07/31/eha-impact-ventures-reinvests-125m-in-eha-clinics-as-government-and-vc-debts-fil/7cd14aad-3738-4347-926f-89deb24ebe1e/"
+    ],
+    "evidence_paths": [
+      "evidence/phase2/eha_clinics_b10.md",
+      "evidence/phase2/q_eha_clinics_b10.json",
+      "evidence/phase2/q_eha_stage_b10.json"
+    ],
+    "notes": "Received $1.25M capital reinvestment from EHA Impact Ventures on 2026-07-28 at Insights Learning Forum 2026 in Abuja; confirmed pre-Series A (no Series A closed yet).",
+    "batch_number": 10
+  },
+  "resolvedWebsite": "https://www.eha.ng/",
+  "searchCandidates": [],
+  "scrapedPages": {
+    "home": {
+      "url": "https://www.eha.ng/",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/eha-clinics_home.md",
+      "jsonPath": "evidence/phase4/eha-clinics_home.json"
+    },
+    "about": {
+      "url": "https://www.eha.ng/about-us",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/eha-clinics_about.md",
+      "jsonPath": "evidence/phase4/eha-clinics_about.json"
+    },
+    "team": {
+      "url": "https://www.eha.ng/team/eha-clinics-communications",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/eha-clinics_team.md",
+      "jsonPath": "evidence/phase4/eha-clinics_team.json"
+    },
+    "blog": {
+      "url": "https://www.eha.ng/blog",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/eha-clinics_blog.md",
+      "jsonPath": "evidence/phase4/eha-clinics_blog.json"
+    },
+    "careers": {
+      "url": "https://www.eha.ng/careers",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/eha-clinics_careers.md",
+      "jsonPath": "evidence/phase4/eha-clinics_careers.json"
+    }
+  },
+  "socialLinksFoundOnSite": {
+    "instagram": [
+      "https://www.instagram.com/ehaclinics/"
+    ],
+    "linkedin": [
+      "https://www.linkedin.com/company/13024990/"
+    ],
+    "twitter": [
+      "https://twitter.com/EHAClinics"
+    ]
+  },
+  "instagramAudit": {
+    "status": "OK",
+    "url": "https://www.instagram.com/ehaclinics/",
+    "screenshotPath": "screenshots/eha-clinics_instagram.png",
+    "mdText": "# EHA Clinics (@ehaclinics)\n\nLeading Primary Healthcare Provider in Nigeria. #JCIAccredited\n📍Abuja, Lagos, and Kano, Nigeria.\n🏥 Walk-in or book a Telehealth consultation\n\n6,068 followers · 94 following\n\nLinks: https://www.linktree.com/ehaclinics\n\n## Recent posts\n\n- [Protecting you is part of caring for you. 💙 With reports of unauthorized use of our name, we've created these quick st…](https://instagram.com/p/DTSnoCViC4i) · 2026-01-09 · 23 likes · 1 comments\n- [Have you scheduled your annual health check-up this year? 🩺 It’s a small step that can have a big impact on your long-…](https://instagram.com/p/DIblFsFu1sT) · 2025-04-14 · 31 likes · 5 comments\n- [Last week, the @seeabuja team visited our Lugbe clinic and we gave them a tour of the facility. They were particularly…](https://instagram.com/p/CqTKsU-Iwvd) · 2023-03-27 · 504 likes · 21 comments · 43,177 views\n- [Ask most people what ₦65,000 can do for them, and the answers come quickly: food for the house, fuel for the car, suppl…](https://instagram.com/p/DgPF-glPS4a) · 2026-11-27 · 6 likes · 0 comments\n- [At EHA Clinics, delivering quality healthcare goes beyond what happens in the consultation room. It also takes thoughtf…](https://instagram.com/p/DgMiuUuiJn9) · 2026-11-26 · 17 likes · 0 comments\n- [Like many of us, the Agbejules had gotten used to doing health checks the way they'd always been done. Then they came i…](https://instagram.com/p/DgKPMQwNzkV) · 2026-11-25 · 15 likes · 0 comments · 340 views\n- [Have you had the EHA Clinics' experience? It is comprehensive healthcare with a JCI-certified standard of care. To ever…](https://instagram.com/p/DgIV-kNNy_N) · 2026-11-24 · 4 likes · 0 comments\n- [In Nigeria today, self-medication is becoming more common every year. This leads to Antimicrobial Resistance (AMR), cau…](https://instagram.com/p/DgFp80HCIRH) · 2026-11-23 · 5 likes · 0 comments\n- [The most dangerous moment in healthcare isn’t always in the operating room. Sometimes, it’s the 30 seconds after a pati…](https://instagram.com/p/Df9zaEMNeEX) · 2026-11-20 · 4 likes · 0 comments\n- [Medicines are meant to help us get better. But what happens when they stop working? This Antimicrobial Resistance (AMR)…](https://instagram.com/p/Df7b3Xxtixn) · 2026-11-19 · 7 likes · 0 comments\n- [This International Men’s Day, the theme is “The Future Is Everyone.” It reminds us that nobody carries the future alone…](https://instagram.com/p/Df7TUR6N_O_) · 2026-11-19 · 11 likes · 0 comments · 206 views\n- [The most expensive health plan is the one you start after you get sick. 💸 Most of us treat healthcare like a fire exti…](https://instagram.com/p/Df4Sij2DXTi) · 2026-11-18 · 8 likes · 0 comments\n",
+    "interactParsed": {
+      "title": "EHA Clinics (@ehaclinics) • Instagram photos and videos",
+      "url": "https://www.instagram.com/ehaclinics/",
+      "bodyText": "Log In\nSign Up\nehaclinics\n6,068 followers\n94 following\nEHA Clinics\nLeading Primary Healthcare Provider in Nigeria. #JCIAccredited\n📍Abuja, Lagos, and Kano, Nigeria.\n🏥 Walk-in or book a... \nmore\nlinktree.com/ehaclinics and 3 more\nEBOLA\nAbout Us\nOur Memberships\nWebinars\nAccreditations\nREACH\nOur Locations\nOur Heroes\nHMO Partners\nClient Feeback\nShow more posts from ehaclinics\nMeta\nAbout\nBlog\nJobs\nHelp\nAPI\nPrivacy\nConsumer Health Privacy\nTerms\nLocations\nPopular\nInstagram Lite\nMeta AI\nMuse\nThreads\nContact Uploading & Non-Users\nMeta Verified\nEnglish\nAfrikaans\nالعربية\nČeština\nDansk\nDeutsch\nΕλληνικά\nEnglish\nEnglish (UK)\nEspañol (España)\nEspañol\nفارسی\nSuomi\nFrançais\nעברית\nBahasa Indonesia\nItaliano\n日本語\n한국어\nBahasa Melayu\nNorsk\nNederlands\nPolski\nPortuguês (Brasil)\nPortuguês (Portugal)\nРусский\nSvenska\nภาษาไทย\nFilipino\nTürkçe\n中文(简体)\n中文(台灣)\nবাংলা\nગુજરાતી\nहिन्दी\nHrvatski\nMagyar\nಕನ್ನಡ\nമലയാളം\nमराठी\nनेपाली\nਪੰਜਾਬੀ\nසිංහල\nSlovenčina\nதமிழ்\nతెలుగు\nاردو\nTiếng Việt\n中文(香港)\nБългарски\nFrançais (Canada)\nRomână\nСрпски\nУкраїнська\n© 2026 Instagram from Meta\nSee photos, videos and more from ehaclinics\nSign up and never miss a post from ehaclinics.\nSign up\nLog in",
+      "domData": {
+        "posts": [
+          {
+            "href": "/ehaclinics/p/DTSnoCViC4i/",
+            "imgAlt": "Photo by EHA Clinics on January 09, 2026.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          },
+          {
+            "href": "/ehaclinics/p/DIblFsFu1sT/",
+            "imgAlt": "Photo by EHA Clinics on April 14, 2025.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          },
+          {
+            "href": "/ehaclinics/reel/CqTKsU-Iwvd/",
+            "imgAlt": "Video by EHA Clinics on March 27, 2023.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/ehaclinics/p/DgPF-glPS4a/",
+            "imgAlt": "Photo by EHA Clinics on November 26, 2026.",
+            "svgs": [
+              "Carousel"
+            ],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": true
+          },
+          {
+            "href": "/ehaclinics/p/DgMiuUuiJn9/",
+            "imgAlt": "Photo by EHA Clinics on November 25, 2026. May be an image of text.",
+            "svgs": [
+              "Carousel"
+            ],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": true
+          },
+          {
+            "href": "/ehaclinics/reel/DgKPMQwNzkV/",
+            "imgAlt": "Video by EHA Clinics on November 25, 2026. May be a meme of one or more people, poster, magazine and text.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/ehaclinics/p/DgIV-kNNy_N/",
+            "imgAlt": "Photo by EHA Clinics on November 24, 2026. May be a graphic of poster, magazine and text.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          },
+          {
+            "href": "/ehaclinics/p/DgFp80HCIRH/",
+            "imgAlt": "Photo by EHA Clinics on November 23, 2026.",
+            "svgs": [
+              "Carousel"
+            ],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": true
+          },
+          {
+            "href": "/moojheedar/p/Df9zaEMNeEX/",
+            "imgAlt": "Photo by Ms Quintessential on November 20, 2026. May be an image of stethoscope, hospital and text.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          },
+          {
+            "href": "/ehaclinics/p/Df7b3Xxtixn/",
+            "imgAlt": "Photo by EHA Clinics on November 19, 2026. May be an image of poster and text.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          },
+          {
+            "href": "/ehaclinics/reel/Df7TUR6N_O_/",
+            "imgAlt": "Video by EHA Clinics on November 19, 2026. May be an image of one or more people, people standing, hospital and text.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/ehaclinics/p/Df4Sij2DXTi/",
+            "imgAlt": "Photo by EHA Clinics on November 18, 2026.",
+            "svgs": [
+              "Carousel"
+            ],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": true
+          }
+        ],
+        "extLinks": [],
+        "loginWall": false
+      }
+    },
+    "allIgLinksFound": [
+      "https://www.instagram.com/ehaclinics/"
+    ]
+  },
+  "evidencePaths": [
+    "evidence/phase2/eha_clinics_b10.md",
+    "evidence/phase2/q_eha_clinics_b10.json",
+    "evidence/phase2/q_eha_stage_b10.json",
+    "evidence/phase4/eha-clinics_home.json",
+    "evidence/phase4/eha-clinics_home.md",
+    "evidence/phase4/eha-clinics_about.json",
+    "evidence/phase4/eha-clinics_about.md",
+    "evidence/phase4/eha-clinics_team.json",
+    "evidence/phase4/eha-clinics_team.md",
+    "evidence/phase4/eha-clinics_blog.json",
+    "evidence/phase4/eha-clinics_blog.md",
+    "evidence/phase4/eha-clinics_careers.json",
+    "evidence/phase4/eha-clinics_careers.md",
+    "evidence/phase4/eha-clinics_ig_scrape.json",
+    "evidence/phase4/eha-clinics_ig_scrape.md",
+    "evidence/phase4/eha-clinics_ig_interact.json",
+    "evidence/phase4/eha-clinics_ig_stop.json"
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "retrievalDate": "2026-11-27",
+  "slug": "slimepay",
+  "poolEntry": {
+    "name": "Slimepay",
+    "website": "https://slimepay.com/",
+    "tier": "C",
+    "status": "VERIFIED",
+    "round_type_exact": "Grant (Stellar Community Fund SCF #45 Build Award)",
+    "amount": "$35K",
+    "announced_date": "2026-09-30",
+    "investors": "Stellar Community Fund",
+    "hq_location": "Port Harcourt, Nigeria",
+    "funding_confidence": "CONFIRMED_2_SOURCES",
+    "source_urls": [
+      "https://www.startuplist.africa/funding/slimepay-grant-35k-usd-84f0d27",
+      "https://bitcoinke.io/2026/10/stellar-community-fund-45",
+      "https://slimepay.com/"
+    ],
+    "evidence_paths": [
+      "evidence/phase2/q_slimepay_b9.json",
+      "evidence/phase1/hy_sl_ng_blockchain_2026.md"
+    ],
+    "batch_number": 9
+  },
+  "resolvedWebsite": "https://slimepay.com/",
+  "searchCandidates": [],
+  "scrapedPages": {
+    "home": {
+      "url": "https://slimepay.com/",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/slimepay_home.md",
+      "jsonPath": "evidence/phase4/slimepay_home.json"
+    },
+    "blog": {
+      "url": "https://slimepay.com/blog",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/slimepay_blog.md",
+      "jsonPath": "evidence/phase4/slimepay_blog.json"
+    }
+  },
+  "socialLinksFoundOnSite": {
+    "instagram": [
+      "https://www.instagram.com/slimepayfinance/"
+    ],
+    "linkedin": [],
+    "twitter": [
+      "https://x.com/slimepayfin_ltd"
+    ]
+  },
+  "instagramAudit": {
+    "status": "OK",
+    "url": "https://www.instagram.com/slimepayfinance/",
+    "screenshotPath": "screenshots/slimepay_instagram.png",
+    "mdText": "# Slimepay (@slimepayfinance)\n\nSecured platform to convert your cryptocurrency to naira, hassle-free.\nSign up 👇🏽 and get started at Slimepay.com\n\n213 followers · 39 following\n\nLinks: https://www.slimepay.com\n\n## Recent posts\n\n- [You can actually be unfortunate for 365 days… and sometimes, it’s not your fault. Your client is not the problem. How y…](https://instagram.com/p/DXhVSadjLNb) · 2026-04-24 · 261 likes · 14 comments · 4,485 views\n- [Your account didn’t get frozen because someone hates you, it’s automation. AML systems flag unusual activity instantly,…](https://instagram.com/p/DV-cq9uCL_1) · 2026-03-17 · 20 likes · 1 comments · 164 views\n- [You’re losing money every time you receive payments internationally… Getting paid globally shouldn’t be complicated. Wi…](https://instagram.com/p/DXeHrikDRpM) · 2026-04-23 · 71 likes · 3 comments · 1,018 views\n- [What if you could convert your crypto to Naira at the best rates and still earn additional tokens that you can withdraw…](https://instagram.com/p/DXth3sADUYu) · 2026-04-29 · 7 likes · 0 comments · 88 views\n- [We will work on him 😂😂 #slimepayfinance](https://instagram.com/p/DXKdPdLDigN) · 2026-04-15 · 15 likes · 0 comments · 234 views\n- [Say hello to our brand designer 😊 #slimepayfinance #fintech #crypto #naira](https://instagram.com/p/DW4bvnyjt2W) · 2026-04-08 · 11 likes · 2 comments · 128 views\n- [The best way to start your week? Start with Slimepay today... No delays, your plans move with your money... Sign up wit…](https://instagram.com/p/DWx4avBDRzI) · 2026-04-06 · 11 likes · 1 comments · 86 views\n- [We took Slimepay out to its users and it was quite an experience. We met new users and conducted extensive onboarding.…](https://instagram.com/p/DWo6G_sDX0u) · 2026-04-02 · 11 likes · 1 comments · 125 views\n- [Thank you to everyone who showed up at our booth,we had a great time @TechUP Port Harcourt because of you. #slimepay #f…](https://instagram.com/p/DWk_kS-DYKr) · 2026-04-01 · 13 likes · 1 comments · 61 views\n- [Use slimepay to do your transaction](https://instagram.com/p/DWb38OYDYS7) · 2026-03-28 · 9 likes · 0 comments · 52 views\n- [‎For 2 years I thought the only way to make money in crypto was trading or airdrops… until I realized something: every…](https://instagram.com/p/DVxhRWBiNdY) · 2026-03-12 · 15 likes · 1 comments · 118 views\n- [Two years ago I trusted a crypto payout app… until one morning my account showed “under review.” That moment taught me…](https://instagram.com/p/DVqzbGOCPC1) · 2026-03-09 · 18 likes · 1 comments · 124 views\n",
+    "interactParsed": {
+      "title": "Slimepay (@slimepayfinance) • Instagram photos and videos",
+      "url": "https://www.instagram.com/slimepayfinance/",
+      "bodyText": "Log In\nSign Up\nslimepayfinance\n213 followers\n39 following\nSlimepay\nSecured platform to convert your cryptocurrency to naira, hassle-free.\nSign up 👇🏽 and get started at Slimepay.com\nslimepay.com\nUsers Feedback\nRebranding 🎊\nShow more posts from slimepayfinance\nMeta\nAbout\nBlog\nJobs\nHelp\nAPI\nPrivacy\nConsumer Health Privacy\nTerms\nLocations\nPopular\nInstagram Lite\nMeta AI\nMuse\nThreads\nContact Uploading & Non-Users\nMeta Verified\nEnglish\nAfrikaans\nالعربية\nČeština\nDansk\nDeutsch\nΕλληνικά\nEnglish\nEnglish (UK)\nEspañol (España)\nEspañol\nفارسی\nSuomi\nFrançais\nעברית\nBahasa Indonesia\nItaliano\n日本語\n한국어\nBahasa Melayu\nNorsk\nNederlands\nPolski\nPortuguês (Brasil)\nPortuguês (Portugal)\nРусский\nSvenska\nภาษาไทย\nFilipino\nTürkçe\n中文(简体)\n中文(台灣)\nবাংলা\nગુજરાતી\nहिन्दी\nHrvatski\nMagyar\nಕನ್ನಡ\nമലയാളം\nमराठी\nनेपाली\nਪੰਜਾਬੀ\nසිංහල\nSlovenčina\nதமிழ்\nతెలుగు\nاردو\nTiếng Việt\n中文(香港)\nБългарски\nFrançais (Canada)\nRomână\nСрпски\nУкраїнська\n© 2026 Instagram from Meta\nSee photos, videos and more from slimepayfinance\nSign up and never miss a post from slimepayfinance.\nSign up\nLog in",
+      "domData": {
+        "posts": [
+          {
+            "href": "/firdaousisiaq/reel/DXhVSadjLNb/",
+            "imgAlt": "Video by Firdaous Isiaq on April 24, 2026.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/iamlaminecisse/reel/DV-cq9uCL_1/",
+            "imgAlt": "Video by Lamine Cisse Ekezie on March 16, 2026.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/slimepayfinance/reel/DXeHrikDRpM/",
+            "imgAlt": "Video by Slimepay on April 23, 2026.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/slimepayfinance/reel/DXth3sADUYu/",
+            "imgAlt": "Video by Slimepay on April 29, 2026.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/slimepayfinance/reel/DXKdPdLDigN/",
+            "imgAlt": "Video by Slimepay on April 15, 2026.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/slimepayfinance/reel/DW4bvnyjt2W/",
+            "imgAlt": "Video by Slimepay on April 08, 2026.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/slimepayfinance/reel/DWx4avBDRzI/",
+            "imgAlt": "Video by Slimepay on April 05, 2026.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/slimepayfinance/reel/DWo6G_sDX0u/",
+            "imgAlt": "Video by Slimepay on April 02, 2026.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/slimepayfinance/reel/DWk_kS-DYKr/",
+            "imgAlt": "Video by Slimepay on March 31, 2026.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/realmentalk2/reel/DWb38OYDYS7/",
+            "imgAlt": "Video by RealMenTalk on March 28, 2026.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/iamlaminecisse/reel/DVxhRWBiNdY/",
+            "imgAlt": "Video by Lamine Cisse Ekezie on March 11, 2026.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/iamlaminecisse/reel/DVqzbGOCPC1/",
+            "imgAlt": "Video by Lamine Cisse Ekezie on March 09, 2026.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          }
+        ],
+        "extLinks": [],
+        "loginWall": false
+      }
+    },
+    "allIgLinksFound": [
+      "https://www.instagram.com/slimepayfinance/"
+    ]
+  },
+  "evidencePaths": [
+    "evidence/phase2/q_slimepay_b9.json",
+    "evidence/phase1/hy_sl_ng_blockchain_2026.md",
+    "evidence/phase4/slimepay_home.json",
+    "evidence/phase4/slimepay_home.md",
+    "evidence/phase4/slimepay_blog.json",
+    "evidence/phase4/slimepay_blog.md",
+    "evidence/phase4/slimepay_ig_scrape.json",
+    "evidence/phase4/slimepay_ig_scrape.md",
+    "evidence/phase4/slimepay_ig_interact.json",
+    "evidence/phase4/slimepay_ig_stop.json"
+  ]
+}

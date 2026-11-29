@@ -1,0 +1,61 @@
+{
+  "retrievalDate": "2026-11-27",
+  "slug": "jenzy",
+  "poolEntry": {
+    "name": "Jenzy",
+    "website": "https://www.jenzy.com/",
+    "tier": "C",
+    "status": "VERIFIED",
+    "round_type_exact": "Early Venture Equity (round stage unspecified)",
+    "amount": "Not disclosed",
+    "announced_date": "2026-09-29",
+    "investors": "Kili Ventures",
+    "hq_location": "Ifo, Ogun State, Nigeria",
+    "funding_confidence": "CONFIRMED_2_SOURCES",
+    "source_urls": [
+      "https://www.startuplist.africa/funding/jenzy-venture-undisclosed-573b766",
+      "https://www.startuplist.africa/startups/jenzy",
+      "https://african-startups.com/news/funding/kili-ventures-makes-fourth-investment-backing-african-b2b-payments-startup-jenzy/",
+      "https://www.jenzy.com/"
+    ],
+    "evidence_paths": [
+      "evidence/phase2/jenzy_184c002b6f.md",
+      "evidence/phase2/jenzy_sl_b9.md",
+      "evidence/phase2/q_jenzy_b9.json",
+      "evidence/phase2/q_jenzy_site_b9.json"
+    ],
+    "batch_number": 9
+  },
+  "resolvedWebsite": "https://www.jenzy.com/",
+  "searchCandidates": [],
+  "scrapedPages": {
+    "home": {
+      "url": "https://www.jenzy.com/",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/jenzy_home.md",
+      "jsonPath": "evidence/phase4/jenzy_home.json"
+    }
+  },
+  "socialLinksFoundOnSite": {
+    "instagram": [],
+    "linkedin": [
+      "https://www.linkedin.com/company/jenzy-pay/?viewAsMember=true"
+    ],
+    "twitter": [
+      "https://x.com/jenzyhq"
+    ]
+  },
+  "instagramAudit": {
+    "status": "NO_IG_FOUND",
+    "url": "NOT_FOUND"
+  },
+  "evidencePaths": [
+    "evidence/phase2/jenzy_184c002b6f.md",
+    "evidence/phase2/jenzy_sl_b9.md",
+    "evidence/phase2/q_jenzy_b9.json",
+    "evidence/phase2/q_jenzy_site_b9.json",
+    "evidence/phase4/jenzy_home.json",
+    "evidence/phase4/jenzy_home.md"
+  ]
+}

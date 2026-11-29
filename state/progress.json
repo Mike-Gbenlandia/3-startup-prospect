@@ -1,5 +1,5 @@
 {
-  "phase": "PHASE_3",
+  "phase": "PHASE_4",
   "phase_status": "IN_PROGRESS",
   "counts": {
     "funding": {
@@ -8,9 +8,10 @@
     },
     "audit": {
       "DROPPED": 270,
-      "DONE": 65,
+      "DONE": 70,
       "BLOCKED": 1,
-      "PENDING": 56
+      "IN_PROGRESS": 5,
+      "PENDING": 46
     },
     "total_candidates": 392
   },
@@ -19,6 +20,6 @@
     "step": null,
     "open_session_ids": []
   },
-  "next_action": "Continue Phase 3 audit",
-  "last_updated": "2026-11-28T06:10:37.233Z"
+  "next_action": "Audit Batch 14 (nearpays, eha-clinics, trade-lenda, airsmat, pewbeam)",
+  "last_updated": "2026-11-29T09:11:10.044Z"
 }
