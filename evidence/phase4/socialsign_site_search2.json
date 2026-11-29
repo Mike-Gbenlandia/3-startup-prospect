@@ -1,0 +1,41 @@
+{
+  "httpStatus": 200,
+  "success": true,
+  "data": {
+    "web": [
+      {
+        "url": "https://conference.smedan.gov.ng/pitch/socialsign",
+        "title": "SocialSign Technologies · Zero to 100 - National MSME Conference",
+        "description": "# SocialSign Technologies\nSocialSign built Ada, a lifelike digital signer that adds sign language to the videos, live streams and websites people already use.",
+        "position": 1
+      },
+      {
+        "url": "https://www.instagram.com/reel/Dewz2EUphE4/",
+        "title": "The content is already there. We're making it accessible. 🤟🏾 I'm ...",
+        "description": "SocialSign is changing that. We bring Ada, a lifelike digital sign language interpreter, into content people already watch, from YouTube and TikTok to live ...",
+        "position": 2
+      },
+      {
+        "url": "https://www.facebook.com/groups/456477388858373/posts/1867555921083839/",
+        "title": "Nigerian Software Developers",
+        "description": "... SocialSign (sign language technology, 30 million naira) and MamaAlert (women's digital healthcare, 20 million naira). Which of these ideas ...",
+        "position": 3
+      },
+      {
+        "url": "https://msmeafricaonline.com/anambra-digital-tribe-empowers-msmes-with-n90-million-equipment-grants/",
+        "title": "Anambra Digital Tribe Empowers MSMEs with N90 Million Equipment ...",
+        "description": "Samuel Ayomide Shonubi of SocialSign came second, receiving N30 million for his sign language technology solution aimed at improving ...",
+        "position": 4
+      },
+      {
+        "url": "https://github.com/imlocle/jobdating/blob/master/companylist.py",
+        "title": "jobdating/companylist.py at master",
+        "description": "... SocialSign.in', 'SocialToaster', 'Socialatom Ventures', 'Socialbakers', 'Sociall', 'Society Nine', 'Society for Human Resource Management', 'Society of ...",
+        "position": 5,
+        "category": "github"
+      }
+    ]
+  },
+  "id": "01a22760-82dc-71e2-b0eb-11d43dd8500d",
+  "creditsUsed": 2
+}

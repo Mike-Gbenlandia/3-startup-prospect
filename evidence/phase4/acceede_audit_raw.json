@@ -1,0 +1,81 @@
+{
+  "retrievalDate": "2026-11-27",
+  "slug": "acceede",
+  "poolEntry": {
+    "name": "Acceede",
+    "website": "https://acceede.com/",
+    "tier": "C",
+    "status": "VERIFIED",
+    "round_type_exact": "Grant / Innovation Prize (Wema Bank Hackaholics 7.0)",
+    "amount": "NGN 40M",
+    "announced_date": "2026-11-06",
+    "investors": "Wema Bank",
+    "hq_location": "Nigeria",
+    "funding_confidence": "CONFIRMED_2_SOURCES",
+    "source_urls": [
+      "https://guardian.ng/technology/tech/wema-bank-awards-n300m-to-11-innovators-at-hackaholics-7-0/",
+      "https://techbuild.africa/wema-%e2%82%a6300m-11-nigerian-startups-hackaholics-7/"
+    ],
+    "evidence_paths": [
+      "evidence/phase2/guardian_hackaholics7.md",
+      "evidence/phase2/wema_hackaholics7.md",
+      "evidence/phase2/search_hackaholics7_sites.json"
+    ],
+    "notes": "Founder Emmanuel Adeboje; Startup/Ideathon 1st runner-up (NGN 40M) at Hackaholics 7.0.",
+    "batch_number": 18
+  },
+  "resolvedWebsite": "https://acceede.com/",
+  "searchCandidates": [],
+  "scrapedPages": {
+    "home": {
+      "url": "https://acceede.com/",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/acceede_home.md",
+      "jsonPath": "evidence/phase4/acceede_home.json"
+    },
+    "about": {
+      "url": "https://acceede.com/about",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/acceede_about.md",
+      "jsonPath": "evidence/phase4/acceede_about.json"
+    },
+    "blog": {
+      "url": "https://acceede.com/blog",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/acceede_blog.md",
+      "jsonPath": "evidence/phase4/acceede_blog.json"
+    },
+    "careers": {
+      "url": "https://acceede.com/careers",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/acceede_careers.md",
+      "jsonPath": "evidence/phase4/acceede_careers.json"
+    }
+  },
+  "socialLinksFoundOnSite": {
+    "instagram": [],
+    "linkedin": [],
+    "twitter": []
+  },
+  "instagramAudit": {
+    "status": "NO_IG_FOUND",
+    "url": "NOT_FOUND"
+  },
+  "evidencePaths": [
+    "evidence/phase2/guardian_hackaholics7.md",
+    "evidence/phase2/wema_hackaholics7.md",
+    "evidence/phase2/search_hackaholics7_sites.json",
+    "evidence/phase4/acceede_home.json",
+    "evidence/phase4/acceede_home.md",
+    "evidence/phase4/acceede_about.json",
+    "evidence/phase4/acceede_about.md",
+    "evidence/phase4/acceede_blog.json",
+    "evidence/phase4/acceede_blog.md",
+    "evidence/phase4/acceede_careers.json",
+    "evidence/phase4/acceede_careers.md"
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "retrievalDate": "2026-11-27",
+  "slug": "smartel-agritech",
+  "poolEntry": {
+    "name": "Smartel Agritech",
+    "website": "NOT_FOUND",
+    "tier": "C",
+    "status": "VERIFIED",
+    "round_type_exact": "Equity-free prize (Wema Bank / NSIA 4.0)",
+    "amount": "$4K",
+    "announced_date": "2026-10-24",
+    "investors": "Wema Bank / NSIA Prize for Innovation 4.0",
+    "hq_location": "Nigeria",
+    "funding_confidence": "CONFIRMED_2_SOURCES",
+    "source_urls": [
+      "https://www.startuplist.africa/funding/smartel-agritech-equity-free-prize-4000-usd-61bf6d0",
+      "https://businessday.ng/news/article/nsia-awards-275000-to-nigerian-startups-come-again-foods-leads-winners"
+    ],
+    "evidence_paths": [
+      "evidence/phase2/sl_smartel.md",
+      "evidence/phase2/nsia_bd_b7.md"
+    ],
+    "batch_number": 18
+  },
+  "resolvedWebsite": "https://www.smartelco.org/",
+  "searchCandidates": [
+    {
+      "url": "https://www.instagram.com/smartelglobal/?hl=en",
+      "title": "Smartel Agri Tech (@smartelglobal) · Kigali",
+      "description": "For a limited period, Smartel Agritech is offering 15% off all greenhouse construction projects as part of our Year-End Greenhouse Construction Offer. Offer ..."
+    },
+    {
+      "url": "https://www.linkedin.com/company/smartel-agritech",
+      "title": "Smartel Agritech",
+      "description": "Smartel Agritech. Technology, Information and Internet. Building Climate Resilient Food Systems Powered by AI & IoT. Follow."
+    },
+    {
+      "url": "https://www.smartelco.org/",
+      "title": "Smartel",
+      "description": "About Us · Tech + Product · Our Impact. Learn More. Menu. The Smartel Way. We are not farmers or Greenhouse manufacturers our ... © 2024 Smartel Agritech Inc."
+    },
+    {
+      "url": "https://www.facebook.com/p/Smartel-Agri-Tech-61562279649895/",
+      "title": "Smartel Agri Tech | Jos",
+      "description": "For a limited period, Smartel Agritech is offering 15% off all greenhouse construction projects as part of our Year- End Greenhouse Construction Offer."
+    },
+    {
+      "url": "https://www.instagram.com/reel/DPRs9sGiIty/",
+      "title": "#smartel in Jos, Nigeria"
+    }
+  ],
+  "scrapedPages": {
+    "home": {
+      "url": "https://www.smartelco.org/",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/smartel-agritech_home.md",
+      "jsonPath": "evidence/phase4/smartel-agritech_home.json"
+    },
+    "about": {
+      "url": "https://www.smartelco.org/about",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/smartel-agritech_about.md",
+      "jsonPath": "evidence/phase4/smartel-agritech_about.json"
+    }
+  },
+  "socialLinksFoundOnSite": {
+    "instagram": [
+      "https://www.instagram.com/smartelglobal/"
+    ],
+    "linkedin": [
+      "https://www.linkedin.com/company/smartel-agritech/"
+    ],
+    "twitter": []
+  },
+  "instagramAudit": {
+    "status": "OK",
+    "url": "https://www.instagram.com/smartelglobal/",
+    "screenshotPath": "screenshots/smartel-agritech_instagram.png",
+    "mdText": "# Smartel Agri Tech (@smartelglobal)\n\n🌍Building Climate-smart Ag-tech solutions powered by AI & IoT\n🤝Backed By Google & The World Food Programme\n\n3,392 followers · 20 following\n\nLinks: https://www.smartelco.org\n\n## Recent posts\n\n- [And now, we're Grand Prize Winners of the 2026 GoGettaz Prize! 🏆🌍 What a journey. From 4,000+ credible applications……](https://instagram.com/p/Dc-VHLJIVdT) · 2026-09-07 · 328 likes · 52 comments\n- [WE HAVE WON THE 2026 GLOBAL CITIZEN GRAND PRIZE 🏆 This is a reminder that our work to empower communities and inspire…](https://instagram.com/p/DcOf39aCHAw) · 2026-08-19 · 269 likes · 33 comments\n- [Introducing our latest product, The NFT Hydroponic Grow Tower! 🌱 🚀 Built for modern horticulture production, this inn…](https://instagram.com/p/DF4jGyAoj1h) · 2025-02-10 · 487 likes · 76 comments\n- [Today, our Kigali demo site is full! 🌱 We’re hosting over 100 guests at Smartel AgriTech Kigali to see what the future…](https://instagram.com/p/DgSUjnSIsni) · 2026-11-28 · 0 comments\n- [A quick look of our farm and the different hydroponic systems we use at Smartel AgriTech. 🌱 #SmartelAgriTech #Hydropon…](https://instagram.com/p/DgRotQtoWFM) · 2026-11-28 · 125 likes · 1 comments · 2,467 views\n- [And it still needs much less water than any data center🤩🤷🏽‍♀️ #smartel #hydroponics #sustainablefarming #agritech](https://instagram.com/p/DgQAYVyB949) · 2026-11-27 · 102 likes · 2 comments · 1,532 views\n- [We are pleased to share that our Founder and CEO, @smartisrael_ , will be speaking at the 2026 YouthConnekt Summit in K…](https://instagram.com/p/DgJ57eno2rS) · 2026-11-25 · 2 comments\n- [Which would you love to explore: a vertical grow tower or a flatbed system? Ever wondered how hydroponic nutrients are…](https://instagram.com/p/DgJ7dHLopRC) · 2026-11-25 · 35 likes · 2 comments\n- [Join us for the Smartel Demo Farm Tour in Kigali! Come explore modern farming firsthand and discover how farming techno…](https://instagram.com/p/DgHUF-MIHRC) · 2026-11-24 · 69 likes · 0 comments\n- [Our 3-month-old pepper farm is developing beautifully, with healthy fruit clusters forming across the plants. 🍃](https://instagram.com/p/Df9A-ZnhEpU) · 2026-11-20 · 133 likes · 2 comments · 2,752 views\n- [Early in the morning, sneaking a peek at the leafy greenhouse before harvesting. #smartel #hydroponics #sustainablefarm…](https://instagram.com/p/Df6g8BlIdTS) · 2026-11-19 · 0 comments · 277 views\n- [Thinking about starting a greenhouse farm or expanding your existing farm? Here’s an opportunity to get your project st…](https://instagram.com/p/Df6cgLLouOm) · 2026-11-19 · 0 comments\n",
+    "interactParsed": {
+      "title": "Smartel Agri Tech (@smartelglobal) • Instagram photos and videos",
+      "url": "https://www.instagram.com/smartelglobal/",
+      "bodyText": "Log In\nSign Up\nsmartelglobal\n3,393 followers\n20 following\nSmartel Agri Tech\n🌍Building Climate-smart Ag-tech solutions powered by AI & IoT\n🤝Backed By Google & The World Food Programme\nsmartelco.org and 3 more\nTeam Building\nCommunity\nOur Projects\nShow more posts from smartelglobal\nMeta\nAbout\nBlog\nJobs\nHelp\nAPI\nPrivacy\nConsumer Health Privacy\nTerms\nLocations\nPopular\nInstagram Lite\nMeta AI\nMuse\nThreads\nContact Uploading & Non-Users\nMeta Verified\nEnglish\nAfrikaans\nالعربية\nČeština\nDansk\nDeutsch\nΕλληνικά\nEnglish\nEnglish (UK)\nEspañol (España)\nEspañol\nفارسی\nSuomi\nFrançais\nעברית\nBahasa Indonesia\nItaliano\n日本語\n한국어\nBahasa Melayu\nNorsk\nNederlands\nPolski\nPortuguês (Brasil)\nPortuguês (Portugal)\nРусский\nSvenska\nภาษาไทย\nFilipino\nTürkçe\n中文(简体)\n中文(台灣)\nবাংলা\nગુજરાતી\nहिन्दी\nHrvatski\nMagyar\nಕನ್ನಡ\nമലയാളം\nमराठी\nनेपाली\nਪੰਜਾਬੀ\nසිංහල\nSlovenčina\nதமிழ்\nతెలుగు\nاردو\nTiếng Việt\n中文(香港)\nБългарски\nFrançais (Canada)\nRomână\nСрпски\nУкраїнська\n© 2026 Instagram from Meta\nSee photos, videos and more from smartelglobal\nSign up and never miss a post from smartelglobal.\nSign up\nLog in",
+      "domData": {
+        "posts": [
+          {
+            "href": "/smartelglobal/p/Dc-VHLJIVdT/",
+            "imgAlt": "Photo by Smartel Agri Tech on September 06, 2026. May be an image of poster, banner and magazine.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          },
+          {
+            "href": "/smartelglobal/p/DcOf39aCHAw/",
+            "imgAlt": "Photo by Smartel Agri Tech on August 19, 2026.",
+            "svgs": [
+              "Carousel"
+            ],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": true
+          },
+          {
+            "href": "/smartelglobal/reel/DF4jGyAoj1h/",
+            "imgAlt": "Video by Smartel Agri Tech on February 09, 2025.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/smartelglobal/p/DgSUjnSIsni/",
+            "imgAlt": "Photo by Smartel Agri Tech on November 28, 2026. May be an image of magazine, poster, outdoors and text.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          },
+          {
+            "href": "/smartelglobal/reel/DgRotQtoWFM/",
+            "imgAlt": "Video by Smartel Agri Tech on November 27, 2026. May be an image of vegetable, plant and text.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/smartelglobal/reel/DgQAYVyB949/",
+            "imgAlt": "Video by Smartel Agri Tech on November 27, 2026. May be an image of cold frame, vegetable, plant and text.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/smartelglobal/p/DgJ57eno2rS/",
+            "imgAlt": "Photo by Smartel Agri Tech on November 25, 2026. May be a graphic of poster, magazine and text.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          },
+          {
+            "href": "/smartelglobal/p/DgJ7dHLopRC/",
+            "imgAlt": "Photo by Smartel Agri Tech on November 24, 2026. May be a graphic of collard greens, poster, magazine, herb and text.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          },
+          {
+            "href": "/smartelglobal/p/DgHUF-MIHRC/",
+            "imgAlt": "Photo by Smartel Agri Tech on November 23, 2026. May be an image of vegetable, poster, magazine and text.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          },
+          {
+            "href": "/smartelglobal/reel/Df9A-ZnhEpU/",
+            "imgAlt": "Video by Smartel Agri Tech on November 19, 2026. May be an image of tomato, plant and text.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/smartelglobal/reel/Df6g8BlIdTS/",
+            "imgAlt": "Video by Smartel Agri Tech on November 18, 2026. May be an image of cold frame, plant and text.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/smartelglobal/p/Df6cgLLouOm/",
+            "imgAlt": "Photo by Smartel Agri Tech on November 18, 2026. May be an image of poster, plant and text.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          }
+        ],
+        "extLinks": [],
+        "loginWall": false
+      }
+    },
+    "allIgLinksFound": [
+      "https://www.instagram.com/smartelglobal/"
+    ]
+  },
+  "evidencePaths": [
+    "evidence/phase2/sl_smartel.md",
+    "evidence/phase2/nsia_bd_b7.md",
+    "evidence/phase4/smartel-agritech_site_search.json",
+    "evidence/phase4/smartel-agritech_home.json",
+    "evidence/phase4/smartel-agritech_home.md",
+    "evidence/phase4/smartel-agritech_about.json",
+    "evidence/phase4/smartel-agritech_about.md",
+    "evidence/phase4/smartel-agritech_ig_scrape.json",
+    "evidence/phase4/smartel-agritech_ig_scrape.md",
+    "evidence/phase4/smartel-agritech_ig_interact.json",
+    "evidence/phase4/smartel-agritech_ig_stop.json"
+  ]
+}

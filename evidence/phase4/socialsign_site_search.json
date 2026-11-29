@@ -1,0 +1,37 @@
+{
+  "httpStatus": 200,
+  "success": true,
+  "data": {
+    "web": [
+      {
+        "url": "https://conference.smedan.gov.ng/pitch/socialsign",
+        "title": "SocialSign Technologies · Zero to 100 - National MSME Conference",
+        "description": "A digital sign language interpreter for videos and live streams. SocialSign built Ada, a lifelike digital signer that adds sign language to the videos, ...",
+        "position": 1
+      },
+      {
+        "url": "https://www.instagram.com/reel/Dfg7ymCRAmI/",
+        "title": "Consider this your official invitation from your host to the National MSME ...",
+        "position": 2
+      },
+      {
+        "url": "https://www.facebook.com/thenextafrica/posts/wema-bank-has-unveiled-21-finalists-for-the-seventh-edition-of-hackaholics-its-i/1107403375397544/",
+        "title": "Wema Bank has unveiled 21 finalists for the seventh edition ...",
+        "description": "The selected startups are Dynalimb, Harthiq, Acceede, Vhorde, URI, Trarrk, SocialSign, RaverPay, All-Arbitrates, CitizensGage, Craft-Planet, ...",
+        "position": 3
+      },
+      {
+        "url": "https://www.facebook.com/61559071581288/videos/congratulations-to-our-top-10-finalists-in-the-pitch-competition-at-the-national/1678576833885300/",
+        "title": "National MSME Conference 2026 Top 10 Finalists Pitch in Lagos 9-10 ...",
+        "position": 4
+      },
+      {
+        "url": "https://www.instagram.com/reel/DeoiLj5oRDY/",
+        "title": "Like Zainab the winner of last year's pitch competition, a pitch video of 1.5 ...",
+        "position": 5
+      }
+    ]
+  },
+  "id": "01a2275f-60ae-746a-9c63-341558d946a7",
+  "creditsUsed": 2
+}

@@ -1,0 +1,93 @@
+{
+  "retrievalDate": "2026-11-27",
+  "slug": "socialsign",
+  "poolEntry": {
+    "name": "SocialSign",
+    "website": "NOT_FOUND",
+    "tier": "C",
+    "status": "VERIFIED",
+    "round_type_exact": "Grant / Innovation Prize (Wema Bank Hackaholics 7.0)",
+    "amount": "NGN 30M",
+    "announced_date": "2026-11-06",
+    "investors": "Wema Bank",
+    "hq_location": "Nigeria",
+    "funding_confidence": "CONFIRMED_2_SOURCES",
+    "source_urls": [
+      "https://guardian.ng/technology/tech/wema-bank-awards-n300m-to-11-innovators-at-hackaholics-7-0/",
+      "https://techbuild.africa/wema-%e2%82%a6300m-11-nigerian-startups-hackaholics-7/"
+    ],
+    "evidence_paths": [
+      "evidence/phase2/guardian_hackaholics7.md",
+      "evidence/phase2/wema_hackaholics7.md"
+    ],
+    "batch_number": 18
+  },
+  "resolvedWebsite": "https://conference.smedan.gov.ng/pitch/socialsign",
+  "searchCandidates": [
+    {
+      "url": "https://conference.smedan.gov.ng/pitch/socialsign",
+      "title": "SocialSign Technologies · Zero to 100 - National MSME Conference",
+      "description": "A digital sign language interpreter for videos and live streams. SocialSign built Ada, a lifelike digital signer that adds sign language to the videos, ..."
+    },
+    {
+      "url": "https://www.instagram.com/reel/Dfg7ymCRAmI/",
+      "title": "Consider this your official invitation from your host to the National MSME ..."
+    },
+    {
+      "url": "https://www.facebook.com/thenextafrica/posts/wema-bank-has-unveiled-21-finalists-for-the-seventh-edition-of-hackaholics-its-i/1107403375397544/",
+      "title": "Wema Bank has unveiled 21 finalists for the seventh edition ...",
+      "description": "The selected startups are Dynalimb, Harthiq, Acceede, Vhorde, URI, Trarrk, SocialSign, RaverPay, All-Arbitrates, CitizensGage, Craft-Planet, ..."
+    },
+    {
+      "url": "https://www.facebook.com/61559071581288/videos/congratulations-to-our-top-10-finalists-in-the-pitch-competition-at-the-national/1678576833885300/",
+      "title": "National MSME Conference 2026 Top 10 Finalists Pitch in Lagos 9-10 ..."
+    },
+    {
+      "url": "https://www.instagram.com/reel/DeoiLj5oRDY/",
+      "title": "Like Zainab the winner of last year's pitch competition, a pitch video of 1.5 ..."
+    }
+  ],
+  "scrapedPages": {
+    "home": {
+      "url": "https://conference.smedan.gov.ng/pitch/socialsign",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/socialsign_home.md",
+      "jsonPath": "evidence/phase4/socialsign_home.json"
+    },
+    "about": {
+      "url": "https://conference.smedan.gov.ng/about",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/socialsign_about.md",
+      "jsonPath": "evidence/phase4/socialsign_about.json"
+    },
+    "blog": {
+      "url": "https://conference.smedan.gov.ng/media",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/socialsign_blog.md",
+      "jsonPath": "evidence/phase4/socialsign_blog.json"
+    }
+  },
+  "socialLinksFoundOnSite": {
+    "instagram": [],
+    "linkedin": [],
+    "twitter": []
+  },
+  "instagramAudit": {
+    "status": "NO_IG_FOUND",
+    "url": "NOT_FOUND"
+  },
+  "evidencePaths": [
+    "evidence/phase2/guardian_hackaholics7.md",
+    "evidence/phase2/wema_hackaholics7.md",
+    "evidence/phase4/socialsign_site_search.json",
+    "evidence/phase4/socialsign_home.json",
+    "evidence/phase4/socialsign_home.md",
+    "evidence/phase4/socialsign_about.json",
+    "evidence/phase4/socialsign_about.md",
+    "evidence/phase4/socialsign_blog.json",
+    "evidence/phase4/socialsign_blog.md"
+  ]
+}

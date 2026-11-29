@@ -1,0 +1,223 @@
+{
+  "retrievalDate": "2026-11-27",
+  "slug": "varsity-scape",
+  "poolEntry": {
+    "name": "Varsity Scape",
+    "website": "NOT_FOUND",
+    "tier": "C",
+    "status": "VERIFIED",
+    "round_type_exact": "Accelerator Winner (UNDP Get Ready 4 timbuktoo EdTech Top 10)",
+    "amount": "Undisclosed (Top 10 winner; previously $100K Mastercard Foundation EdTech Fellowship Cohort 3)",
+    "announced_date": "2026-07-01",
+    "investors": "UNDP timbuktoo EdTech Hub",
+    "hq_location": "Nigeria",
+    "funding_confidence": "CONFIRMED_2_SOURCES",
+    "source_urls": [
+      "https://www.ngmorningreport.com/p/nigerian-edtech-startup-wins-10000",
+      "https://cchub.africa/nigerias-data-entry-academy-wins-first-place-at-undps-timbuktoo-edtech-competition/"
+    ],
+    "evidence_paths": [
+      "evidence/phase2/timbuktoo_ngmorning.md",
+      "evidence/phase2/data_entry_cchub_8b18c7e9d9.md",
+      "evidence/phase2/search_varsity_scape.json"
+    ],
+    "notes": "Founded by Daniel Idiare; placed 6th among top 10 winners out of 1,429 applicants at UNDP Get Ready 4 timbuktoo EdTech pitch event on 2026-07-01.",
+    "batch_number": 17
+  },
+  "resolvedWebsite": "https://varsityscape.com/",
+  "searchCandidates": [
+    {
+      "url": "https://varsityscape.com/",
+      "title": "VarsityScape, a platform where young people thrive",
+      "description": "Learn real skills, find your people, and turn ambition into work that matters, VarsityScape, a platform where young people thrive. Join thousands of young ..."
+    },
+    {
+      "url": "https://www.facebook.com/varsityscape/videos/the-future-of-education-in-nigeria-isnt-coming-its-already-hereand-when-you-have/3703282469808401/",
+      "title": "The future of education in Nigeria isn't coming. It's already here. And when ...",
+      "description": "VarsityScape, partnering with TWL and the Entrepreneurship and Research Development Centre at KASU … of many AI and digital skills lab across ..."
+    },
+    {
+      "url": "https://www.instagram.com/p/C4zuFCXKY0J/",
+      "title": "VarsityScape | Youth Skills | 💙🤝🏾 _ _ _ #coursecreationtips # ...",
+      "description": "Come with me as one of the team members and also campus ambassador for Varsity scape to attend the 37th conference of the committee of vice ..."
+    },
+    {
+      "url": "https://old.varsityscape.com/terms-of-service/",
+      "title": "Terms of Service​ - VarsityScape | Academy Operating System",
+      "description": "VarsityScape owns and operates the website, mobile applications, online services, digital platforms, email at contact@varsityscape.com."
+    },
+    {
+      "url": "https://www.linkedin.com/posts/danielidiare_varsityscape-highereducation-edtech-activity-7496921702111756289-ZCTn",
+      "title": "Daniel Idiare's Post",
+      "description": "I am honored to be part of this initiative, Varsity scape to the world . Like · Reply · 1 Reaction 2 Reactions. Sam Obi (CPFM) 2mo. Report ..."
+    }
+  ],
+  "scrapedPages": {
+    "home": {
+      "url": "https://varsityscape.com/",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/varsity-scape_home.md",
+      "jsonPath": "evidence/phase4/varsity-scape_home.json"
+    }
+  },
+  "socialLinksFoundOnSite": {
+    "instagram": [
+      "https://www.instagram.com/varsityscapehq/"
+    ],
+    "linkedin": [
+      "https://www.linkedin.com/company/varsityscape"
+    ],
+    "twitter": [
+      "https://x.com/varsityscape"
+    ]
+  },
+  "instagramAudit": {
+    "status": "OK",
+    "url": "https://www.instagram.com/varsityscapehq/",
+    "screenshotPath": "screenshots/varsity-scape_instagram.png",
+    "mdText": "# VarsityScape | Youth Skills (@varsityscapehq)\n\nBuild skills the global market actually pays for💙\nOpportunity. Network. Careers. Community.\nJoin the future of learning👇🏽\n\n1,210 followers · 69 following\n\nLinks: https://www.linktr.ee/varsityscape\n\n## Recent posts\n\n- [Leading an international team? Designing the next big product for Africa? Mastering data science for healthcare? With V…](https://instagram.com/p/DdWCOWhiCF_) · 2026-09-16 · 10 likes · 0 comments\n- [Are you stuck in tutorial hell? Watching 50 hours of YouTube videos probably won’t get you a job if you never actually…](https://instagram.com/p/DZP-xiEoqoW) · 2026-06-06 · 54 likes · 0 comments\n- [Out of the 2 million people who wrote JAMB last month, more than 1.2 million will be left waiting. You don’t have to pu…](https://instagram.com/p/DZH2nhIonsU) · 2026-06-03 · 98 likes · 0 comments\n- [Meet Adejumo Adepeju, one of our amazing Campus Ambassadors at the University of Ibadan💙 From building confidence in c…](https://instagram.com/p/DgFSdyUCAtS) · 2026-11-23 · 9 likes · 1 comments\n- [Getting rejected before the interview? Your skills, CV or approach might be holding you back. Swipe through to discover…](https://instagram.com/p/Df3owieiLUY) · 2026-11-18 · 3 likes · 0 comments\n- [Hear from Abdullahi Babatunde of the University of Ibadan as he shares his thoughts and experience with the VarsityScap…](https://instagram.com/p/DfmmK-YCNEP) · 2026-11-11 · 9 likes · 0 comments\n- [Still waiting for admission? Or working and wishing you had a degree? 🎓 You can now study at the *University of Ilorin…](https://instagram.com/p/DflrqTsoj3O) · 2026-11-11 · 8 likes · 0 comments\n- [Communication is more than just words. For millions of people living with hearing impairments, being understood can mak…](https://instagram.com/p/DfZmtHmIhMR) · 2026-11-06 · 5 likes · 0 comments · 65 views\n- [Join VarsityScape for AI & The Future of Work as we explore how AI is transforming industries, the tools you can start…](https://instagram.com/p/DfXD53noUks) · 2026-11-05 · 3 likes · 0 comments\n- [The future of work is already here, and AI is changing the way we think, work, and do business. Are you ready to adapt,…](https://instagram.com/p/DfXDojVIL9n) · 2026-11-05 · 14 likes · 0 comments · 113 views\n- [UNIBEN VARSITYSCAPE CAMPUS ACTIVATION | STUDENT OUTREACH What was supposed to be a simple classroom announcement turned…](https://instagram.com/p/DfVBg4QCFVZ) · 2026-11-04 · 14 likes · 0 comments\n- [Your campus years can be more than lectures and exams. 🎓 The VarsityScape Campus Ambassador Programme is where student…](https://instagram.com/p/DfUb6wNIO72) · 2026-11-04 · 28 likes · 2 comments · 333 views\n",
+    "interactParsed": {
+      "title": "VarsityScape | Youth Skills (@varsityscapehq) • Instagram photos and videos",
+      "url": "https://www.instagram.com/varsityscapehq/",
+      "bodyText": "Log In\nSign Up\nvarsityscapehq\n1,209 followers\n69 following\nVarsityScape | Youth Skills\nBuild skills the global market actually pays for💙\nOpportunity. Network. Careers. Community.\nJoin the future of... \nmore\nlinktr.ee/varsityscape\nSocials\nPerfect For\nVS Updates\nVS App\nShow more posts from varsityscapehq\nMeta\nAbout\nBlog\nJobs\nHelp\nAPI\nPrivacy\nConsumer Health Privacy\nTerms\nLocations\nPopular\nInstagram Lite\nMeta AI\nMuse\nThreads\nContact Uploading & Non-Users\nMeta Verified\nEnglish\nAfrikaans\nالعربية\nČeština\nDansk\nDeutsch\nΕλληνικά\nEnglish\nEnglish (UK)\nEspañol (España)\nEspañol\nفارسی\nSuomi\nFrançais\nעברית\nBahasa Indonesia\nItaliano\n日本語\n한국어\nBahasa Melayu\nNorsk\nNederlands\nPolski\nPortuguês (Brasil)\nPortuguês (Portugal)\nРусский\nSvenska\nภาษาไทย\nFilipino\nTürkçe\n中文(简体)\n中文(台灣)\nবাংলা\nગુજરાતી\nहिन्दी\nHrvatski\nMagyar\nಕನ್ನಡ\nമലയാളം\nमराठी\nनेपाली\nਪੰਜਾਬੀ\nසිංහල\nSlovenčina\nதமிழ்\nతెలుగు\nاردو\nTiếng Việt\n中文(香港)\nБългарски\nFrançais (Canada)\nRomână\nСрпски\nУкраїнська\n© 2026 Instagram from Meta\nSee photos, videos and more from varsityscapehq\nSign up and never miss a post from varsityscapehq.\nSign up\nLog in",
+      "domData": {
+        "posts": [
+          {
+            "href": "/varsityscapehq/p/DdWCOWhiCF_/",
+            "imgAlt": "Photo by VarsityScape | Youth Skills on September 16, 2026.",
+            "svgs": [
+              "Carousel"
+            ],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": true
+          },
+          {
+            "href": "/varsityscapehq/reel/DZP-xiEoqoW/",
+            "imgAlt": "Video by VarsityScape | Youth Skills on June 06, 2026.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/varsityscapehq/reel/DZH2nhIonsU/",
+            "imgAlt": "Video by VarsityScape | Youth Skills on June 03, 2026.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/varsityscapehq/p/DgFSdyUCAtS/",
+            "imgAlt": "Photo by VarsityScape | Youth Skills on November 23, 2026.",
+            "svgs": [
+              "Carousel"
+            ],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": true
+          },
+          {
+            "href": "/varsityscapehq/p/Df3owieiLUY/",
+            "imgAlt": "Photo by VarsityScape | Youth Skills on November 17, 2026.",
+            "svgs": [
+              "Carousel"
+            ],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": true
+          },
+          {
+            "href": "/varsityscapehq/p/DfmmK-YCNEP/",
+            "imgAlt": "Photo by VarsityScape | Youth Skills on November 11, 2026.",
+            "svgs": [
+              "Carousel"
+            ],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": true
+          },
+          {
+            "href": "/varsityscapehq/p/DflrqTsoj3O/",
+            "imgAlt": "Photo by VarsityScape | Youth Skills on November 10, 2026. May be a graphic of screen, poster and text.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          },
+          {
+            "href": "/varsityscapehq/reel/DfZmtHmIhMR/",
+            "imgAlt": "Video by VarsityScape | Youth Skills on November 06, 2026. May be an image of one or more people, hospital and text.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/varsityscapehq/p/DfXD53noUks/",
+            "imgAlt": "Photo by VarsityScape | Youth Skills on November 05, 2026. May be an image of text.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          },
+          {
+            "href": "/varsityscapehq/reel/DfXDojVIL9n/",
+            "imgAlt": "Video by VarsityScape | Youth Skills on November 05, 2026. May be an image of text.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/oghogho_de_creator/p/DfVBg4QCFVZ/",
+            "imgAlt": "Photo by Oghogho De Creator🌹 on November 04, 2026.",
+            "svgs": [
+              "Carousel"
+            ],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": true
+          },
+          {
+            "href": "/varsityscapehq/reel/DfUb6wNIO72/",
+            "imgAlt": "Video by VarsityScape | Youth Skills on November 04, 2026. May be a graphic of poster, card, magazine and text.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          }
+        ],
+        "extLinks": [],
+        "loginWall": false
+      }
+    },
+    "allIgLinksFound": [
+      "https://www.instagram.com/varsityscapehq/"
+    ]
+  },
+  "evidencePaths": [
+    "evidence/phase2/timbuktoo_ngmorning.md",
+    "evidence/phase2/data_entry_cchub_8b18c7e9d9.md",
+    "evidence/phase2/search_varsity_scape.json",
+    "evidence/phase4/varsity-scape_site_search.json",
+    "evidence/phase4/varsity-scape_home.json",
+    "evidence/phase4/varsity-scape_home.md",
+    "evidence/phase4/varsity-scape_ig_scrape.json",
+    "evidence/phase4/varsity-scape_ig_scrape.md",
+    "evidence/phase4/varsity-scape_ig_interact.json",
+    "evidence/phase4/varsity-scape_ig_stop.json"
+  ]
+}

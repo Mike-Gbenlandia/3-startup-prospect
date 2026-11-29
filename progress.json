@@ -8,9 +8,9 @@
     },
     "audit": {
       "DROPPED": 270,
-      "DONE": 105,
+      "DONE": 110,
       "BLOCKED": 1,
-      "PENDING": 16
+      "PENDING": 11
     },
     "total_candidates": 392
   },
@@ -19,6 +19,6 @@
     "step": null,
     "open_session_ids": []
   },
-  "next_action": "Continue Phase 4 audit",
-  "last_updated": "2026-11-29T12:52:15.310Z"
+  "next_action": "Audit Batch 22 (neural-forge, nexa-ai, mamaalert, uri-social, vhorde)",
+  "last_updated": "2026-11-29T12:56:55.612Z"
 }

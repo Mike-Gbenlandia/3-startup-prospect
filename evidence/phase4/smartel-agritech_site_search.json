@@ -1,0 +1,39 @@
+{
+  "httpStatus": 200,
+  "success": true,
+  "data": {
+    "web": [
+      {
+        "url": "https://www.instagram.com/smartelglobal/?hl=en",
+        "title": "Smartel Agri Tech (@smartelglobal) · Kigali",
+        "description": "For a limited period, Smartel Agritech is offering 15% off all greenhouse construction projects as part of our Year-End Greenhouse Construction Offer. Offer ...",
+        "position": 1
+      },
+      {
+        "url": "https://www.linkedin.com/company/smartel-agritech",
+        "title": "Smartel Agritech",
+        "description": "Smartel Agritech. Technology, Information and Internet. Building Climate Resilient Food Systems Powered by AI & IoT. Follow.",
+        "position": 2
+      },
+      {
+        "url": "https://www.smartelco.org/",
+        "title": "Smartel",
+        "description": "About Us · Tech + Product · Our Impact. Learn More. Menu. The Smartel Way. We are not farmers or Greenhouse manufacturers our ... © 2024 Smartel Agritech Inc.",
+        "position": 3
+      },
+      {
+        "url": "https://www.facebook.com/p/Smartel-Agri-Tech-61562279649895/",
+        "title": "Smartel Agri Tech | Jos",
+        "description": "For a limited period, Smartel Agritech is offering 15% off all greenhouse construction projects as part of our Year- End Greenhouse Construction Offer.",
+        "position": 4
+      },
+      {
+        "url": "https://www.instagram.com/reel/DPRs9sGiIty/",
+        "title": "#smartel in Jos, Nigeria",
+        "position": 5
+      }
+    ]
+  },
+  "id": "01a2275d-e9f9-7211-a0a3-6cd8cfcb1db6",
+  "creditsUsed": 2
+}

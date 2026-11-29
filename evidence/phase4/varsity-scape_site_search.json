@@ -1,0 +1,40 @@
+{
+  "httpStatus": 200,
+  "success": true,
+  "data": {
+    "web": [
+      {
+        "url": "https://varsityscape.com/",
+        "title": "VarsityScape, a platform where young people thrive",
+        "description": "Learn real skills, find your people, and turn ambition into work that matters, VarsityScape, a platform where young people thrive. Join thousands of young ...",
+        "position": 1
+      },
+      {
+        "url": "https://www.facebook.com/varsityscape/videos/the-future-of-education-in-nigeria-isnt-coming-its-already-hereand-when-you-have/3703282469808401/",
+        "title": "The future of education in Nigeria isn't coming. It's already here. And when ...",
+        "description": "VarsityScape, partnering with TWL and the Entrepreneurship and Research Development Centre at KASU … of many AI and digital skills lab across ...",
+        "position": 2
+      },
+      {
+        "url": "https://www.instagram.com/p/C4zuFCXKY0J/",
+        "title": "VarsityScape | Youth Skills | 💙🤝🏾 _ _ _ #coursecreationtips # ...",
+        "description": "Come with me as one of the team members and also campus ambassador for Varsity scape to attend the 37th conference of the committee of vice ...",
+        "position": 3
+      },
+      {
+        "url": "https://old.varsityscape.com/terms-of-service/",
+        "title": "Terms of Service​ - VarsityScape | Academy Operating System",
+        "description": "VarsityScape owns and operates the website, mobile applications, online services, digital platforms, email at contact@varsityscape.com.",
+        "position": 4
+      },
+      {
+        "url": "https://www.linkedin.com/posts/danielidiare_varsityscape-highereducation-edtech-activity-7496921702111756289-ZCTn",
+        "title": "Daniel Idiare's Post",
+        "description": "I am honored to be part of this initiative, Varsity scape to the world . Like · Reply · 1 Reaction 2 Reactions. Sam Obi (CPFM) 2mo. Report ...",
+        "position": 5
+      }
+    ]
+  },
+  "id": "01a2275d-5c21-701e-ad40-e65f8585ef5c",
+  "creditsUsed": 2
+}
