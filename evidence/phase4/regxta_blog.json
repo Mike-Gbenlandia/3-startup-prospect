@@ -1,0 +1,49 @@
+{
+  "httpStatus": 200,
+  "success": true,
+  "data": {
+    "markdown": "[![logo](https://www.regxta.com/static/media/logo.8c9067258b5e2ea479c12234866aaac0.svg)](https://www.regxta.com/)\n\n- About![](https://www.regxta.com/static/media/chevron_big_down.cf8a414954846b8bc9a8170a5cf4241f.svg)\n- [Technology](https://www.regxta.com/technology)\n- Services![](https://www.regxta.com/static/media/chevron_big_down.cf8a414954846b8bc9a8170a5cf4241f.svg)\n- [Blog](https://www.regxta.com/blog)\n\n![](<Base64-Image-Removed>)\n\n# Blog\n\nStay in the Know: Get Engaged with Regxta's Informative Blog\n\n![](https://www.regxta.com/static/media/whitelogo.68d301b1bef7ff5f451a0a693d92b902.svg)\n\n# Connecting banking to customers in a new way\n\n# Company\n\n[About us](https://www.regxta.com/about-us) [Technology](https://www.regxta.com/technology)\n\n# Services\n\n[Digital Wallets](https://www.regxta.com/digital-wallets) [Savings & Loans](https://www.regxta.com/savings-and-loans) [Digital Monitoring](https://www.regxta.com/digital-monitoring) [Business Support](https://www.regxta.com/business-support) [Other Financial Services](https://www.regxta.com/other-financial-services)\n\n# Support\n\n[Help Center](https://www.regxta.com/blog#home) [Privacy](https://docs.google.com/document/d/1nBxWHuAn-uB0co6h3mKjlhjTzTMFIWRuw6w5s2sCQNE/) [Terms](https://docs.google.com/document/d/1mirOqW7OP6DwD_DnyTmkDX-E6gvSbLa4VRc54iqiIQg/edit)\n\n# Contact us\n\n[+234 703 486 8283](tel:+2347034868283) [info@regxta.com](mailto:info@regxta.com) [101 Sari-Iganmu Rd, Iganmu 102272,\\\\\n\\\\\nLagos](https://www.regxta.com/blog#team)\n\n![phone image](https://www.regxta.com/static/media/phone.aa9cc5848ae31bebf320.png)\n\n[![playstore linke](<Base64-Image-Removed>)](https://play.google.com/store/apps/details?id=com.regxta.app)[![app store link](<Base64-Image-Removed>)](https://apps.apple.com/us/app/regxta-business/id6467222864)\n\n## Regxta is a registered technologies company with RC 1747728 as a duly registered legal    entity in Nigeria, with the Nigerian Corporate Affairs Commission.",
+    "metadata": {
+      "viewport": "width=device-width,initial-scale=1",
+      "language": "en",
+      "title": "Regxta",
+      "theme-color": "#000000",
+      "description": "An inclusive digital platform for the underserved market in Africa",
+      "favicon": "https://www.regxta.com/favicon.ico",
+      "scrapeId": "01a226ec-ad31-7745-a461-a13f8b64eced",
+      "sourceURL": "https://www.regxta.com/blog",
+      "url": "https://www.regxta.com/blog",
+      "statusCode": 200,
+      "contentType": "text/html; charset=utf-8",
+      "timezone": "America/New_York",
+      "proxyUsed": "basic",
+      "cacheState": "miss",
+      "indexId": "49e2debb-f60e-4044-8f53-a3f5b5388a18",
+      "creditsUsed": 1,
+      "concurrencyLimited": false
+    },
+    "links": [
+      "https://www.regxta.com/",
+      "https://www.regxta.com/technology",
+      "https://www.regxta.com/blog",
+      "https://www.regxta.com/about-us",
+      "https://www.regxta.com/digital-wallets",
+      "https://www.regxta.com/savings-and-loans",
+      "https://www.regxta.com/digital-monitoring",
+      "https://www.regxta.com/business-support",
+      "https://www.regxta.com/other-financial-services",
+      "https://www.regxta.com/blog#home",
+      "https://docs.google.com/document/d/1nBxWHuAn-uB0co6h3mKjlhjTzTMFIWRuw6w5s2sCQNE/",
+      "https://docs.google.com/document/d/1mirOqW7OP6DwD_DnyTmkDX-E6gvSbLa4VRc54iqiIQg/edit",
+      "tel:+2347034868283",
+      "mailto:info@regxta.com",
+      "https://www.regxta.com/blog#team",
+      "https://www.instagram.com/regxta_",
+      "https://www.facebook.com/regXta",
+      "https://www.twitter.com/regxta_",
+      "https://www.linkedin.com/company/regxta-global-services",
+      "https://play.google.com/store/apps/details?id=com.regxta.app",
+      "https://apps.apple.com/us/app/regxta-business/id6467222864"
+    ]
+  }
+}

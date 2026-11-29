@@ -1,0 +1,94 @@
+{
+  "retrievalDate": "2026-11-27",
+  "slug": "codar-tech-africa",
+  "poolEntry": {
+    "name": "Codar Tech Africa",
+    "website": "https://codarhq.com/",
+    "tier": "C",
+    "status": "VERIFIED",
+    "round_type_exact": "Equity + Debt Funding Round",
+    "amount": "$1.5M",
+    "announced_date": "2026-07-17",
+    "investors": "KWE4 Africa Venture Studio",
+    "hq_location": "Nigeria",
+    "funding_confidence": "CONFIRMED_2_SOURCES",
+    "source_urls": [
+      "https://www.startuplist.africa/funding/codar-tech-africa-funding-round-1-5m-usd-9109041",
+      "https://techcabal.com/2026/07/17/codar-raises-1-5-million-to-expand-ai-education-across-africa/",
+      "https://empowerafrica.com/codar-raises-1-5-million-to-expand-ai-and-digital-skills-training-across-africa/"
+    ],
+    "evidence_paths": [
+      "evidence/phase2/codar_tech_africa_55adc3b339.md",
+      "evidence/phase2/codar_tc_edc70a6164.md",
+      "evidence/phase2/codar_emp_393e1b59f6.md",
+      "evidence/phase2/web_b7_scf.json"
+    ],
+    "batch_number": 13
+  },
+  "resolvedWebsite": "https://codarhq.com/",
+  "searchCandidates": [],
+  "scrapedPages": {
+    "home": {
+      "url": "https://codarhq.com/",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/codar-tech-africa_home.md",
+      "jsonPath": "evidence/phase4/codar-tech-africa_home.json"
+    },
+    "about": {
+      "url": "https://codarhq.com/about",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/codar-tech-africa_about.md",
+      "jsonPath": "evidence/phase4/codar-tech-africa_about.json"
+    },
+    "blog": {
+      "url": "https://blog.codarhq.com/blog-2",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/codar-tech-africa_blog.md",
+      "jsonPath": "evidence/phase4/codar-tech-africa_blog.json"
+    },
+    "careers": {
+      "url": "https://codarhq.com/careers",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/codar-tech-africa_careers.md",
+      "jsonPath": "evidence/phase4/codar-tech-africa_careers.json"
+    }
+  },
+  "socialLinksFoundOnSite": {
+    "instagram": [
+      "https://www.instagram.com/codar_hq/"
+    ],
+    "linkedin": [],
+    "twitter": [
+      "https://x.com/CodarHq"
+    ]
+  },
+  "instagramAudit": {
+    "status": "IG scrape failed HTTP 404: The requested Exchange record was not found.",
+    "url": "https://www.instagram.com/codar_hq/",
+    "screenshotPath": null,
+    "mdText": "",
+    "interactParsed": null,
+    "allIgLinksFound": [
+      "https://www.instagram.com/codar_hq/"
+    ]
+  },
+  "evidencePaths": [
+    "evidence/phase2/codar_tech_africa_55adc3b339.md",
+    "evidence/phase2/codar_tc_edc70a6164.md",
+    "evidence/phase2/codar_emp_393e1b59f6.md",
+    "evidence/phase2/web_b7_scf.json",
+    "evidence/phase4/codar-tech-africa_home.json",
+    "evidence/phase4/codar-tech-africa_home.md",
+    "evidence/phase4/codar-tech-africa_about.json",
+    "evidence/phase4/codar-tech-africa_about.md",
+    "evidence/phase4/codar-tech-africa_blog.json",
+    "evidence/phase4/codar-tech-africa_blog.md",
+    "evidence/phase4/codar-tech-africa_careers.json",
+    "evidence/phase4/codar-tech-africa_careers.md",
+    "evidence/phase4/codar-tech-africa_ig_scrape.json"
+  ]
+}

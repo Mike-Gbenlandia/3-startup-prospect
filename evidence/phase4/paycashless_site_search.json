@@ -1,0 +1,40 @@
+{
+  "httpStatus": 200,
+  "success": true,
+  "data": {
+    "web": [
+      {
+        "url": "https://paycashless.com/",
+        "title": "Paycashless: POS terminals, Invoicing, and Online Payments",
+        "description": "Collect payments, send invoices, and get a free virtual POS. Track earnings and spendings—grow your profits. ... Paycashless invoices fit perfectly. Exactly what ...",
+        "position": 1
+      },
+      {
+        "url": "https://agentcommunity.org/m/paycashless",
+        "title": "Paycashless",
+        "description": "Paycashless is a Nigerian fintech company building the financial infrastructure required for a retail economy moving away from physical cash. Based in Lagos ...",
+        "position": 2
+      },
+      {
+        "url": "https://ng.linkedin.com/company/paycashless",
+        "title": "Paycashless",
+        "description": "Website: https://paycashless.com. External link for Paycashless ; Industry: Financial Services ; Company size: 2-10 employees ; Headquarters: Central Business ...",
+        "position": 3
+      },
+      {
+        "url": "https://rocketreach.co/ahmedtijani-umar-email_436206259",
+        "title": "Ahmedtijani Umar Email - Co-Founder @ Paycashless",
+        "description": "Ahmedtijani Umar, based in Lagos, LA, NG, is currently a Co-Founder at Paycashless. Ahmedtijani Umar brings experience from previous roles at Moniepoint ...",
+        "position": 4
+      },
+      {
+        "url": "https://app.dealroom.co/news/note/six-nigerian-startups-win-521-700-in-stellar-grants-led-by-yolat-s-110k",
+        "title": "Six Nigerian startups win $521700 in Stellar grants, led by Yolat's $110K",
+        "description": "... Paycashless provides payment collection tools and says it serves more than 150 merchants. ... Statistics Statistical cookies help website owners understand how ...",
+        "position": 5
+      }
+    ]
+  },
+  "id": "01a226eb-780d-7414-af4e-e8ca26871129",
+  "creditsUsed": 2
+}

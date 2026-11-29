@@ -1,0 +1,80 @@
+{
+  "retrievalDate": "2026-11-27",
+  "slug": "paycashless",
+  "poolEntry": {
+    "name": "Paycashless",
+    "website": "NOT_FOUND",
+    "tier": "C",
+    "status": "VERIFIED",
+    "round_type_exact": "Grant (Stellar Community Fund #44 Build Award)",
+    "amount": "$78K",
+    "announced_date": "2026-07-24",
+    "investors": "Stellar Community Fund",
+    "hq_location": "Nigeria",
+    "funding_confidence": "CONFIRMED_2_SOURCES",
+    "source_urls": [
+      "https://www.startuplist.africa/funding/paycashless-grant-78k-usd-3fe4c9d",
+      "https://dealroom.co/news/145916-six-nigerian-startups-win-521-700-in-stellar-grants-led-by-yolats-110k"
+    ],
+    "evidence_paths": [
+      "evidence/phase2/paycashless_sl_94a86de0e3.md",
+      "evidence/phase2/scf44_dealroom_8584237347.md"
+    ],
+    "batch_number": 13
+  },
+  "resolvedWebsite": "https://paycashless.com/",
+  "searchCandidates": [
+    {
+      "url": "https://paycashless.com/",
+      "title": "Paycashless: POS terminals, Invoicing, and Online Payments",
+      "description": "Collect payments, send invoices, and get a free virtual POS. Track earnings and spendings—grow your profits. ... Paycashless invoices fit perfectly. Exactly what ..."
+    },
+    {
+      "url": "https://agentcommunity.org/m/paycashless",
+      "title": "Paycashless",
+      "description": "Paycashless is a Nigerian fintech company building the financial infrastructure required for a retail economy moving away from physical cash. Based in Lagos ..."
+    },
+    {
+      "url": "https://ng.linkedin.com/company/paycashless",
+      "title": "Paycashless",
+      "description": "Website: https://paycashless.com. External link for Paycashless ; Industry: Financial Services ; Company size: 2-10 employees ; Headquarters: Central Business ..."
+    },
+    {
+      "url": "https://rocketreach.co/ahmedtijani-umar-email_436206259",
+      "title": "Ahmedtijani Umar Email - Co-Founder @ Paycashless",
+      "description": "Ahmedtijani Umar, based in Lagos, LA, NG, is currently a Co-Founder at Paycashless. Ahmedtijani Umar brings experience from previous roles at Moniepoint ..."
+    },
+    {
+      "url": "https://app.dealroom.co/news/note/six-nigerian-startups-win-521-700-in-stellar-grants-led-by-yolat-s-110k",
+      "title": "Six Nigerian startups win $521700 in Stellar grants, led by Yolat's $110K",
+      "description": "... Paycashless provides payment collection tools and says it serves more than 150 merchants. ... Statistics Statistical cookies help website owners understand how ..."
+    }
+  ],
+  "scrapedPages": {
+    "home": {
+      "url": "https://paycashless.com/",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/paycashless_home.md",
+      "jsonPath": "evidence/phase4/paycashless_home.json"
+    }
+  },
+  "socialLinksFoundOnSite": {
+    "instagram": [],
+    "linkedin": [],
+    "twitter": [
+      "https://x.com/paycashless_"
+    ]
+  },
+  "instagramAudit": {
+    "status": "NO_IG_FOUND",
+    "url": "NOT_FOUND"
+  },
+  "evidencePaths": [
+    "evidence/phase2/paycashless_sl_94a86de0e3.md",
+    "evidence/phase2/scf44_dealroom_8584237347.md",
+    "evidence/phase4/paycashless_site_search.json",
+    "evidence/phase4/paycashless_home.json",
+    "evidence/phase4/paycashless_home.md"
+  ]
+}

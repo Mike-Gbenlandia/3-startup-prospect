@@ -1,0 +1,7 @@
+{
+  "httpStatus": 404,
+  "success": false,
+  "code": "THIRD_PARTY_DATA_NOT_FOUND",
+  "error": "The requested Exchange record was not found.",
+  "jobId": "01a226ec-127f-756e-93e9-f87c44a945c8"
+}

@@ -1,0 +1,69 @@
+{
+  "slug": "regxta",
+  "name": "Regxta",
+  "website": "https://www.regxta.com/",
+  "industry": "FinTech / Rural Microfinance & Digital Banking",
+  "city": "Lagos, Nigeria",
+  "what_they_do": "Provides digital wallets, microloans, savings accounts, micro-insurance, pensions, and business incorporation for unbanked rural micro-businesses and displaced communities via an agent-ambassador network.",
+  "recent_activity": "2026-07-09: Closed undisclosed venture lab investment from Renew Capital (EmFi Series) | Reports 15,000+–24,000 active customers, 300+ agents, $3.5M+ loans processed across 4 states | Active IG (@regxta_, 1,653 followers) while /blog has zero published articles",
+  "tier": "C",
+  "round_type": "Undisclosed Venture Lab Investment (Renew Capital EmFi Series)",
+  "amount": "Undisclosed",
+  "funding_date": "2026-07-09",
+  "investors": "Renew Capital",
+  "funding_sources": "https://www.startuplist.africa/funding/regxta-emfi-series-undisclosed-6af29d2 | https://thecondia.com/renew-capital-15-shiprazor-oze-regxta/",
+  "funding_confidence": "CONFIRMED_2_SOURCES",
+  "founder_or_marketing_contact": "Rukayat Kolawole (Founder & CEO); Afis Bello (COO); info@regxta.com",
+  "instagram_url": "https://www.instagram.com/regxta_/",
+  "ig_status": "OK",
+  "ig_followers": "1,653",
+  "ig_post_1": {
+    "raw_timestamp_text": "2026-11-25 (after 3 pinned posts from Jan 2026 and Feb/Jun 2024)",
+    "absolute_date": "2026-11-25",
+    "type": "Carousel",
+    "url": "https://instagram.com/p/DgKaGQ7Dpyf"
+  },
+  "ig_post_2": {
+    "raw_timestamp_text": "2026-11-23",
+    "absolute_date": "2026-11-23",
+    "type": "Carousel",
+    "url": "https://instagram.com/p/DgFObzZDu3A"
+  },
+  "ig_post_3": {
+    "raw_timestamp_text": "2026-11-19",
+    "absolute_date": "2026-11-19",
+    "type": "Photo",
+    "url": "https://instagram.com/p/Df6pKaJOOEy"
+  },
+  "ig_post_4": {
+    "raw_timestamp_text": "2026-11-18",
+    "absolute_date": "2026-11-18",
+    "type": "Carousel",
+    "url": "https://instagram.com/p/Df4q7kSon9W"
+  },
+  "ig_post_5": {
+    "raw_timestamp_text": "2026-11-16 (alt Nov 15 UTC)",
+    "absolute_date": "2026-11-16",
+    "type": "Photo",
+    "url": "https://instagram.com/p/Dfy26dHOZJf"
+  },
+  "ig_days_since_latest": 4,
+  "ig_median_gap_days": 2,
+  "ig_screenshot_path": "screenshots/regxta_instagram.png",
+  "blog_url": "https://www.regxta.com/blog",
+  "blog_last_post_date": "NOT_FOUND",
+  "blog_posts_last_90_days": 0,
+  "marketing_titles_found": "NONE_FOUND (regxta.com/about-us lists Rukayat Kolawole CEO, Moses Obika CTO, Afis Bello COO, and Henry Ozoani DCTO with no marketing title)",
+  "hiring_marketing_role": "NO (no public careers or jobs page on regxta.com)",
+  "need_score": 4,
+  "score_flags": "NO_OR_STALE_BLOG_90D (+2) | NO_MARKETING_TITLE_ON_TEAM (+2)",
+  "qualified": true,
+  "signal_categories": [
+    "blog",
+    "team"
+  ],
+  "unique_offer": "Agent-ambassador microfinance and digital banking network targeting unbanked women micro-merchants and displaced communities across Nigeria.",
+  "closest_overlap": "TBD_PHASE_5",
+  "pitch_hook": "Regxta backed by Renew Capital in July 2026 posts steadily on Instagram (@regxta_, 1,653 followers), yet its website /blog page is completely empty and its C-suite shows no marketing leader.",
+  "evidence_paths": "evidence/phase2/regxta_bf0ab676cf.md | evidence/phase2/regxta_condia_9b411c5f3a.md | evidence/phase2/web_rem_6_misc.json | evidence/phase4/regxta_home.json | evidence/phase4/regxta_home.md | evidence/phase4/regxta_about.json | evidence/phase4/regxta_about.md | evidence/phase4/regxta_blog.json | evidence/phase4/regxta_blog.md | evidence/phase4/regxta_ig_scrape.json | evidence/phase4/regxta_ig_scrape.md | evidence/phase4/regxta_ig_interact.json | screenshots/regxta_instagram.png"
+}

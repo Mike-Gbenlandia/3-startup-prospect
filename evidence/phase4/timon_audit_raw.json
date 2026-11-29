@@ -1,0 +1,191 @@
+{
+  "retrievalDate": "2026-11-27",
+  "slug": "timon",
+  "poolEntry": {
+    "name": "Timon",
+    "website": "https://usetimon.com/",
+    "tier": "C",
+    "status": "VERIFIED",
+    "round_type_exact": "Accelerator Investment (Alliance DAO)",
+    "amount": "Undisclosed",
+    "announced_date": "2026-07-08",
+    "investors": "Alliance DAO",
+    "hq_location": "Nigeria",
+    "funding_confidence": "CONFIRMED_2_SOURCES",
+    "source_urls": [
+      "https://www.startuplist.africa/funding/timon-accelerator-undisclosed-321d41b",
+      "https://thecondia.com/timon-alliance-funding-kenya"
+    ],
+    "evidence_paths": [
+      "evidence/phase2/timon_102b978f8a.md",
+      "evidence/phase2/timon_condia_ad72ca17a4.md",
+      "evidence/phase2/web_b8_last.json"
+    ],
+    "batch_number": 14
+  },
+  "resolvedWebsite": "https://usetimon.com/",
+  "searchCandidates": [],
+  "scrapedPages": {
+    "home": {
+      "url": "https://usetimon.com/",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/timon_home.md",
+      "jsonPath": "evidence/phase4/timon_home.json"
+    }
+  },
+  "socialLinksFoundOnSite": {
+    "instagram": [
+      "https://www.instagram.com/usetimon/"
+    ],
+    "linkedin": [
+      "https://www.linkedin.com/company/usetimon/"
+    ],
+    "twitter": [
+      "https://x.com/usetimon?s=21"
+    ]
+  },
+  "instagramAudit": {
+    "status": "OK",
+    "url": "https://www.instagram.com/usetimon/",
+    "screenshotPath": "screenshots/timon_instagram.png",
+    "mdText": "# Timon | Payment for Travellers (@usetimon)\n\nYOUR MONEY WORKS EVERYWHERE🌍\n💳 Physical & Virtual USD cards,\n💸 Pay via transfers in 40+ countries,\n📶 e-SIMs in 160+ countries.\n\n5,806 followers · 120 following\n\nLinks: https://www.onelink.to/timon_meta\n\n## Recent posts\n\n- [Whether it’s bonjour, annyeong or sawubona, Timon keeps you connected, your money moving and your payments sorted, wher…](https://instagram.com/p/DfR8os6iK-s) · 2026-11-03 · 13 likes · 0 comments\n- [Wondering what Timon is all about? We’ve got you Here’s how Timon makes life easier, wherever you are in the world Got…](https://instagram.com/p/DfMplu4IuJA) · 2026-11-01 · 23 likes · 4 comments · 492 views\n- [Invite a friend to join Timon, and get $10 when they transact up to $100 Your friend? They get a free eSIM and card on…](https://instagram.com/p/DSFlpfziEit) · 2025-12-10 · 31 likes · 9 comments\n- [Getting all these discounts AND still being eligible for up to $100 off? A smart babe, if you ask me! 💅🏽😭](https://instagram.com/p/DgQZK2bIRSp) · 2026-11-27 · 3 likes · 0 comments · 158 views\n- [The customised veil though! 🥺❤️ Now, don’t forget to use your Timon Voyager Card at checkout for a chance to get up to…](https://instagram.com/p/DgP9kbCoVpd) · 2026-11-27 · 4 likes · 0 comments · 122 views\n- [You are going to shop, and you are definitely going to use a card. So why not make it your Timon Voyager Card and stand…](https://instagram.com/p/DgP7eJWoqQt) · 2026-11-27 · 5 likes · 0 comments\n- [What’s in your Black Friday cart? Whatever made the list, make sure to pay with your Timon Voyager Card and you could g…](https://instagram.com/p/DgPqaMmIo1Z) · 2026-11-27 · 3 likes · 0 comments · 204 views\n- [Less than an hour to go!!!💃 Use your Timon Voyager Card at checkout and stand a chance to get up to 100% of your money…](https://instagram.com/p/DgOIzGuoq0y) · 2026-11-26 · 7 likes · 0 comments · 180 views\n- [Black Friday comes with receipts. Yours might come with a refund. Pay with your Timon Voyager Card today for a chance t…](https://instagram.com/p/DgPUI1mIOAD) · 2026-11-27 · 5 likes · 0 comments\n- [The biggest Black Friday cashback is here. Don’t get caught without your Timon Voyager Card. Make your global payments…](https://instagram.com/p/DgM-cyGISQS) · 2026-11-26 · 9 likes · 1 comments · 240 views\n- [The biggest Black Friday cashback is almost here, and your Timon Voyager Card is your ticket to it. You can get up to 1…](https://instagram.com/p/DgM1y_6ILG9) · 2026-11-26 · 5 likes · 0 comments\n- [Netflix, ChatGPT, Adobe… who knows which subscription might pay you back? 🤭 Pay for your online subscriptions with the…](https://instagram.com/p/Df9YyfRopI7) · 2026-11-20 · 6 likes · 0 comments\n",
+    "interactParsed": {
+      "title": "Timon | Payment for Travellers (@usetimon) • Instagram photos and videos",
+      "url": "https://www.instagram.com/usetimon/",
+      "bodyText": "Log In\nSign Up\nusetimon\n5,806 followers\n120 following\nTimon | Payment for Travellers\nYOUR MONEY WORKS EVERYWHERE🌍\n💳 Physical & Virtual USD cards,\n💸 Pay via transfers in 40+ countries,\n📶 e-SIMs in 160+... \nmore\nonelink.to/timon_meta and 4 more\nReview\nLocal Transfer\nParis🇫🇷\nTogo 🇹🇬\nUSD Card\nDigital Dollars\nFounders\nCard Pickup\nEvents\nTimon Travel\nShow more posts from usetimon\nMeta\nAbout\nBlog\nJobs\nHelp\nAPI\nPrivacy\nConsumer Health Privacy\nTerms\nLocations\nPopular\nInstagram Lite\nMeta AI\nMuse\nThreads\nContact Uploading & Non-Users\nMeta Verified\nEnglish\nAfrikaans\nالعربية\nČeština\nDansk\nDeutsch\nΕλληνικά\nEnglish\nEnglish (UK)\nEspañol (España)\nEspañol\nفارسی\nSuomi\nFrançais\nעברית\nBahasa Indonesia\nItaliano\n日本語\n한국어\nBahasa Melayu\nNorsk\nNederlands\nPolski\nPortuguês (Brasil)\nPortuguês (Portugal)\nРусский\nSvenska\nภาษาไทย\nFilipino\nTürkçe\n中文(简体)\n中文(台灣)\nবাংলা\nગુજરાતી\nहिन्दी\nHrvatski\nMagyar\nಕನ್ನಡ\nമലയാളം\nमराठी\nनेपाली\nਪੰਜਾਬੀ\nසිංහල\nSlovenčina\nதமிழ்\nతెలుగు\nاردو\nTiếng Việt\n中文(香港)\nБългарски\nFrançais (Canada)\nRomână\nСрпски\nУкраїнська\n© 2026 Instagram from Meta\nSee photos, videos and more from usetimon\nSign up and never miss a post from usetimon.\nSign up\nLog in",
+      "domData": {
+        "posts": [
+          {
+            "href": "/usetimon/p/DfR8os6iK-s/",
+            "imgAlt": "Photo by Timon | Payment for Travellers on November 03, 2026.",
+            "svgs": [
+              "Carousel"
+            ],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": true
+          },
+          {
+            "href": "/usetimon/reel/DfMplu4IuJA/",
+            "imgAlt": "Video by Timon | Payment for Travellers on November 01, 2026. May be a Twitter screenshot of text.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/usetimon/p/DSFlpfziEit/",
+            "imgAlt": "Photo by Timon | Payment for Travellers on December 10, 2025.",
+            "svgs": [
+              "Carousel"
+            ],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": true
+          },
+          {
+            "href": "/usetimon/reel/DgQZK2bIRSp/",
+            "imgAlt": "Video by Timon | Payment for Travellers on November 27, 2026. May be a selfie of one or more people, hair, people smiling and text.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/usetimon/reel/DgP9kbCoVpd/",
+            "imgAlt": "Video by Timon | Payment for Travellers on November 27, 2026. May be an illustration of poster, card, crossword puzzle and text.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/usetimon/p/DgP7eJWoqQt/",
+            "imgAlt": "Photo by Timon | Payment for Travellers on November 27, 2026. May be a graphic of card, poster, tablet, crossword puzzle, magazine and text.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          },
+          {
+            "href": "/usetimon/reel/DgPqaMmIo1Z/",
+            "imgAlt": "Video by Timon | Payment for Travellers on November 27, 2026. May be a graphic of poster, tablet, card, magazine and text.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/usetimon/reel/DgOIzGuoq0y/",
+            "imgAlt": "Video by Timon | Payment for Travellers on November 26, 2026. May be an image of one or more people, money, costume, jacket and text.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/usetimon/p/DgPUI1mIOAD/",
+            "imgAlt": "Photo by Timon | Payment for Travellers on November 27, 2026. May be an image of card, magazine and text.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          },
+          {
+            "href": "/usetimon/reel/DgM-cyGISQS/",
+            "imgAlt": "Video by Timon | Payment for Travellers on November 26, 2026. May be an image of card and text.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/usetimon/p/DgM1y_6ILG9/",
+            "imgAlt": "Photo by Timon | Payment for Travellers on November 26, 2026. May be an image of phone, card, tablet and text.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          },
+          {
+            "href": "/usetimon/p/Df9YyfRopI7/",
+            "imgAlt": "Photo by Timon | Payment for Travellers on November 20, 2026. May be a graphic of magazine, card, poster, tablet and text.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          }
+        ],
+        "extLinks": [],
+        "loginWall": false
+      }
+    },
+    "allIgLinksFound": [
+      "https://www.instagram.com/usetimon/"
+    ]
+  },
+  "evidencePaths": [
+    "evidence/phase2/timon_102b978f8a.md",
+    "evidence/phase2/timon_condia_ad72ca17a4.md",
+    "evidence/phase2/web_b8_last.json",
+    "evidence/phase4/timon_home.json",
+    "evidence/phase4/timon_home.md",
+    "evidence/phase4/timon_ig_scrape.json",
+    "evidence/phase4/timon_ig_scrape.md",
+    "evidence/phase4/timon_ig_interact.json",
+    "evidence/phase4/timon_ig_stop.json"
+  ]
+}

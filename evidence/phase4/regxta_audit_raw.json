@@ -1,0 +1,213 @@
+{
+  "retrievalDate": "2026-11-27",
+  "slug": "regxta",
+  "poolEntry": {
+    "name": "Regxta",
+    "website": "https://www.regxta.com/",
+    "tier": "C",
+    "status": "VERIFIED",
+    "round_type_exact": "Undisclosed Venture Lab Investment (Renew Capital EmFi Series)",
+    "amount": "Undisclosed",
+    "announced_date": "2026-07-09",
+    "investors": "Renew Capital",
+    "hq_location": "Nigeria",
+    "funding_confidence": "CONFIRMED_2_SOURCES",
+    "source_urls": [
+      "https://www.startuplist.africa/funding/regxta-emfi-series-undisclosed-6af29d2",
+      "https://thecondia.com/renew-capital-15-shiprazor-oze-regxta/"
+    ],
+    "evidence_paths": [
+      "evidence/phase2/regxta_bf0ab676cf.md",
+      "evidence/phase2/regxta_condia_9b411c5f3a.md",
+      "evidence/phase2/web_rem_6_misc.json"
+    ],
+    "batch_number": 14
+  },
+  "resolvedWebsite": "https://www.regxta.com/",
+  "searchCandidates": [],
+  "scrapedPages": {
+    "home": {
+      "url": "https://www.regxta.com/",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/regxta_home.md",
+      "jsonPath": "evidence/phase4/regxta_home.json"
+    },
+    "about": {
+      "url": "https://www.regxta.com/about-us",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/regxta_about.md",
+      "jsonPath": "evidence/phase4/regxta_about.json"
+    },
+    "blog": {
+      "url": "https://www.regxta.com/blog",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/regxta_blog.md",
+      "jsonPath": "evidence/phase4/regxta_blog.json"
+    }
+  },
+  "socialLinksFoundOnSite": {
+    "instagram": [
+      "https://www.instagram.com/regxta_/"
+    ],
+    "linkedin": [
+      "https://www.linkedin.com/company/regxta-global-services",
+      "https://www.linkedin.com/in/rukayat-kolawole-07ab78156/",
+      "https://www.linkedin.com/in/moses-obika-b43978156/",
+      "https://www.linkedin.com/in/afis-bello-b070b4124/",
+      "https://www.linkedin.com/in/ozoani-chibuike-henry/"
+    ],
+    "twitter": [
+      "https://www.twitter.com/regxta_"
+    ]
+  },
+  "instagramAudit": {
+    "status": "OK",
+    "url": "https://www.instagram.com/regxta_/",
+    "screenshotPath": "screenshots/regxta_instagram.png",
+    "mdText": "# BANKING BEYOND BOUNDARIES (@regxta_)\n\nRegxta is the first digital bank focusing on 600m underserved in Africa. Our products:\n💴 Savings\n📺 Loans\n🧾 Biz Incorporation\n💰 Data reports \n🏫 Others\n\n1,653 followers · 800 following\n\nLinks: https://www.regxta.com/\n\n## Recent posts\n\n- [Our 2025 Wrapped: 📈 350% Revenue Growth (We set the goal, you helped us exceed it!) 🤝 24,000 Active Customers (Our co…](https://instagram.com/p/DTIltCzjBi7) · 2026-01-05 · 21 likes · 2 comments\n- [We Did It! We are beyond thrilled to share that our company represented by our CEO @madam_grassroot has been crowned th…](https://instagram.com/p/C8JoB3Dux9H) · 2024-06-13 · 111 likes · 28 comments\n- [We are Regxta, our customers are our priority , the Grassroot is our turf 😊 #thursday #newmonth #regxta #grassroot #la…](https://instagram.com/p/C20G5D9s-gr) · 2024-02-01 · 33 likes · 2 comments\n- [Regxta took the stage at @awieforum 2026 in Cape Town! 💛 Out of 4,000 applications, we were selected to pitch. Our CEO…](https://instagram.com/p/DgKaGQ7Dpyf) · 2026-11-25 · 21 likes · 4 comments\n- [A screenshot is not a payment. Check your account before you release goods. ⚠️ Share this with a seller who needs to se…](https://instagram.com/p/DgFObzZDu3A) · 2026-11-23 · 4 likes · 0 comments\n- [Happy International Men’s Day! 💛 To every man who shows up, works hard and looks out for others: thank you.🙏 Tag a ma…](https://instagram.com/p/Df6pKaJOOEy) · 2026-11-19 · 9 likes · 3 comments\n- [Guessing a price can cost you more than a slow day. Swipe for a simple way to price your goods. 📌 Save this for your n…](https://instagram.com/p/Df4q7kSon9W) · 2026-11-18 · 4 likes · 0 comments\n- [Some of Nigeria’s hardest-working businesses will never have a logo on the door. We know that. 💛 If you are building s…](https://instagram.com/p/Dfy26dHOZJf) · 2026-11-16 · 5 likes · 0 comments\n- [We know you have seen all four this week. 😄 Which customer are you? Tell us in the comments. Visit www.regxta.com to l…](https://instagram.com/p/DfmG_IyjC5X) · 2026-11-11 · 3 likes · 0 comments\n- [Drop your answer in the comments👇🏾 Visit www.regxta.com to learn more. #Regxta #FinancialInclusion #Fintech #Microfin…](https://instagram.com/p/DfkVyeogEzc) · 2026-11-10 · 5 likes · 1 comments\n- [You shouldn’t have to close your shop to get financial support. 💛 Our Financial Ambassadors come to you, explain thing…](https://instagram.com/p/DfhUsvfjjwF) · 2026-11-09 · 16 likes · 1 comments\n- [Before you sign for any loan, ask these five questions. A good lender will welcome them. 📌 Save this so you have it wh…](https://instagram.com/p/DfULKWojmiH) · 2026-11-04 · 5 likes · 0 comments\n",
+    "interactParsed": {
+      "title": "BANKING BEYOND BOUNDARIES (@regxta_) • Instagram photos and videos",
+      "url": "https://www.instagram.com/regxta_/",
+      "bodyText": "Log In\nSign Up\nregxta_\n1,653 followers\n800 following\nBANKING BEYOND BOUNDARIES\nRegxta is the first digital bank focusing on 600m underserved in Africa. Our products:\n💴 Savings\n📺 Loans\n🧾 Biz... \nmore\nwww.regxta.com\nHumansOfRegxta\nTestimonials\nAwards/ Certs\nBlog/News\nAbout Us\nMedia\nServices\nFAQs\nShow more posts from regxta_\nMeta\nAbout\nBlog\nJobs\nHelp\nAPI\nPrivacy\nConsumer Health Privacy\nTerms\nLocations\nPopular\nInstagram Lite\nMeta AI\nMuse\nThreads\nContact Uploading & Non-Users\nMeta Verified\nEnglish\nAfrikaans\nالعربية\nČeština\nDansk\nDeutsch\nΕλληνικά\nEnglish\nEnglish (UK)\nEspañol (España)\nEspañol\nفارسی\nSuomi\nFrançais\nעברית\nBahasa Indonesia\nItaliano\n日本語\n한국어\nBahasa Melayu\nNorsk\nNederlands\nPolski\nPortuguês (Brasil)\nPortuguês (Portugal)\nРусский\nSvenska\nภาษาไทย\nFilipino\nTürkçe\n中文(简体)\n中文(台灣)\nবাংলা\nગુજરાતી\nहिन्दी\nHrvatski\nMagyar\nಕನ್ನಡ\nമലയാളം\nमराठी\nनेपाली\nਪੰਜਾਬੀ\nසිංහල\nSlovenčina\nதமிழ்\nతెలుగు\nاردو\nTiếng Việt\n中文(香港)\nБългарски\nFrançais (Canada)\nRomână\nСрпски\nУкраїнська\n© 2026 Instagram from Meta\nSee photos, videos and more from regxta_\nSign up and never miss a post from regxta_.\nSign up\nLog in",
+      "domData": {
+        "posts": [
+          {
+            "href": "/regxta_/p/DTIltCzjBi7/",
+            "imgAlt": "Photo by BANKING BEYOND BOUNDARIES on January 05, 2026.",
+            "svgs": [
+              "Carousel"
+            ],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": true
+          },
+          {
+            "href": "/regxta_/p/C8JoB3Dux9H/",
+            "imgAlt": "Photo by BANKING BEYOND BOUNDARIES on June 13, 2024.",
+            "svgs": [
+              "Carousel"
+            ],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": true
+          },
+          {
+            "href": "/regxta_/reel/C20G5D9s-gr/",
+            "imgAlt": "Video by BANKING BEYOND BOUNDARIES on February 01, 2024.",
+            "svgs": [
+              "Clip"
+            ],
+            "isPinned": false,
+            "isReel": true,
+            "isCarousel": false
+          },
+          {
+            "href": "/regxta_/p/DgKaGQ7Dpyf/",
+            "imgAlt": "Photo by BANKING BEYOND BOUNDARIES on November 25, 2026.",
+            "svgs": [
+              "Carousel"
+            ],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": true
+          },
+          {
+            "href": "/regxta_/p/DgFObzZDu3A/",
+            "imgAlt": "Photo by BANKING BEYOND BOUNDARIES on November 23, 2026.",
+            "svgs": [
+              "Carousel"
+            ],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": true
+          },
+          {
+            "href": "/regxta_/p/Df6pKaJOOEy/",
+            "imgAlt": "Photo by BANKING BEYOND BOUNDARIES on November 19, 2026. May be an image of text.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          },
+          {
+            "href": "/regxta_/p/Df4q7kSon9W/",
+            "imgAlt": "Photo by BANKING BEYOND BOUNDARIES on November 18, 2026.",
+            "svgs": [
+              "Carousel"
+            ],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": true
+          },
+          {
+            "href": "/regxta_/p/Dfy26dHOZJf/",
+            "imgAlt": "Photo by BANKING BEYOND BOUNDARIES on November 15, 2026. May be a graphic of magazine, poster, vegetable and text.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          },
+          {
+            "href": "/regxta_/p/DfmG_IyjC5X/",
+            "imgAlt": "Photo by BANKING BEYOND BOUNDARIES on November 11, 2026. May be a graphic of one or more people, poster, card, magazine and text.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          },
+          {
+            "href": "/regxta_/p/DfkVyeogEzc/",
+            "imgAlt": "Photo by BANKING BEYOND BOUNDARIES on November 10, 2026. May be an image of card, calculator and text.",
+            "svgs": [],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": false
+          },
+          {
+            "href": "/regxta_/p/DfhUsvfjjwF/",
+            "imgAlt": "Photo by BANKING BEYOND BOUNDARIES on November 09, 2026.",
+            "svgs": [
+              "Carousel"
+            ],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": true
+          },
+          {
+            "href": "/regxta_/p/DfULKWojmiH/",
+            "imgAlt": "Photo by BANKING BEYOND BOUNDARIES on November 04, 2026.",
+            "svgs": [
+              "Carousel"
+            ],
+            "isPinned": false,
+            "isReel": false,
+            "isCarousel": true
+          }
+        ],
+        "extLinks": [],
+        "loginWall": false
+      }
+    },
+    "allIgLinksFound": [
+      "https://www.instagram.com/regxta_/"
+    ]
+  },
+  "evidencePaths": [
+    "evidence/phase2/regxta_bf0ab676cf.md",
+    "evidence/phase2/regxta_condia_9b411c5f3a.md",
+    "evidence/phase2/web_rem_6_misc.json",
+    "evidence/phase4/regxta_home.json",
+    "evidence/phase4/regxta_home.md",
+    "evidence/phase4/regxta_about.json",
+    "evidence/phase4/regxta_about.md",
+    "evidence/phase4/regxta_blog.json",
+    "evidence/phase4/regxta_blog.md",
+    "evidence/phase4/regxta_ig_scrape.json",
+    "evidence/phase4/regxta_ig_scrape.md",
+    "evidence/phase4/regxta_ig_interact.json",
+    "evidence/phase4/regxta_ig_stop.json"
+  ]
+}

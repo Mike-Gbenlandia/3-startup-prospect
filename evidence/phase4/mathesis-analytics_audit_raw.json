@@ -1,0 +1,73 @@
+{
+  "retrievalDate": "2026-11-27",
+  "slug": "mathesis-analytics",
+  "poolEntry": {
+    "name": "Mathesis Analytics",
+    "website": "https://www.mathesis.io/",
+    "tier": "C",
+    "status": "VERIFIED",
+    "round_type_exact": "Institutional Equity / Venture Investment",
+    "amount": "Undisclosed",
+    "announced_date": "2026-07-16",
+    "investors": "First Ally Capital, Sewa Capital",
+    "hq_location": "Nigeria",
+    "funding_confidence": "CONFIRMED_2_SOURCES",
+    "source_urls": [
+      "https://www.startuplist.africa/funding/mathesis-analytics-first-ally-july-2026",
+      "https://techbuild.africa/mathesis-analytics-ai-infrastructure-nigeria/"
+    ],
+    "evidence_paths": [
+      "evidence/phase2/mathesis_analytics_b9d7630427.md",
+      "evidence/phase2/mathesis_tb_953db2efc6.md",
+      "evidence/phase2/web_b8_last.json"
+    ],
+    "batch_number": 14
+  },
+  "resolvedWebsite": "https://www.mathesis.io/",
+  "searchCandidates": [],
+  "scrapedPages": {
+    "home": {
+      "url": "https://www.mathesis.io/",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/mathesis-analytics_home.md",
+      "jsonPath": "evidence/phase4/mathesis-analytics_home.json"
+    },
+    "about": {
+      "url": "https://www.mathesis.io/about-us",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/mathesis-analytics_about.md",
+      "jsonPath": "evidence/phase4/mathesis-analytics_about.json"
+    },
+    "blog": {
+      "url": "https://www.mathesis.io/blogs",
+      "status": 200,
+      "ok": true,
+      "mdPath": "evidence/phase4/mathesis-analytics_blog.md",
+      "jsonPath": "evidence/phase4/mathesis-analytics_blog.json"
+    }
+  },
+  "socialLinksFoundOnSite": {
+    "instagram": [],
+    "linkedin": [
+      "https://www.linkedin.com/company/mathesis-io"
+    ],
+    "twitter": []
+  },
+  "instagramAudit": {
+    "status": "NO_IG_FOUND",
+    "url": "NOT_FOUND"
+  },
+  "evidencePaths": [
+    "evidence/phase2/mathesis_analytics_b9d7630427.md",
+    "evidence/phase2/mathesis_tb_953db2efc6.md",
+    "evidence/phase2/web_b8_last.json",
+    "evidence/phase4/mathesis-analytics_home.json",
+    "evidence/phase4/mathesis-analytics_home.md",
+    "evidence/phase4/mathesis-analytics_about.json",
+    "evidence/phase4/mathesis-analytics_about.md",
+    "evidence/phase4/mathesis-analytics_blog.json",
+    "evidence/phase4/mathesis-analytics_blog.md"
+  ]
+}

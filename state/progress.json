@@ -8,9 +8,9 @@
     },
     "audit": {
       "DROPPED": 270,
-      "DONE": 95,
+      "DONE": 100,
       "BLOCKED": 1,
-      "PENDING": 26
+      "PENDING": 21
     },
     "total_candidates": 392
   },
@@ -19,6 +19,6 @@
     "step": null,
     "open_session_ids": []
   },
-  "next_action": "Batch 18 done; start Batch 19 (paycashless, codar-tech-africa, mathesis-analytics, regxta, timon).",
-  "last_updated": "2026-11-29T10:47:56.660Z"
+  "next_action": "Continue Phase 4 audit",
+  "last_updated": "2026-11-29T10:53:15.670Z"
 }
